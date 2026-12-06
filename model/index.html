@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D-дом из фото планировки в Claude | rufinlog</title>
+<meta name="description" content="Три промпта из ролика: Claude строит 3D-дом по фото планировки, отдаёт файл SketchUp и делает рендер в Higgsfield. Каждый копируется в одно касание">
+<meta property="og:title" content="3D-дом из фото планировки в Claude">
+<meta property="og:description" content="Сфотографируй планировку, и Claude построит дом, по которому можно пройтись. Плюс настоящий файл SketchUp">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://rufinlog.ru/assets/img/model-cover-1206.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=32">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* «МОДЕЛЬ» only (06.12): reel АРХИТЕКТОР, 3 prompts + clips from the 4K final v2. Icon tiles as in insta; shared style.css untouched */
+.md-cover { margin: 6px 0 18px; border-radius: 16px; overflow: hidden; background: #000; }
+.md-cover img { display: block; width: 100%; height: auto; }
+.md-ico { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; color: #fff; background: #007AFF; }
+.md-ico svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.md-ico.green { background: #34C759; } .md-ico.orange { background: #FF9500; } .md-ico.purple { background: #AF52DE; }
+ul.group.md-list li { display: flex; align-items: center; gap: 14px; padding: 12px 18px 12px 16px; }
+.md-list b { display: block; font-weight: 600; }
+.group + .lead-in { margin-top: 22px; }
+.md-list small { display: block; color: var(--text-2); font-size: .8235rem; line-height: 1.4; }
+</style>
+</head>
+<body data-os="win" data-ai="claude" data-ai-lock="claude">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+    <button class="nav-pill" type="button" data-share aria-label="Отправить ссылку на гайд себе, чтобы открыть на компьютере">Отправить себе</button>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>3D-дом из фото планировки</h1>
+    <p class="sub">Сфотографируй планировку, хоть набросок на салфетке, и Claude построит дом, по которому можно пройтись</p>
+    <p class="meta">Три промпта из ролика, каждый копируется в одно касание</p>
+  </header>
+
+  <figure class="md-cover reveal">
+    <img src="../assets/img/model-cover-1206.webp" width="1200" height="675" alt="Фото планировки превращается в 3D-дом в Claude, плюс настоящий файл SketchUp">
+  </figure>
+
+  <section class="section reveal">
+    <h2>Что понадобится</h2>
+    <ul class="group md-list">
+      <li><span class="md-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></span><span><b>Фото планировки</b><small>Скан, картинка с сайта застройщика или набросок от руки</small></span></li>
+      <li><span class="md-ico orange" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span><b>Claude</b><small>На claude.ai или в приложении. Для 3D-дома подходит любой тариф</small></span></li>
+      <li><span class="md-ico green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg></span><span><b>Trimble ID для SketchUp</b><small>Нужен для шага 2, это аккаунт SketchUp</small></span></li>
+      <li><span class="md-ico purple" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></span><span><b>Кредиты Higgsfield</b><small>Только для бонуса: генерации там платные</small></span></li>
+    </ul>
+  </section>
+
+  <section class="section reveal">
+    <p class="step">Шаг 1 из 3</p>
+    <h2>Построй 3D-дом прямо в чате</h2>
+    <figure class="clip">
+      <video data-clip src="../assets/img/model-plan3d.mp4" poster="../assets/img/model-plan3d.webp" width="1320" height="1498" muted loop playsinline autoplay preload="auto" aria-label="Из ролика: план дома в 3D сверху, камера опускается в гостиную"></video>
+    </figure>
+    <ol class="how">
+      <li>Открой <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> или приложение Claude и начни новый чат</li>
+      <li>Прикрепи фото планировки через «+»</li>
+      <li>Скопируй промпт, вставь в поле и отправь</li>
+    </ol>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Сделай из этого интерактивную 3D-модель дома с мебелью в каждой комнате, чтобы по ней можно было пройтись</span><button type="button" class="copy button" aria-label="Скопировать промпт для 3D-дома">Скопировать промпт</button></div>
+      <div class="row result">Откроется дом в 3D. Смотри на него сверху или заходи внутрь и ходи из комнаты в комнату</div>
+    </div>
+    <figure class="clip">
+      <video data-clip src="../assets/img/model-walk.mp4" poster="../assets/img/model-walk.webp" width="1320" height="1588" muted loop playsinline autoplay preload="auto" aria-label="Из ролика: прогулка по 3D-дому от первого лица, в углу мини-карта и название комнаты"></video>
+    </figure>
+  </section>
+
+  <section class="section reveal">
+    <p class="step">Шаг 2 из 3</p>
+    <h2>Получи файл SketchUp</h2>
+    <ol class="how">
+      <li>В Claude зайди в Customize, потом в Connectors</li>
+      <li>Найди Trimble SketchUp и подключи его</li>
+      <li>Войди по Trimble ID, это аккаунт SketchUp</li>
+      <li>Вернись в чат с домом и отправь промпт</li>
+    </ol>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Теперь сделай из этой планировки модель в SketchUp, которую можно открыть и редактировать</span><button type="button" class="copy button" aria-label="Скопировать промпт для SketchUp">Скопировать промпт</button></div>
+      <div class="row result">Claude отдаст настоящий файл 3D-модели. Его можно посмотреть прямо в Claude или открыть в SketchUp и править</div>
+    </div>
+    <figure class="clip">
+      <video data-clip src="../assets/img/model-sketchup.mp4" poster="../assets/img/model-sketchup.webp" width="1320" height="762" muted loop playsinline autoplay preload="auto" aria-label="Из ролика: модель дома в SketchUp, камера облетает фасад"></video>
+    </figure>
+  </section>
+
+  <section class="section reveal">
+    <p class="step">Шаг 3 из 3, бонус</p>
+    <h2>Рендер и видео в Higgsfield</h2>
+    <ol class="how">
+      <li>В Claude зайди в Customize, потом в Connectors</li>
+      <li>Нажми «+ Add», потом Add custom connector</li>
+      <li>Вставь адрес ниже, нажми Continue, потом Add, и войди в Higgsfield</li>
+    </ol>
+    <div class="group">
+      <div class="row cmd"><code>https://mcp.higgsfield.ai/mcp</code><button type="button" class="copy">Скопировать</button></div>
+      <div class="row note">Генерации Higgsfield тратят твои платные кредиты на сайте Higgsfield. Посмотри баланс до того, как отправить промпт</div>
+      <div class="row note">На бесплатном тарифе Claude можно добавить только один свой коннектор</div>
+    </div>
+    <p class="lead-in">Потом вернись в чат с домом и отправь</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Сделай фотореалистичный рендер гостиной и видео, где камера проходит по всему дому</span><button type="button" class="copy button" aria-label="Скопировать промпт для Higgsfield">Скопировать промпт</button></div>
+    </div>
+    <figure class="clip">
+      <video data-clip src="../assets/img/model-render.mp4" poster="../assets/img/model-render.webp" width="1320" height="1064" muted loop playsinline autoplay preload="auto" aria-label="Из ролика: фотореалистичная гостиная с диваном и окном в сад, камера медленно движется"></video>
+    </figure>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_model" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+  <section class="section reveal">
+    <h2>Если что-то пошло не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>Claude ответил текстом, а 3D не открылось</summary>
+        <p>Зайди в Settings, раздел Capabilities, и включи Create and edit files. Потом отправь промпт ещё раз</p></details>
+      <details class="row fix"><summary>Дом получился не таким, как на плане</summary>
+        <p>Сфотографируй план ровно сверху при хорошем свете. Если комнаты перепутались, напиши Claude, какая где, и попроси поправить</p></details>
+      <details class="row fix"><summary>SketchUp или Higgsfield не отвечает в чате</summary>
+        <p>Нажми «+» внизу слева у поля ввода, открой Connectors и проверь, что коннектор включён</p></details>
+      <details class="row fix"><summary>Higgsfield пишет про кредиты</summary>
+        <p>Значит, кредиты закончились. Пополни их на сайте Higgsfield, бесплатно эти генерации не работают</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Промпты те же, что в ролике. Проверено 6 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=32" defer></script>
+</body>
+</html>
