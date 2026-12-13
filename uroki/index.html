@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Уроки интенсива «Монтаж рилсов через ИИ»</title>
+<style>@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2);font-weight:100 900;unicode-range:U+0400-04FF}
+:root{color-scheme:light dark}body{margin:0;min-height:100svh;display:grid;place-items:center;background:light-dark(#fff,#15120f);color:light-dark(#1f1b16,#f3eee6);font:18px/1.5 Onest,system-ui,sans-serif}
+main{max-width:420px;padding:24px}h1{font-size:30px;line-height:1.15;margin:0 0 12px}p{margin:0 0 24px;color:light-dark(#655c51,#b3a99c)}a{display:inline-block;background:#b8400e;color:#fff;border-radius:14px;padding:15px 24px;font-weight:600;text-decoration:none}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}</style></head>
+<body><main id="m" hidden><h1 id="h">Уроки открываются через бота</h1><p id="p">Открой бота и нажми «Открыть уроки» в сообщении, которое пришло после покупки</p><a id="a" href="https://t.me/rufinlog_guides_bot">Открыть бота</a></main>
+<noscript>Включи JavaScript в браузере, без него уроки не откроются</noscript>
+<script>(async function(){
+  var N="rufinlog-uroki-klyuch",m=location.hash.match(/(?:^#|&)k=([\w-]{43})/),k=m&&m[1],$=function(i){return document.getElementById(i)};
+  if(m)history.replaceState(null,"",location.pathname+location.search);
+  try{k=k||localStorage.getItem(N)}catch(e){}
+  if(!k){$("m").hidden=false;return}
+  var raw=Uint8Array.from(atob(k.replace(/-/g,"+").replace(/_/g,"/")),function(c){return c.charCodeAt(0)}),ck,buf;
+  window.__otkryt=async function(b){return crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(0,12)},ck,b.slice(12))};
+  try{ck=await crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]);var r=await fetch("u.a69ea7ef0a.bin");if(!r.ok)throw 0;buf=await r.arrayBuffer()}
+  catch(e){$("h").textContent="Страница не загрузилась";$("p").textContent="Проверь интернет и открой её ещё раз";$("a").textContent="Обновить";$("a").href=location.pathname;$("m").hidden=false;return}
+  var t;try{t=new TextDecoder().decode(await window.__otkryt(buf))}catch(e){try{localStorage.removeItem(N)}catch(_){}$("h").textContent="Ссылка устарела";$("p").textContent="Новая уже в боте: открой его и нажми «Открыть уроки»";$("m").hidden=false;return}
+  try{localStorage.setItem(N,k)}catch(e){}
+  document.open();document.write(t);document.close()
+})()</script></body></html>

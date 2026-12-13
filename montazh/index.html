@@ -1,0 +1,1096 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#B8400E">
+<title>Интенсив «Монтаж рилсов через ИИ» · Илья Руфин</title>
+<meta name="description" content="3 урока в записи: ИИ монтирует рилс от сырого дубля до 4K. Склейка, субтитры, графика, звук и проверка перед выкладкой">
+<meta property="og:title" content="Интенсив «Монтаж рилсов через ИИ», 3 490 ₽">
+<meta property="og:image" content="https://rufinlog.ru/montazh/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rufinlog.ru/montazh/">
+<meta property="og:description" content="Снимаешь дубль на телефон, монтирует ИИ. Показываю всю систему на своих рилсах">
+<link rel="preload" href="fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ambidexter.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  
+  @font-face { font-family: "Unbounded"; font-weight: 200 900; font-display: swap;
+    src: url("fonts/unbounded-cyrillic.woff2") format("woff2");
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Unbounded"; font-weight: 200 900; font-display: swap;
+    src: url("fonts/unbounded-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+20BD; }
+  @font-face { font-family: "Onest"; font-weight: 100 900; font-display: swap;
+    src: url("fonts/onest-cyrillic.woff2") format("woff2");
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Onest"; font-weight: 100 900; font-display: swap;
+    src: url("fonts/onest-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+20BD; }
+  @font-face { font-family: "Oswald"; font-weight: 200 700; font-display: swap;
+    src: url("fonts/oswald-cyrillic.woff2") format("woff2");
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Oswald"; font-weight: 200 700; font-display: swap;
+    src: url("fonts/oswald-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+20BD; }
+  @font-face { font-family: "Ambidexter"; font-weight: 400; font-display: swap; src: url("fonts/ambidexter.woff2") format("woff2"); }
+
+  :root {
+    --cream: #F5F1EA; --cream-2: #EDE6DA; --paper: #FFFDF9; --ink: #1F1B16; --ink-2: #5E554A; --line: rgba(31, 27, 22, .1);
+    --dark: #141413; --dark-2: #232220; --on-dark: #F5F1EA; --on-dark-2: #B9B3A8; --line-dark: rgba(245, 241, 234, .1);
+    --accent: #B8400E; --accent-2: #9A3409; --marker: #FFE45C; --ok: #1E7A3C;
+    --display: "Unbounded", "Arial Black", sans-serif;
+    --hand: "Ambidexter", "Segoe Script", cursive;
+    --num: "Unbounded", "Arial Black", sans-serif;
+    --body: "Onest", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    --ease: cubic-bezier(.22, 1, .36, 1);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { background: var(--cream); -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; color: var(--ink); font: 400 17px/1.6 var(--body); -webkit-font-smoothing: antialiased; overflow-x: clip; transition: opacity .2s; }
+  .fl body { opacity: 0; }
+  @media (prefers-reduced-motion: reduce) { body { transition: none; } }
+  img, video { display: block; max-width: 100%; }
+  img { height: auto; }
+  a { color: inherit; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+  .wrap.wide { max-width: 1120px; }
+  .sec { padding: 64px 0; }
+  .cream { background: var(--cream); }
+  .cream-2 { background: var(--cream-2); }
+  .dark { background: var(--dark); color: var(--on-dark); }
+  .dark-2 { background: var(--dark-2); color: var(--on-dark); }
+
+  h1, h2, h3, .big { font-family: var(--display); font-weight: 700; letter-spacing: -.02em; line-height: 1.1; margin: 0; text-wrap: balance; }
+  h2 { font-size: 26px; margin-bottom: 16px; }
+  h3 { font-size: 18px; line-height: 1.25; letter-spacing: -.01em; margin-bottom: 8px; }
+  p { margin: 0 0 16px; }
+  .hand { font-family: var(--hand); font-weight: 400; font-size: 1.24em; line-height: .8; letter-spacing: 0; color: var(--accent); }
+  .lead { color: var(--ink-2); font-size: 18px; max-width: 36em; margin: 0 0 32px; }
+  .dark .lead, .dark-2 .lead { color: var(--on-dark-2); }
+  mark { background: linear-gradient(transparent 8%, var(--marker) 8%, var(--marker) 92%, transparent 92%);
+    color: var(--ink); padding: 0 .12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  b { font-weight: 600; }
+  .nw { white-space: nowrap; }
+  .num, .cnt, .price b { font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+  .kicker { display: block; font: 600 15px/1.3 var(--body); color: var(--on-dark-2); margin-bottom: 16px; }
+  .src { font-size: 13px; color: var(--ink-2); margin: 20px 0 0; }
+  .dark .src, .dark-2 .src { color: var(--on-dark-2); }
+
+  
+  .buy { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 60px;
+    padding: 16px 24px; border-radius: 16px; background: var(--accent); color: #fff; text-decoration: none;
+    font: 700 16px/1.2 var(--display); letter-spacing: -.01em; text-align: center; text-wrap: balance;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 8px 20px rgba(20, 20, 19, .14);
+    transition: background-color .15s var(--ease), transform .15s var(--ease); }
+  .buy:hover { background: var(--accent-2); }
+  .buy:active { transform: scale(.98); }
+  .buy:focus-visible { outline: 3px solid var(--marker); outline-offset: 3px; }
+  .buy-note { font-size: 15px; margin: 12px 0 0; color: var(--ink-2); }
+  .dark .buy-note, .dark-2 .buy-note { color: var(--on-dark-2); }
+  .cta { margin: 32px 0 0; }
+
+  
+  .hero { background: var(--accent); color: #fff; padding: 0 0 48px; overflow: hidden; }
+  .hero-in { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .hero h1 { font-size: 28px; line-height: 1.1; margin-top: 40px; }
+  .hero .hand { color: var(--marker); }
+  .hero .lead { text-wrap: pretty; color: #fff; opacity: .92; margin: 16px 0 0; font-size: 17px; }
+  .stage { position: relative; height: 440px; margin: 32px auto; width: 100%; max-width: 520px; }
+  .stage .reel-hero { position: absolute; left: 50%; top: 0; width: 236px; transform: translateX(-50%); z-index: 2;
+    border: 4px solid #fff; box-shadow: 0 24px 48px rgba(20, 20, 19, .4); }
+  .stage .side { position: absolute; top: 56px; width: 168px; height: 260px; object-fit: cover; object-position: top; border-radius: 14px; background: #fff; box-shadow: 0 16px 32px rgba(20, 20, 19, .3); }
+  .stage .s1 { left: -4px; transform: rotate(-8deg); }
+  .stage .s2 { right: -4px; transform: rotate(8deg); }
+  .hero .buy { background: var(--dark); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 8px 20px rgba(20, 20, 19, .24); }
+  .hero .buy:hover { background: #000; }
+  .hero .buy-note { color: #fff; opacity: .92; }
+  
+  .hero .buy { margin-top: 20px; }
+
+  
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .deal { margin: 0 0 20px; }
+  .deal-p { display: flex; align-items: baseline; gap: 16px; margin: 0; }
+  .deal-p b { font: 700 40px/1 var(--num); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+  .was { position: relative; display: inline-block; text-decoration: none; font: 700 24px/1 var(--num); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+  .was::after { content: ""; position: absolute; left: -4px; right: -4px; top: 50%; height: 3px; border-radius: 2px; transform: rotate(-8deg); }
+  .hero .was { color: rgba(255, 255, 255, .72); }
+  .hero .was::after { background: var(--dark); }
+  .deal-t { margin: 16px 0 8px; font-size: 15px; line-height: 1.3; opacity: .92; }
+  .tmr { display: flex; gap: 8px; }
+  .tmr span { display: grid; justify-items: center; align-content: center; width: 68px; height: 68px; border-radius: 14px;
+    background: var(--dark); color: var(--on-dark-2); font-size: 12px; line-height: 1.2; }
+  .tmr b { font: 700 26px/1.1 var(--num); color: #fff; letter-spacing: -.02em; font-variant-numeric: tabular-nums; margin-bottom: 2px; }
+  .if-late { display: none; }
+  html.late .if-early, html.late .deal { display: none; }
+  html.late .if-late { display: inline; }
+
+  
+  .reel { position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: 20px;
+    background: #000; cursor: pointer; overflow: hidden; isolation: isolate; -webkit-mask-image: -webkit-radial-gradient(white, black); }
+  .reel video { width: 100%; height: 100%; object-fit: cover; }
+  .reel:focus-visible { outline: 3px solid var(--marker); outline-offset: 3px; }
+  .play { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 4px;
+    min-height: 36px; padding: 8px 16px 8px 12px; border-radius: 18px; background: rgba(20, 20, 19, .78); color: #fff;
+    font: 600 14px/1 var(--body); white-space: nowrap; }
+  .play svg { width: 16px; height: 16px; fill: currentColor; }
+  .player { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; }
+  .player::backdrop { background: rgba(0, 0, 0, .9); }
+  .player-box { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    padding: calc(64px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom)); }
+  .player video { max-width: 100%; max-height: 100%; aspect-ratio: 9 / 16; border-radius: 16px; background: #000; }
+  .player-close { position: fixed; top: calc(12px + env(safe-area-inset-top)); right: 12px; width: 44px; height: 44px; border: 0;
+    border-radius: 50%; background: rgba(255, 255, 255, .18); color: #fff; font: 400 28px/44px var(--body); cursor: pointer; }
+  .player-close:focus-visible { outline: 3px solid var(--marker); outline-offset: 2px; }
+
+  
+  .broll { margin: 24px 0 28px; }
+  .broll video { width: 100%; height: auto; border-radius: 16px; background: #F2EEE6; box-shadow: 0 1px 2px rgba(20, 20, 19, .06), 0 8px 24px rgba(20, 20, 19, .06); }
+  .broll figcaption { font-size: 14px; color: var(--ink-2); margin-top: 8px; }
+
+  
+  .figs { background: var(--dark); color: var(--on-dark); padding: 40px 0; }
+  
+  .figs-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 16px; margin: 0; padding: 0; list-style: none; text-align: center; align-items: start; }
+  .figs-row b { display: block; font: 700 min(34px, 8.6vw)/1 var(--num); letter-spacing: -.03em; font-variant-numeric: tabular-nums; margin-bottom: 8px; white-space: nowrap; }
+  .figs-row li > span { display: block; font-size: 14px; line-height: 1.4; color: var(--on-dark-2); text-wrap: balance; }
+  .figs-row .sticker { grid-column: 1 / -1; justify-self: center; position: relative; background: var(--marker); color: var(--ink);
+    border-radius: 24px; padding: 24px 20px 20px; transform: rotate(-2deg); box-shadow: 0 16px 40px rgba(255, 228, 92, .16); }
+  .figs-row .sticker b { font-size: 64px; margin-bottom: 4px; }
+  .figs-row .sticker > span { color: var(--ink); font: 600 16px/1.3 var(--body); text-wrap: balance; }
+  .figs-row .tag { position: absolute; top: -14px; right: 16px; display: inline-block; background: var(--accent); color: #fff;
+    font: 600 13px/1 var(--body); padding: 8px 12px; border-radius: 999px; transform: rotate(4deg); }
+  .figs-src { font-size: 13px; color: var(--on-dark-2); margin: 28px 0 0; }
+  .cream-2 .kicker { color: var(--ink-2); }
+  
+  .needs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .needs li { background: var(--paper); border-radius: 16px; padding: 16px; font-size: 15px; line-height: 1.4; color: var(--ink-2); }
+  .needs b { display: block; font: 600 15px/1.2 var(--display); letter-spacing: -.01em; margin-bottom: 4px; color: var(--ink); }
+
+  
+  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0 0 16px; }
+  .reel-card { margin-bottom: 16px; }
+  .swipe-c { font-size: 14px; color: var(--ink-2); margin: 0; }
+  .stat { background: var(--paper); border-radius: 20px; padding: 10px; box-shadow: 0 1px 2px rgba(20, 20, 19, .05); }
+  .stat-top { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-bottom: 8px; }
+  .stat-name { font: 700 17px/1 var(--display); letter-spacing: -.01em; }
+  .stat-tag { font-size: 14px; color: var(--ink-2); text-align: right; }
+  .stat-views { margin-bottom: 12px; }
+  .stat-views .num { font-size: min(44px, calc((50vw - 46px) / 5.5)); white-space: nowrap; }
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .num { font: 700 40px/1 var(--num); }
+  .num-l { font-size: 14px; color: var(--ink-2); line-height: 1.35; margin-top: 4px; }
+  .acc { color: var(--accent); }
+  .bar { height: 8px; border-radius: 4px; background: var(--cream-2); margin-top: 16px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); border-radius: 4px; transform-origin: left; transform: scaleX(var(--s, 1));
+    transition: transform .9s var(--ease); }
+  .stat-note { font-size: 15px; color: var(--ink-2); max-width: 560px; margin: 16px 0 0; }
+
+  
+  .letter-h { font-size: 26px; margin-bottom: 24px; }
+  .from { display: flex; align-items: center; gap: 16px; padding-bottom: 20px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .from .krug { width: 96px; height: 96px; flex: none; border-radius: 50%; object-fit: cover; background: #000;
+    border: 3px solid var(--accent); box-shadow: 0 0 0 4px var(--cream-2), 0 8px 20px rgba(20, 20, 19, .16); }
+  .from > span { font-weight: 600; font-size: 17px; line-height: 1.3; }
+  .from small { display: block; font-weight: 400; font-size: 15px; color: var(--ink-2); }
+  .letter p, .letter ul { font-size: 18px; }
+  .letter ul { margin: 0 0 16px; padding-left: 1.2em; }
+  .letter li { margin-bottom: 8px; }
+  .letter .big { font-size: 28px; margin: 32px 0 12px; }
+  .letter .big .cnt { font-family: var(--num); font-size: 1.4em; }
+  .timeline { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 24px 0; }
+  .tl { background: var(--paper); border-radius: 16px; padding: 16px; }
+  .tl:last-child { background: var(--dark); color: var(--on-dark); }
+  .tl b { display: block; font: 700 16px/1.2 var(--display); margin-bottom: 8px; }
+  .tl:last-child b { color: var(--marker); }
+  .tl > span { font-size: 15px; line-height: 1.4; display: block; }
+
+  
+  .qs p { font-size: 18px; background: var(--paper); border-radius: 16px; padding: 16px 20px; margin-bottom: 8px; }
+  .verdict { font: 700 19px/1.3 var(--display); letter-spacing: -.01em; margin: 24px 0 0; text-wrap: balance; }
+
+  
+  .demo { display: grid; gap: 40px; }
+  .path { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+  .path li { position: relative; padding: 0 0 24px 60px; opacity: 1; transition: opacity .3s var(--ease); }
+  .js-motion .path li { opacity: .4; }
+  .js-motion .path li.on { opacity: 1; }
+  .path li::before { counter-increment: s; content: counter(s); position: absolute; left: 0; top: 0; width: 44px; height: 44px;
+    border-radius: 50%; background: var(--dark); color: var(--marker); font: 700 20px/44px var(--num); text-align: center; }
+  .path li::after { content: ""; position: absolute; left: 21px; top: 48px; bottom: 4px; width: 2px; background: var(--ink); opacity: .15; }
+  .path li:last-child::after { display: none; }
+  .path li:last-child::before { background: var(--accent); color: #fff; }
+  .path .num { font-size: 36px; }
+  .path .num-l { font-size: 15px; }
+
+  .phone-wrap { margin: 0; }
+  .phone { width: 100%; max-width: 340px; margin: 0 auto; border-radius: 40px; padding: 10px; background: var(--dark);
+    box-shadow: 0 24px 48px rgba(20, 20, 19, .22); }
+  .ph-scr { height: 560px; border-radius: 30px; overflow: hidden; display: flex; flex-direction: column; font-family: var(--ui);
+    background-color: #fff; color: #0c0c0c; }
+  .ph-bar { display: flex; align-items: center; gap: 8px; padding: 20px 16px 12px; border-bottom: 1px solid #efefef; flex: none; }
+  .ph-bar img, .av { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; flex: none; }
+  .ph-bar b { display: block; font-size: 15px; font-weight: 600; line-height: 1.2; }
+  .ph-bar span { display: block; font-size: 12px; color: #737373; }
+  .feed { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 12px; overflow: hidden; }
+  .js-motion .ev:not(.in) { display: none; }
+  .js-motion .ev.in { animation: rise .35s var(--ease) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .cmt { background: #f7f7f7; border-radius: 16px; padding: 12px; }
+  .cmt-h { font-size: 12px; font-weight: 600; color: #737373; margin: 0 0 8px; }
+  .cm { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; line-height: 1.35; margin: 0; }
+  .cm + .cm { margin-top: 8px; padding-left: 24px; }
+  .cm b { font-weight: 600; margin-right: 4px; }
+  .cm .av { width: 24px; height: 24px; }
+  .av-u { display: grid; place-items: center; background: #d9c7f0; color: #3c2a57; font-size: 12px; font-weight: 600; }
+  .sep { align-self: center; font-size: 12px; color: #737373; margin: 4px 0; }
+  .msg { align-self: flex-start; max-width: 86%; }
+  .bub { background: #efefef; border-radius: 20px 20px 20px 6px; padding: 8px 12px; font-size: 14px; line-height: 1.4; margin: 0; }
+  .qbtn { display: block; margin-top: 4px; border: 1px solid #dbdbdb; border-radius: 12px; padding: 8px 12px; text-align: center;
+    font-size: 14px; font-weight: 600; color: #0095f6; background: #fff; transition: background-color .15s var(--ease), transform .15s var(--ease); }
+  .qbtn.tap { background: #e8f3fe; transform: scale(.97); }
+  .typing { align-self: flex-start; background: #efefef; border-radius: 20px; padding: 12px 16px; }
+  .typing i { display: inline-block; width: 6px; height: 6px; margin: 0 2px; border-radius: 50%; background: #9a9a9a; animation: dot 1s infinite; }
+  .typing i:nth-child(2) { animation-delay: .15s; }
+  .typing i:nth-child(3) { animation-delay: .3s; }
+  @keyframes dot { 0%, 60%, 100% { opacity: .35; } 30% { opacity: 1; } }
+  .tgpost { align-self: stretch; border-radius: 16px; background: #eaf3fb; padding: 12px; font-size: 14px; line-height: 1.4; }
+  .tgpost .tg-h { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #3a6d99; font-weight: 600; margin-bottom: 8px; }
+  .tgpost .tg-h svg { width: 16px; height: 16px; fill: #3a6d99; }
+  .tgpost b { display: block; font-weight: 600; margin-bottom: 4px; }
+  .tgpost p { margin: 0 0 8px; }
+  .tgpost .tg-btn { display: block; text-align: center; border-radius: 10px; background: #fff; color: #2a7ab8; font-weight: 600; padding: 8px; }
+  .phone-wrap figcaption { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 12px; margin-top: 16px;
+    font-size: 14px; color: var(--ink-2); text-align: center; }
+  .replay { border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 10px; min-height: 44px; padding: 8px 16px;
+    font: 600 14px/1 var(--body); cursor: pointer; transition: background-color .15s var(--ease); }
+  .replay:hover { background: #fff; }
+  .replay:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .replay[hidden] { display: none; }
+
+  
+  .card { background: var(--paper); border-radius: 20px; padding: 24px 20px; margin-bottom: 12px; }
+  .card-k { font: 600 14px/1.2 var(--body); color: var(--accent); margin: 0 0 8px; }
+  .card ol, .card ul { margin: 8px 0 0; padding-left: 1.25em; font-size: 17px; }
+  .card li { margin-bottom: 8px; }
+  .card li::marker { color: var(--accent); font-weight: 600; }
+  .card .broll { margin: 4px 0 20px; }
+  .card-more { margin: 12px 0 0; font-size: 15px; color: var(--ink-2); }
+  
+  .sum { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); margin: 0 0 4px; }
+  .sum div { padding: 14px 0 12px; }
+  .sum div + div { padding-left: 12px; border-left: 1px solid var(--line); }
+  .sum b { display: block; white-space: nowrap; font: 700 clamp(22px, 7vw, 30px)/1.1 var(--num); font-variant-numeric: tabular-nums; }
+  .sum span { display: block; font-size: 14px; line-height: 1.3; color: var(--ink-2); margin-top: 6px; }
+  .lessons { margin-bottom: 24px; }
+  .les { display: grid; grid-template-columns: 52px minmax(0, 1fr); column-gap: 6px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .les .n { font: 800 44px/.9 var(--num); color: var(--accent); }
+  .les .card-k { color: var(--ink-2); font-weight: 500; }
+  .les h3 { font-size: 20px; margin: 0 0 10px; }
+  .les ul { margin: 0; padding-left: 1.25em; font-size: 17px; }
+  .les li { margin-bottom: 8px; }
+  .les li:last-child { margin-bottom: 0; }
+  .les li::marker { color: var(--accent); }
+  .les:last-child { border-bottom: 0; padding-bottom: 0; }
+  .les-v { grid-column: 1 / -1; margin-bottom: 20px; }
+  .les-v video, .bon-v video { width: 100%; aspect-ratio: 832 / 694; object-fit: cover; border-radius: 16px; background: var(--dark); box-shadow: 0 0 0 1px var(--line), 0 12px 28px rgba(20, 20, 19, .12); }
+
+  
+  .bonus { background: var(--accent); color: #fff; overflow: hidden; }
+  .bonus .kicker { color: #fff; opacity: .92; }
+  .bonus .hand { color: var(--marker); }
+  .bon { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .bon-n { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin: 24px 0 8px; }
+  .bon-n .was { font-size: 28px; color: rgba(255, 255, 255, .8); }
+  .bon-n .was::after { background: var(--dark); }
+  .bon-n b { font: 800 72px/1 var(--num); color: var(--marker); letter-spacing: -.04em; }
+  .bon-s { font-size: 18px; max-width: 30em; margin: 0 0 28px; }
+  .bon-c { min-width: 0; margin-bottom: 32px; }
+  .covers { list-style: none; display: flex; gap: 12px; margin: 0 -20px; padding: 0 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; scrollbar-width: none; }
+  .covers::-webkit-scrollbar { display: none; }
+  .covers:focus-visible { outline: 3px solid var(--marker); outline-offset: 4px; }
+  .covers li { flex: 0 0 46%; max-width: 208px; scroll-snap-align: start; }
+  .covers img { width: 100%; aspect-ratio: 420 / 746; object-fit: cover; border-radius: 14px; background: #000; }
+  .bon-c p { margin: 12px 0 0; font-size: 15px; }
+  .bon-l { margin: 24px 0 0; padding-left: 1.25em; }
+  .bon-l li { margin-bottom: 10px; }
+  .bon-l li::marker { color: var(--marker); }
+  .bonus .buy { background: var(--dark); }
+  .bonus .buy:hover { background: #000; }
+  .bonus .src { color: #fff; opacity: .86; }
+
+  
+  .big4 { margin: 32px 0 20px; }
+  .big4 .was { font: 800 52px/1 var(--num); color: #8C8175; position: relative; display: inline-block; }
+  .big4 .was::after { content: ""; position: absolute; left: -4px; right: -4px; top: 52%; height: 5px; border-radius: 3px; background: #C2341B; transform: rotate(-4deg); }
+  .big4 .now { display: block; font: 800 min(64px, calc((100vw - 40px) / 5.25))/1 var(--num); margin-top: 8px; }
+
+  
+  .chap { margin-top: 32px; border-top: 2px solid var(--on-dark); }
+  .chap h3 { margin: 16px 0 4px; }
+  .chap ol { list-style: none; margin: 0; padding: 0; }
+  .chap li { display: grid; grid-template-columns: 64px minmax(0, 1fr); padding: 10px 0; border-bottom: 1px solid var(--line-dark); font-size: 16px; line-height: 1.4; }
+  .chap b { font: 700 16px/1.4 var(--num); font-variant-numeric: tabular-nums; }
+  .chap p { font-size: 15px; color: var(--on-dark-2); margin: 16px 0 0; }
+
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .shots img { border-radius: 16px; box-shadow: 0 8px 24px rgba(20, 20, 19, .14); aspect-ratio: 1040 / 1500; object-fit: cover; object-position: top; }
+  .shots figure { margin: 0; }
+  .shots figcaption { font-size: 14px; color: var(--ink-2); text-align: center; margin-top: 8px; }
+
+  
+  .obj { background: var(--paper); border-radius: 16px; padding: 20px; margin-bottom: 8px; }
+  .obj h3 { font-size: 16px; margin-bottom: 8px; }
+  .obj p { margin: 0; font-size: 17px; }
+
+  
+  .evg { list-style: none; margin: 0; padding: 0; }
+  .evg li { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 20px; align-items: center; }
+  .evg li + li { margin-top: 16px; }
+  .evg video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 14px; background: #000; box-shadow: 0 10px 24px rgba(20, 20, 19, .16); }
+  .evg h3 { font-size: 19px; margin-bottom: 8px; }
+  .evg p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+
+  
+  .guar { background: var(--marker); color: var(--ink); padding: 40px 0 44px; }
+  .guar-n { font: 700 30px/1 var(--display); letter-spacing: -.03em; margin: 0 0 20px; }
+  .guar-n b { font: 800 112px/.8 var(--num); letter-spacing: -.05em; margin-right: 2px; }
+  .guar h2 { margin-bottom: 8px; }
+  .guar p:last-child { font-size: 18px; margin: 0; max-width: 34em; }
+
+  .checks { list-style: none; padding: 0; margin: 0; }
+  .checks li { position: relative; padding-left: 36px; margin-bottom: 12px; font-size: 18px; }
+  .checks li::before { content: ""; position: absolute; left: 0; top: 3px; width: 24px; height: 24px; border-radius: 50%;
+    background: var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.5 3.5 7.5-8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat; }
+
+  
+  .steps { display: grid; gap: 8px; }
+  .step { display: grid; grid-template-columns: 56px 1fr; gap: 16px; align-items: center; border: 1px solid var(--line-dark);
+    background: rgba(245, 241, 234, .04); border-radius: 16px; padding: 16px; }
+  .step b { font: 500 13px/1.2 var(--body); color: var(--on-dark-2); }
+  .step b > span { display: block; font: 700 30px/1 var(--num); color: var(--marker); }
+  .step p { margin: 0; font-size: 17px; }
+
+  .vs { display: grid; gap: 12px; }
+  .vs > div { border-radius: 20px; padding: 20px; }
+  .vs .before { background: var(--paper); }
+  .vs .after { background: var(--dark); color: var(--on-dark); }
+  .vs h3 { font-size: 17px; }
+  .vs .after h3 { color: var(--marker); }
+  .vs p { margin: 0; font-size: 17px; }
+
+  
+  .order h2 { font-size: 30px; }
+  .chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 24px; }
+  .chip { border: 1px solid var(--line-dark); border-radius: 16px; padding: 12px 8px; text-align: center; }
+  .chip i { display: inline-block; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff;
+    font: 700 16px/28px var(--num); font-style: normal; margin-bottom: 8px; }
+  .chip b { display: block; font: 600 13px/1.2 var(--display); }
+  .chip > span { display: block; font-size: 13px; color: var(--on-dark-2); line-height: 1.3; margin-top: 4px; }
+  .order .checks li { color: var(--on-dark); }
+  .price { text-align: center; margin: 24px 0 16px; }
+  .order .was { display: block; width: fit-content; margin: 0 auto 12px; font-size: 28px; color: var(--on-dark-2); }
+  .order .was::after { background: #E0522A; }
+  .tmr-box { text-align: center; margin: 0 0 24px; }
+  .tmr-box p { font-size: 15px; color: var(--on-dark-2); margin: 0 0 10px; }
+  .order .tmr { justify-content: center; }
+  .order .tmr span { background: var(--dark-2); border: 1px solid var(--line-dark); }
+  .price b { font: 700 56px/1 var(--num); }
+  .price > span { display: block; font-size: 15px; color: var(--on-dark-2); margin-top: 4px; text-wrap: balance; }
+  .fine { font-size: 13px; color: var(--on-dark-2); text-align: center; margin: 16px 0 0; line-height: 1.5; }
+
+  .ps p { font-size: 18px; }
+  .ps h3 { font-size: 20px; margin: 24px 0 8px; }
+  .ps h3:first-child { margin-top: 0; }
+
+  
+  details { background: var(--paper); border-radius: 16px; margin-bottom: 8px; }
+  summary { list-style: none; cursor: pointer; padding: 20px 56px 20px 20px; position: relative; min-height: 44px;
+    font: 600 16px/1.3 var(--display); letter-spacing: -.01em; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px;
+    border-radius: 50%; background: var(--cream-2); font: 600 20px/28px var(--body); text-align: center; color: var(--accent); }
+  details[open] summary::after { content: "−"; }
+  summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 16px; }
+  details p { padding: 0 20px 20px; margin: 0; font-size: 17px; }
+
+  footer { background: var(--dark); color: var(--on-dark-2); font-size: 14px; text-align: center; padding: 32px 0 120px; line-height: 1.5; }
+  footer p { margin: 0 0 8px; }
+  footer a { color: var(--on-dark); display: inline-block; padding: 13px 4px; margin: -13px 0; }
+
+  
+  .sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: rgba(20, 20, 19, .96);
+    padding: 8px 16px calc(8px + env(safe-area-inset-bottom)); transform: translateY(110%); transition: transform .25s var(--ease); }
+  .sticky.show { transform: none; }
+  .sticky .buy { min-height: 52px; font-size: 15px; max-width: 520px; margin: 0 auto; box-shadow: none; }
+  .sticky small { display: block; text-align: center; color: var(--on-dark-2); font-size: 12px; margin-top: 4px; }
+  @media (prefers-reduced-motion: reduce) { .sticky, .buy, .bar i, .path li { transition: none; } }
+  
+  [data-pending] { outline: 2px dashed #E5322D; outline-offset: 3px; }
+
+  @media (min-width: 720px) {
+    body { font-size: 18px; }
+    .sec { padding: 96px 0; }
+    h2 { font-size: 36px; }
+    .hero h1 { font-size: 44px; }
+    .needs { grid-template-columns: repeat(4, 1fr); }
+    .stats { gap: 16px; margin: 0; }
+    .stat { padding: 16px; }
+    .stat-views .num { font-size: 52px; }
+    .swipe-c { display: none; }
+    .stage { height: 520px; }
+    .stage .reel-hero { width: 284px; }
+    .stage .side { width: 208px; top: 72px; }
+    .stage .side { height: 320px; }
+    .figs { padding: 56px 0; }
+    .sum b { font-size: 36px; }
+    .les { grid-template-columns: 72px minmax(0, 1fr); }
+    .evg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .evg li { display: block; }
+    .evg li + li { margin-top: 0; }
+    .evg h3 { margin-top: 20px; }
+    .covers { margin: 0; padding: 0; gap: 16px; }
+    .covers li { flex: 1 1 0; max-width: none; }
+    .bon-n b { font-size: 104px; }
+    .bon-n .was { font-size: 36px; }
+    .guar { padding: 56px 0; }
+    .guar-in { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 56px; align-items: center; }
+    .guar-n { margin: 0; font-size: 40px; }
+    .guar-n b { font-size: 168px; }
+    .les .n { font-size: 56px; }
+    .big4 .was { font-size: 64px; }
+    .big4 .now { font-size: 84px; }
+    .stat-row { grid-template-columns: 1fr; }
+    .stat-tag { text-align: left; }
+    .vs { grid-template-columns: 1fr 1fr; }
+    .letter-h { font-size: 36px; }
+    .buy { font-size: 19px; }
+    .order h2 { font-size: 44px; }
+  }
+  
+  @media (min-width: 1080px) {
+    .figs-row { grid-template-columns: 1fr auto 1fr; gap: 48px; align-items: center; }
+    .figs-row .sticker { grid-column: 2; grid-row: 1; padding: 28px 40px 24px; }
+    .figs-row li:nth-child(2) { grid-column: 1; grid-row: 1; }
+    .figs-row li:nth-child(3) { grid-column: 3; grid-row: 1; }
+    .figs-row b { font-size: 56px; }
+    .figs-row .sticker b { font-size: 88px; }
+  }
+  @media (min-width: 960px) {
+    .hero { padding-bottom: 64px; }
+    .hero-in { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); column-gap: 48px;
+      grid-template-areas: ". stage" "h1 stage" "lead stage" "deal stage" "buy stage" "note stage" ". stage";
+      grid-template-rows: 1fr auto auto auto auto auto 1fr; padding-top: 40px; }
+    .deal { grid-area: deal; margin: 28px 0 0; }
+    .hero h1 { grid-area: h1; font-size: 50px; margin-top: 0; }
+    .hero .lead { grid-area: lead; font-size: 19px; }
+    .stage { grid-area: stage; margin: 0; }
+    .hero .buy { grid-area: buy; width: fit-content; margin-top: 24px; padding: 16px 32px; }
+    .hero .buy-note { grid-area: note; }
+    .demo { grid-template-columns: minmax(0, 1fr) 360px; gap: 64px; align-items: center; }
+    .les { grid-template-columns: 72px minmax(0, 1fr) 440px; padding: 40px 0; align-items: center; }
+    .les .n { align-self: start; }
+    .les > div:last-child { align-self: start; padding-right: 48px; }
+    .les-v { grid-column: 3; grid-row: 1; margin: 0; }
+    .bon { grid-template-columns: minmax(0, 1fr) 460px; column-gap: 64px; grid-template-areas: "t v" "l v" "c c" "b b" "s s"; grid-template-rows: auto 1fr; }
+    .bon-t { grid-area: t; } .bon-v { grid-area: v; } .bon-l { grid-area: l; margin: 0; } .bon-c { grid-area: c; margin: 48px 0 0; } .bon .cta { grid-area: b; } .bon .src { grid-area: s; }
+    .bon .buy { width: fit-content; padding: 16px 40px; }
+    .evg { gap: 32px; max-width: 900px; }
+  }
+
+  
+  .ba { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; max-width: 420px; justify-self: center; width: 100%; }
+  .ba > div > video, .ba .reel { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 16px; background: #000; box-shadow: 0 12px 28px rgba(20, 20, 19, .18); }
+  .ba > div > span { display: block; font-size: 14px; color: var(--ink-2); text-align: center; margin-top: 8px; }
+  .ba .play { min-height: 32px; padding: 6px 12px 6px 8px; font-size: 13px; }
+  .pick { margin: 16px 0 0; background: var(--paper); border-radius: 16px; padding: 16px 20px; }
+  .pick b { display: block; font: 600 15px/1.2 var(--display); letter-spacing: -.01em; margin-bottom: 8px; }
+  .pick-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin: 0; padding: 4px 0 0; }
+  .pick-row span { display: grid; justify-items: center; gap: 8px; font: 700 18px/1.2 var(--display); letter-spacing: -.01em; }
+  .pick-row i { font-style: normal; font-size: 16px; color: var(--ink-2); }
+  .pick-row img { flex: none; width: 48px; height: 48px; }
+  .pick-row .logo-w { padding: 9px; background: #fff; border-radius: 11px; box-shadow: inset 0 0 0 1px rgba(20, 20, 19, .14); }
+  @media (min-width: 720px) { .pick-row { display: flex; gap: 20px; } .pick-row span { display: inline-flex; align-items: center; gap: 12px; font-size: 20px; } }
+  .urok { margin: 8px 0 40px; }
+  .urok video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 16px; background: #000; }
+  .urok figcaption { font-size: 14px; color: var(--on-dark-2); margin-top: 8px; }
+</style>
+<script>
+
+  (function (d) {
+    if (!d.fonts || !d.fonts.load) return;
+    var h = d.documentElement, done = function () { h.classList.remove("fl"); };
+    h.classList.add("fl");
+    Promise.all(["700 28px Unbounded", "400 17px Onest", "400 28px Ambidexter"].map(function (f) { return d.fonts.load(f, "Яz1"); })).then(done, done);
+    setTimeout(done, 1200);
+  })(document);
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap wide hero-in">
+    <h1>Я снимаю дубль на телефон, а монтирует ИИ. Покажу всю систему <span class="hand">на своих рилсах</span></h1>
+    <p class="lead">Раньше монтаж одного рилса занимал у меня 4 часа в Premiere Pro, сейчас около 4 минут. В 3 уроках показываю всю систему, а в бонусе как перестать платить дизайнеру за обложки</p>
+    <a class="buy" href="#order" data-where="hero">Забрать интенсив за <span class="nw" data-p>3 490 ₽</span></a>
+    <p class="buy-note">Один платёж, доступ навсегда</p>
+    <div class="stage">
+      <img class="side s1" src="img/moskva_vid.webp" alt="" width="406" height="720" aria-hidden="true">
+      <img class="side s2" src="img/kurs_top.webp" alt="" width="1040" height="1500" aria-hidden="true">
+      <button class="reel reel-hero" type="button" data-full="video/repo_full.mp4" data-name="repo" aria-label="Смотреть рилс «РЕПО» со звуком">
+        <video class="loop" muted loop playsinline preload="none" poster="video/repo_poster.jpg" aria-hidden="true">
+          <source src="video/repo_loop.mp4" type="video/mp4"></video>
+        <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком</span>
+      </button>
+    </div>
+    <div class="deal">
+      <p class="deal-p"><s class="was">4 990 ₽</s><b class="nw">3 490 ₽</b></p>
+      <p class="deal-t">Цена вырастет до <span class="nw">4 990 ₽</span> через</p>
+      <div class="tmr" aria-hidden="true"><span><b data-t="d">00</b>дн</span><span><b data-t="h">00</b>ч</span><span><b data-t="m">00</b>мин</span><span><b data-t="s">00</b>сек</span></div>
+      <p class="vh">Цена 3 490 ₽ до конца 31 декабря, потом 4 990 ₽</p>
+    </div>
+  </div>
+</header>
+
+<section class="figs" aria-label="Мои рилсы в цифрах">
+  <div class="wrap wide">
+    <ul class="figs-row">
+      <li class="sticker"><span class="tag">за 30 дней</span><b>1 млн+</b><span>просмотров у моих рилсов за месяц</span></li>
+      <li><b class="cnt">178 464</b><span>у самого большого, про Москву</span></li>
+      <li><b class="cnt">56 133</b><span>у экспертного «РЕПО»</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec cream-2">
+  <div class="wrap">
+    <span class="kicker">Что понадобится</span>
+    <ul class="needs">
+      <li><b>Компьютер</b>Windows или Mac</li>
+      <li><b>ИИ</b>Codex в ChatGPT или Claude Code</li>
+      <li><b>Телефон</b>Снять дубль, как обычно</li>
+      <li><b>Час</b>Столько идут все видео</li>
+    </ul>
+    <div class="pick">
+      <b>Какой ИИ выбрать</b>
+      <p class="pick-row"><span><img class="logo-w" src="img/logo_chatgpt.svg" width="48" height="48" alt="">ChatGPT</span><i>или</i><span><img src="img/logo_claude.webp" width="48" height="48" alt="">Claude</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec cream">
+  <div class="wrap">
+    <h2>Рилсы, которые смонтировал <span class="hand">ИИ</span></h2>
+    <p class="lead">Подходит и для охватных рилсов, и для экспертных</p>
+    <div class="stats">
+      <div class="stat">
+        <button class="reel reel-card" type="button" data-full="video/moskva_full.mp4" data-name="moskva" aria-label="Смотреть рилс «Каково это жить в Москве» со звуком">
+          <video class="loop" muted loop playsinline preload="none" poster="video/moskva_poster.jpg" aria-hidden="true">
+            <source src="video/moskva_loop.mp4" type="video/mp4"></video>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком</span>
+        </button>
+        <div class="stat-views"><div class="num cnt">178 464</div><div class="num-l">просмотра</div></div>
+        <div class="stat-top"><span class="stat-name">«Москва»</span><span class="stat-tag">охватный</span></div>
+      </div>
+      <div class="stat">
+        <button class="reel reel-card" type="button" data-full="video/repo_full.mp4" data-name="repo" aria-label="Смотреть рилс «РЕПО» со звуком">
+          <video class="loop" muted loop playsinline preload="none" poster="video/repo_poster.jpg" aria-hidden="true">
+            <source src="video/repo_loop.mp4" type="video/mp4"></video>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком</span>
+        </button>
+        <div class="stat-views"><div class="num cnt">56 133</div><div class="num-l">просмотра</div></div>
+        <div class="stat-top"><span class="stat-name">«РЕПО»</span><span class="stat-tag">экспертный</span></div>
+      </div>
+    </div>
+    <p class="swipe-c">Нажми на рилс, чтобы посмотреть со звуком</p>
+  </div>
+</section>
+
+<section class="sec cream-2">
+  <div class="wrap letter">
+    <h2 class="letter-h">«Почему я больше не монтирую <span class="hand">сам</span>»</h2>
+    <div class="from">
+      <img class="krug" src="img/ilya_lupa.webp" width="96" height="96" alt="Илья Руфин с лупой">
+      <span>От Ильи Руфина<small>автор rufinlog, рилсы про ИИ</small></span>
+    </div>
+    <p><b>Привет, это Илья</b></p>
+    <p>Раньше я монтировал каждый рилс сам в Premiere Pro. Один ролик занимал от 4 до 6 часов, а если я учил новый приём, то и все 10</p>
+    <p>Сейчас я отдаю монтаж ИИ. Снимаю дубль на айфон, сбиваюсь, начинаю фразу заново, и <mark>всё это отдаю ему как есть</mark></p>
+    <p>Дальше он работает сам:</p>
+    <ul>
+      <li>находит лучший дубль каждой фразы и вырезает паузы и оговорки</li>
+      <li>ставит субтитры по словам так, чтобы они не налезали на лицо и волосы</li>
+      <li>рисует графику сверху по смыслу того, что я говорю</li>
+      <li>подкладывает музыку и звуки под голос</li>
+      <li>перед выкладкой второй ИИ ищет брак: швы, закрытые глаза, текст на волосах</li>
+    </ul>
+    <div class="big4" role="img" aria-label="Монтаж одного рилса: было 4 часа, стало 4 минуты"><span class="was" aria-hidden="true">4 часа</span><span class="now" aria-hidden="true">4 минуты</span></div>
+    <p>Столько у меня уходило и уходит теперь на монтаж одного рилса. Потом я только проверяю готовое</p>
+    <p><mark>И качество выросло.</mark> ИИ делает то, что я хочу, так, как я бы сам в жизни не смонтировал. Если что-то не понравилось, говоришь один раз, и второй раз он так уже не делает</p>
+    <div class="timeline">
+      <div class="tl"><b>Раньше</b><span>От 4 до 6 часов на рилс в Premiere Pro, с новым приёмом до 10</span></div>
+      <div class="tl"><b>Сейчас</b><span>Около 4 минут: пишу ИИ одну фразу и проверяю, что он собрал</span></div>
+    </div>
+    <p>Так собран и мой самый большой рилс, у него <b class="nw">178 464</b> просмотра</p>
+    <p>В интенсиве я показываю эту систему целиком, <mark>на своём экране и своих рилсах</mark>. Ты повторяешь у себя и монтируешь свой</p>
+    <div class="cta"><a class="buy" href="#order" data-where="letter">Забрать интенсив за <span class="nw" data-p>3 490 ₽</span></a></div>
+  </div>
+</section>
+
+<section class="sec cream">
+  <div class="wrap qs">
+    <h2>«А мне это подойдёт?»</h2>
+    <p>Ты снимаешь рилсы, а монтаж каждого съедает вечер?</p>
+    <p>Ты платишь монтажёру и ждёшь, пока он соберёт?</p>
+    <p>У тебя лежат дубли, которые ты так и не смонтировал?</p>
+    <p>Ты уже пользуешься Claude или ChatGPT и хочешь, чтобы ИИ делал за тебя не только тексты?</p>
+    <p class="verdict">Если хоть раз ответил «да», тебе хватит этих трёх уроков</p>
+  </div>
+</section>
+
+<section class="sec cream-2" id="demo">
+  <div class="wrap wide">
+    <div class="demo">
+      <div>
+        <span class="kicker">Пример на моём экспертном рилсе</span>
+        <h2>Из сырого дубля в рилс, который принёс <span class="hand nw">329 заявок</span></h2>
+        <p class="lead">Рилс «РЕПО»: <span class="nw">56 133</span> просмотра, 329 человек написали кодовое слово и попросили гайд</p>
+        <ol class="path">
+          <li><div class="num">5:20</div><div class="num-l">сырой дубль с айфона: фразы по нескольку раз, паузы и оговорки</div></li>
+          <li><div class="num cnt">13</div><div class="num-l">кусков ИИ взял из дубля, остальное вырезал сам</div></li>
+          <li><div class="num"><span class="nw">41 с</span></div><div class="num-l">готовый рилс: субтитры, графика сверху, музыка и звуки</div></li>
+        </ol>
+      </div>
+      <figure class="ba">
+        <div><video class="loop" muted loop playsinline preload="none" poster="video/repo_raw_poster.jpg" aria-label="Сырой дубль: я говорю в камеру и повторяю фразу три раза">
+          <source src="video/repo_raw_loop.mp4" type="video/mp4"></video><span>Сырой дубль, 5:20</span></div>
+        <div><button class="reel" type="button" data-full="video/repo_full.mp4" data-name="repo-demo" aria-label="Смотреть готовый рилс «РЕПО» со звуком">
+          <video class="loop" muted loop playsinline preload="none" poster="video/repo_cut_poster.jpg" aria-hidden="true">
+            <source src="video/repo_cut_loop.mp4" type="video/mp4"></video>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком</span>
+        </button><span>Готовый рилс, 41 с</span></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec cream">
+  <div class="wrap wide">
+    <h2>«Хорошо, а что внутри?»</h2>
+    <div class="sum">
+      <div><b>1 час</b><span>3 урока + 1 бонус</span></div>
+      <div><b>22</b><span>фразы для ИИ, копируешь и отправляешь</span></div>
+    </div>
+    <div class="lessons">
+      <div class="les"><div class="les-v"><video class="loop" muted loop playsinline preload="none" poster="video/urok1_loop.jpg" aria-label="Урок 1: ИИ вычёркивает неудачные попытки и собирает склейку"><source src="video/urok1_loop.mp4" type="video/mp4"></video></div><span class="n" aria-hidden="true">1</span><div>
+        <p class="card-k">Урок 1 · 16 минут</p>
+        <h3>Из сырого дубля в склейку</h3>
+        <ul>
+          <li>Как снять дубль, чтобы ИИ сам собрал из него рилс</li>
+          <li>Сбился и начал фразу заново? ИИ сам возьмёт лучший вариант</li>
+          <li>Паузы и оговорки уходят без единой ручной склейки</li>
+        </ul>
+      </div></div>
+      <div class="les"><div class="les-v"><video class="loop" muted loop playsinline preload="none" poster="video/urok2_loop.jpg" aria-label="Урок 2: раскадровка и готовый рилс с субтитрами"><source src="video/urok2_loop.mp4" type="video/mp4"></video></div><span class="n" aria-hidden="true">2</span><div>
+        <p class="card-k">Урок 2 · 20 минут</p>
+        <h3>Субтитры, сплит и референсы</h3>
+        <ul>
+          <li>Как ставить виральные субтитры, чтобы они не лезли на лицо и волосы</li>
+          <li>Сплит: снизу ты, сверху графика, специально под него снимать не надо</li>
+          <li>Какой референс брать и как попросить ИИ смонтировать так же</li>
+          <li>Файл вкуса: ИИ записывает твои правки и больше так не делает</li>
+        </ul>
+      </div></div>
+      <div class="les"><div class="les-v"><video class="loop" muted loop playsinline preload="none" poster="video/urok3_loop.jpg" aria-label="Урок 3: рилс с музыкой и проверка вторым ИИ"><source src="video/urok3_loop.mp4" type="video/mp4"></video></div><span class="n" aria-hidden="true">3</span><div>
+        <p class="card-k">Урок 3 · 8 минут</p>
+        <h3>Звук, проверка и выпуск</h3>
+        <ul>
+          <li>Как подложить музыку и звуки, чтобы голос было хорошо слышно</li>
+          <li>Как второй ИИ находит брак раньше, чем его увидят подписчики</li>
+          <li>Как выгрузить 4K с правильным цветокором и какую галочку включить в Instagram</li>
+        </ul>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bonus" id="bonus">
+  <div class="wrap wide bon">
+    <div class="bon-t">
+      <span class="kicker">Бонус к урокам</span>
+      <h2>Как перестать платить <span class="hand">дизайнеру</span> за обложки</h2>
+      <p class="bon-n"><s class="was">от 15 000 ₽</s><b>0 ₽</b></p>
+      <p class="bon-s">дизайнеру за 30 обложек в месяц. На Kwork одна обложка для рилс стоит от 500 ₽, а тебе их рисует ИИ</p>
+    </div>
+    <div class="bon-c">
+      <ul class="covers" tabindex="0" aria-label="Пять обложек, которые сделал ИИ">
+      <li><img src="img/obl_1.webp" width="420" height="746" loading="lazy" alt="Обложка «ИИ смонтировал целый рилс»"></li>
+      <li><img src="img/obl_2.webp" width="420" height="746" loading="lazy" alt="Обложка «Рилс от ИИ, 329 заявок»"></li>
+      <li><img src="img/obl_3.webp" width="420" height="746" loading="lazy" alt="Обложка «Монтаж за 4 минуты»"></li>
+      <li><img src="img/obl_4.webp" width="420" height="746" loading="lazy" alt="Обложка «ИИ монтирует по референсу»"></li>
+      <li><img src="img/obl_5.webp" width="420" height="746" loading="lazy" alt="Обложка «Отдал ИИ монтаж рилса»"></li>
+      </ul>
+      <p>Все пять сделал ИИ, я написал ему две фразы</p>
+    </div>
+    <div class="bon-v"><video class="loop" muted loop playsinline preload="none" poster="video/bonus_loop.jpg" aria-label="Бонус: ИИ сам открывает ChatGPT, рисует обложку и показывает пять вариантов"><source src="video/bonus_loop.mp4" type="video/mp4"></video></div>
+    <ul class="bon-l">
+      <li>Пишешь одну фразу, и ИИ сам открывает ChatGPT, рисует обложку и скачивает её в папку</li>
+      <li>Показываешь обложку, которая тебе нравится, и получаешь свои в том же стиле</li>
+      <li>Хватит и бесплатного ChatGPT, просто картинок в день там меньше</li>
+      <li>Ещё даю готовые фразы для пиксельных картинок, как в моих рилсах</li>
+    </ul>
+    <div class="cta"><a class="buy" href="#order" data-where="bonus">Забрать интенсив за <span class="nw" data-p>3 490 ₽</span></a></div>
+    <p class="src">Цены с kwork.ru, 12.12.2026</p>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <span class="kicker">Посмотри до покупки</span>
+    <h2>Как выглядит урок</h2>
+    <figure class="urok">
+      <video controls playsinline preload="none" poster="video/urok3_kusok_poster.jpg" width="1280" height="720" data-name="urok" aria-label="Кусок урока 3: рилс без звука, одна фраза для ИИ и тот же рилс с музыкой">
+        <source src="video/urok3_kusok.mp4" type="video/mp4"></video>
+    </figure>
+    <div class="chap">
+      <h3>Весь урок 3 по главам</h3>
+      <ol>
+        <li><b data-k="u3-start">0:00</b><span>Четыре шага до ленты</span></li>
+        <li><b data-k="u3-sound">0:32</b><span>Музыка, щелчки и клавиатура</span></li>
+        <li><b data-k="u3-say">1:17</b><span>Фраза для звука</span></li>
+        <li><b data-k="u3-result">2:00</b><span>Рилс с музыкой</span></li>
+        <li><b data-k="u3-otk">3:06</b><span>Второй ИИ проверяет первого</span></li>
+        <li><b data-k="u3-blink">4:22</b><span>Пример: моргнул на склейке</span></li>
+        <li><b data-k="u3-report">4:55</b><span>Что нашла проверка</span></li>
+        <li><b data-k="u3-color">5:33</b><span>4K и цветокор</span></li>
+        <li><b data-k="u3-insta">6:27</b><span>Галочка качества в Instagram</span></li>
+        <li><b data-k="u3-drive">6:56</b><span>С компьютера на телефон и в ленту</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec cream-2">
+  <div class="wrap">
+    <h2>«Но у меня так не получится»</h2>
+    <p class="lead">Скорее всего, сейчас в голове одна из этих мыслей</p>
+    <div class="obj"><h3>«Я не монтажёр»</h3><p>Я тоже. Ты не режешь руками, а пишешь ИИ, что сделать, и проверяешь результат</p></div>
+    <div class="obj"><h3>«Я не программист»</h3><p>Код пишет ИИ. Ты видишь в уроках, что я ему говорю, и повторяешь за мной</p></div>
+    <div class="obj"><h3>«У меня Mac»</h3><p>Подойдёт, нужна macOS 15 или новее. Я показываю на Windows, а ИИ поставит версии для Mac</p></div>
+    <div class="obj"><h3>«А на телефоне можно?»</h3><p>Нет. Снимаешь на телефон, а монтирует ИИ на компьютере</p></div>
+  </div>
+</section>
+
+<section class="sec cream">
+  <div class="wrap wide">
+    <h2>Уже в первый вечер у тебя будет</h2>
+    <ol class="evg">
+      <li><video class="loop" muted loop playsinline preload="none" poster="video/vecher1_loop.jpg" aria-label="Чистая склейка дубля «РЕПО»"><source src="video/vecher1_loop.mp4" type="video/mp4"></video><div><h3>Чистая склейка</h3><p>Снимаешь на телефон, пишешь ИИ одну фразу, и паузы с оговорками уходят сами</p></div></li>
+      <li><video class="loop" muted loop playsinline preload="none" poster="video/vecher2_loop.jpg" aria-label="Тот же дубль с графикой и субтитрами"><source src="video/vecher2_loop.mp4" type="video/mp4"></video><div><h3>Субтитры, графика и звук</h3><p>Как в моих рилсах, без единой ручной склейки</p></div></li>
+      <li><video class="loop" muted loop playsinline preload="none" poster="video/vecher3_loop.jpg" aria-label="Готовый рилс"><source src="video/vecher3_loop.mp4" type="video/mp4"></video><div><h3>Свой рилс в 4K</h3><p>Выкладываешь, и та же система остаётся на каждый следующий, хоть на каждый день</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="guar">
+  <div class="wrap wide guar-in">
+    <p class="guar-n"><b>7</b> дней</p>
+    <div>
+      <h2>Гарантия</h2>
+      <p>Если за 7 дней поймёшь, что интенсив тебе не подходит, <a class="ask" href="https://t.me/rufinlog_guides_bot?start=vopros_sait">напиши мне</a>, и я верну <span class="nw" data-p>3 490 ₽</span>. Без вопросов «а что не понравилось»</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <h2>«Окей, беру. Что дальше?»</h2>
+    <div class="steps">
+      <div class="step"><b>шаг<span>01</span></b><p>Оплачиваешь <span class="nw" data-p>3 490 ₽</span>, один раз</p></div>
+      <div class="step"><b>шаг<span>02</span></b><p>Сразу получаешь в Telegram ссылку на закрытую страницу с уроками</p></div>
+      <div class="step"><b>шаг<span>03</span></b><p>Смотришь уроки, все видео идут около часа</p></div>
+      <div class="step"><b>шаг<span>04</span></b><p>Снимаешь дубль и монтируешь свой первый рилс через ИИ</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec cream">
+  <div class="wrap">
+    <h2>«Сколько ещё придётся заплатить?»</h2>
+    <p>Мне больше ничего. <mark>Один платёж <span class="nw" data-p>3 490 ₽</span></mark>, без подписки и автоплатежей. Уроки остаются у тебя навсегда</p>
+    <p>Отдельно платишь только за ИИ: Claude Code есть лишь в платных тарифах Claude, а в бесплатном ChatGPT у Codex маленькие лимиты. Это их цена, мне её платить не нужно</p>
+    <h2 style="margin-top:48px">«А <span class="nw" data-p>3 490 ₽</span> того стоят?»</h2>
+    <p>Посчитай на себе. Рилс каждый день и 4 часа монтажа на каждый: это 120 часов в месяц</p>
+    <p>Через ИИ те же 30 рилсов по 4 минуты: 2 часа и проверка готового</p>
+    <p><mark>118 часов в месяц остаются тебе</mark>, а платишь ты один раз</p>
+    <p>И 30 обложек: у дизайнера на Kwork это от 15 000 ₽ в месяц, а в бонусе их делает ИИ</p>
+  </div>
+</section>
+
+<section class="sec cream-2">
+  <div class="wrap">
+    <h2>Было и стало</h2>
+    <div class="vs">
+      <div class="before"><h3>Без интенсива</h3><p>Дубль лежит в галерее. Монтаж съедает вечер или деньги, а рилс выходит раз в неделю</p></div>
+      <div class="after"><h3>С интенсивом</h3><p>Снимаешь дубль, отдаёшь ИИ и проверяешь готовое. Рилс можно выкладывать хоть каждый день</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark order" id="order">
+  <div class="wrap">
+    <h2>Да, хочу монтировать <span class="hand">через ИИ</span></h2>
+    <div class="chips">
+      <div class="chip"><i>1</i><b>Оплата</b><span><span class="nw" data-p>3 490 ₽</span> один раз</span></div>
+      <div class="chip"><i>2</i><b>Доступ</b><span>сразу в Telegram</span></div>
+      <div class="chip"><i>3</i><b>Час</b><span>все видео</span></div>
+    </div>
+    <ul class="checks">
+      <li>1 час видео: 3 урока + 1 бонус</li>
+      <li>Закрытая страница: конспект, главы, фразы для ИИ и файлы под каждым видео</li>
+      <li>Бонус: как перестать платить дизайнеру за обложки</li>
+      <li>Доступ навсегда</li>
+      <li>Гарантия 7 дней</li>
+    </ul>
+    <div class="price"><s class="was if-early">4 990 ₽</s><b><span class="nw" data-p>3 490 ₽</span></b><span><span class="if-early">один платёж · цена <span class="nw">до 31 декабря</span>, потом <span class="nw">4 990 ₽</span></span><span class="if-late">один платёж</span></span></div>
+    <div class="tmr-box if-early"><p>До повышения цены осталось</p><div class="tmr" aria-hidden="true"><span><b data-t="d">00</b>дн</span><span><b data-t="h">00</b>ч</span><span><b data-t="m">00</b>мин</span><span><b data-t="s">00</b>сек</span></div></div>
+    <a class="buy" id="pay" href="#order" data-where="order">Забрать интенсив за <span class="nw" data-p>3 490 ₽</span></a>
+    <p class="fine">Оплата картой или по СБП через Tribute</p>
+    <p class="fine">Интенсив rufinlog «Монтаж рилсов через ИИ»: 3 урока и бонус в записи на закрытой странице</p>
+  </div>
+</section>
+
+<section class="sec cream ps">
+  <div class="wrap">
+    <h3>PS:</h3>
+    <p>Если ты долистал сюда, коротко: я показываю, как ИИ монтирует мои рилсы от сырого дубля до 4K, и ты повторяешь у себя. 3 урока и бонус, после которого дизайнер обложек тебе не нужен. <span class="nw" data-p>3 490 ₽</span> один раз</p>
+    <h3>PPS:</h3>
+    <p>Смонтируй следующий рилс уже через ИИ. Иначе ещё один дубль останется лежать в галерее</p>
+    <div class="cta"><a class="buy" href="#order" data-where="ps">Забрать интенсив за <span class="nw" data-p>3 490 ₽</span></a></div>
+  </div>
+</section>
+
+<section class="sec cream-2">
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <details><summary>Нужен опыт монтажа?</summary><p>Нет. Резать руками не придётся, ты говоришь ИИ, что сделать</p></details>
+    <details><summary>Нужны Premiere или CapCut?</summary><p>Нет. Всё, что нужно для монтажа, ИИ ставит сам и спрашивает перед каждой установкой</p></details>
+    <details><summary>Какой ИИ нужен?</summary><p>Codex в приложении ChatGPT или Claude Code в приложении Claude, на компьютере. Если аккаунта в Claude у тебя никогда не было, советую ChatGPT и Codex. Если аккаунт в Claude уже есть, оставайся в Claude Code</p></details>
+    <details><summary>Сколько времени уйдёт?</summary><p>Все видео вместе идут около часа. Первый свой рилс лучше собирать вечером, без спешки</p></details>
+    <details><summary>Как я получу доступ?</summary><p>На странице оплаты войди через Telegram. Сразу после оплаты бот @tribute пришлёт туда ссылку на закрытую страницу с уроками</p></details>
+    <details><summary>Чем можно оплатить?</summary><p>Картой или по СБП. Оплату принимает Tribute, сервис для авторов в Telegram</p></details>
+    <details><summary>Что, если застряну?</summary><p>Вставь ошибку или скриншот в тот же чат. ИИ видит твою папку, сам найдёт, в чём дело, и исправит</p></details>
+    <details><summary>Остался вопрос?</summary><p><a class="ask" href="https://t.me/rufinlog_guides_bot?start=vopros_sait">Напиши мне в Telegram</a>, отвечу лично</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Илья Руфин · <a href="https://t.me/rufinlog">t.me/rufinlog</a> · <a href="https://rufinlog.ru/">rufinlog.ru</a></p>
+    <p>Оплату принимает Tribute по своим <a href="https://tribute.tg/terms/">условиям</a></p>
+    <p>Один платёж <span class="nw" data-p>3 490 ₽</span> · без подписки и автоплатежей</p>
+  </div>
+</footer>
+
+<dialog class="player" id="player" aria-label="Рилс со звуком">
+  <div class="player-box"><video id="player-video" controls playsinline preload="none"></video></div>
+  <button class="player-close" type="button" aria-label="Закрыть">×</button>
+</dialog>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <a class="buy" href="#order" tabindex="-1" data-where="sticky">Забрать интенсив за <span class="nw" data-p>3 490 ₽</span></a>
+  <small><span class="if-early">один платёж · цена вырастет через <span class="nw" data-left></span></span><span class="if-late">один платёж · доступ навсегда</span></small>
+</div>
+
+<script>
+{
+  var PAY_URL = "https://web.tribute.tg/p/NO6";
+  if (PAY_URL) {
+    document.querySelectorAll("a.buy").forEach(function (a) { a.href = PAY_URL; a.rel = "noopener"; });
+  }
+  (function () {
+    var END = Date.parse("2027-01-01T00:00:00+03:00"), LATE = "4 990 ₽";
+    var cells = document.querySelectorAll("[data-t]"), left = document.querySelectorAll("[data-left]");
+    function two(n) { return (n < 10 ? "0" : "") + n; }
+    function tick() {
+      var s = Math.floor((END - Date.now()) / 1000);
+      if (s <= 0) {
+        clearInterval(timer);
+        document.documentElement.classList.add("late");
+        document.querySelectorAll("[data-p]").forEach(function (el) { el.textContent = LATE; });
+        return;
+      }
+      var v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
+      cells.forEach(function (c) { c.textContent = two(v[c.dataset.t]); });
+      var t = (v.d ? v.d + "\u00a0дн " : "") + two(v.h) + ":" + two(v.m) + ":" + two(v.s);
+      left.forEach(function (el) { el.textContent = t; });
+    }
+    var timer = setInterval(tick, 1000);
+    tick();
+  })();
+  var MOTION = !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window;
+  if (MOTION) document.documentElement.classList.add("js-motion");
+
+  (function () {
+    var bar = document.getElementById("sticky"), hero = document.querySelector(".hero"), order = document.getElementById("order");
+    if (!("IntersectionObserver" in window)) return;
+    var heroOut = false, orderIn = false;
+    function sync() { var on = heroOut && !orderIn; bar.classList.toggle("show", on); bar.setAttribute("aria-hidden", on ? "false" : "true");
+      bar.querySelector("a").tabIndex = on ? 0 : -1; }
+    new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; sync(); }).observe(hero);
+    new IntersectionObserver(function (e) { orderIn = e[0].isIntersecting; sync(); }, { rootMargin: "0px 0px -20% 0px" }).observe(order);
+  })();
+
+  (function () {
+    if (!MOTION) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+        else e.target.pause();
+      });
+    }, { threshold: 0.35 });
+    document.querySelectorAll("video.loop").forEach(function (v) { io.observe(v); });
+  })();
+
+  var countUp = function (el) {
+    if (!MOTION || el.dataset.done) return;
+    var to = parseInt(el.textContent.replace(/\D/g, ""), 10), t0 = null;
+    if (!to) return;
+    el.dataset.done = "1";
+    function frame(t) {
+      if (t0 === null) t0 = t;
+      var k = Math.min(1, (t - t0) / 900), v = Math.round(to * (1 - Math.pow(1 - k, 3)));
+      el.textContent = v.toLocaleString("ru-RU");
+      if (k < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  };
+  (function () {
+    if (!MOTION) return;
+    var bars = document.querySelectorAll(".bar i");
+    bars.forEach(function (b) { b.style.setProperty("--s", "0"); });
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.querySelectorAll(".cnt").forEach(countUp);
+        var b = e.target.querySelector(".bar i"); if (b) b.style.setProperty("--s", "1");
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll(".stat").forEach(function (s) { io.observe(s); });
+    var io3 = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.querySelectorAll(".cnt").forEach(countUp); io3.unobserve(e.target); } }); }, { threshold: 0.5 });
+    document.querySelectorAll(".figs-row").forEach(function (r) { io3.observe(r); });
+    var big = document.querySelector(".letter .big .cnt");
+    var io2 = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { countUp(big); io2.disconnect(); } }, { threshold: 1 });
+    if (big) io2.observe(big);
+  })();
+
+  (function () {
+    var lis = document.querySelectorAll(".path li"), path = document.querySelector(".path");
+    if (!MOTION) { lis.forEach(function (li) { li.classList.add("on"); }); return; }
+    var io = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return;
+      io.disconnect();
+      lis.forEach(function (li, i) { setTimeout(function () { li.classList.add("on"); li.querySelectorAll(".cnt").forEach(countUp); }, 500 * i); });
+    }, { threshold: 0.45 });
+    if (path) io.observe(path);
+  })();
+
+  (function () {
+    var dlg = document.getElementById("player"), pv = document.getElementById("player-video");
+    function close() { pv.pause(); pv.removeAttribute("src"); pv.load(); if (dlg.open) dlg.close(); }
+    document.querySelectorAll("button.reel").forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (typeof dlg.showModal !== "function") { window.location.href = b.dataset.full; return; }
+        pv.poster = b.querySelector("video").poster; pv.src = b.dataset.full; pv.muted = false;
+        dlg.showModal();
+        var p = pv.play(); if (p && p.catch) p.catch(function () {});
+      });
+    });
+    dlg.querySelector(".player-close").addEventListener("click", close);
+    dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target.className === "player-box") close(); });
+    dlg.addEventListener("close", function () { pv.pause(); });
+  })();
+}
+</script>
+
+<script>
+(function () {
+  var PAGE = "montazh";
+  var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  var ENDPOINT = local ? "http://127.0.0.1:8787/t" : "https://rufinlog-bot.rufinlog-bot.workers.dev/t";
+  if (navigator.doNotTrack === "1" || location.protocol === "file:" || (local && !/[?&]track=1/.test(location.search))) return;
+  if (!navigator.sendBeacon) return;
+
+  function store(s, k, v) { try { if (v === undefined) return s.getItem(k); s.setItem(k, v); } catch (e) {} return v; }
+  function rid() { return window.crypto && crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now(); }
+  var vid = store(localStorage, "rufinlog-vid") || store(localStorage, "rufinlog-vid", rid());
+  var load = rid().slice(0, 8);
+
+  var params = new URLSearchParams(location.search), meTok = params.get("me");
+  var src = params.get("src") || params.get("utm_source");
+  if (!src) {
+    var ref = document.referrer;
+    src = store(sessionStorage, "rufinlog-src") ||
+      (!ref ? "direct" : /instagram/i.test(ref) ? "ig" : /t\.me|telegram/i.test(ref) ? "tg" : ref.indexOf(location.origin) === 0 ? "direct" : "ref:" + new URL(ref).hostname.replace(/^www\./, ""));
+  }
+  src = src.toLowerCase().slice(0, 40);
+  store(sessionStorage, "rufinlog-src", src);
+  if (params.has("src") || params.has("utm_source") || meTok) {
+    params.delete("src"); params.delete("utm_source"); params.delete("me");
+    var q = params.toString();
+    history.replaceState(history.state, "", location.pathname + (q ? "?" + q : "") + location.hash);
+  }
+
+  function send(e, d, n) { try { navigator.sendBeacon(ENDPOINT, JSON.stringify({ v: vid, p: PAGE, s: src, e: e, d: d, n: n })); } catch (err) {} }
+  send("view", document.referrer ? new URL(document.referrer).hostname : "");
+  if (meTok) send("me", meTok.slice(0, 64));
+
+  var STEPS = [[".letter", 1], ["#demo", 2], [".card", 3], [".guar", 4], ["#order", 5]];
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { send("step", "step" + e.target.dataset.step); io.unobserve(e.target); } });
+    }, { threshold: 0.35 });
+    STEPS.forEach(function (s) { var el = document.querySelector(s[0]); if (el) { el.dataset.step = s[1]; io.observe(el); } });
+  }
+
+  var marks = [25, 50, 75, 100], ticking = false;
+  window.addEventListener("scroll", function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var h = document.documentElement.scrollHeight - innerHeight, pct = h > 0 ? Math.round(scrollY / h * 100) : 100;
+      while (marks.length && pct >= marks[0] - 2) send("scroll", "", marks.shift());
+    });
+  }, { passive: true });
+
+  var shownAt = document.visibilityState === "visible" ? Date.now() : 0, total = 0;
+  function flush() {
+    if (shownAt) { total += Date.now() - shownAt; shownAt = 0; }
+    if (total > 1500) send("time", load, Math.round(total / 1000));
+  }
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") flush(); else shownAt = Date.now(); });
+  window.addEventListener("pagehide", flush);
+
+  document.addEventListener("click", function (ev) {
+    var t = ev.target.closest("a, button");
+    if (!t) return;
+    if (t.matches("a.buy")) send("club", "buy:" + (t.dataset.where || "?"));
+    else if (t.matches("button.reel")) send("link", "play:" + t.dataset.name);
+    else if (t.matches("a.ask")) send("link", "vopros");
+    else if (t.matches("a[href*='t.me/rufinlog']")) send("tg");
+    else if (t.matches("a[href^='http']")) send("link", new URL(t.href).hostname);
+  }, true);
+  var urok = document.querySelector("video[data-name='urok']");
+  if (urok) urok.addEventListener("play", function once() { send("link", "play:urok"); urok.removeEventListener("play", once); });
+})();
+</script>
+</body>
+</html>
