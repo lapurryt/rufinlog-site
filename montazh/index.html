@@ -145,6 +145,7 @@
   .player-box { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
     padding: calc(64px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom)); }
   .player video { max-width: 100%; max-height: 100%; aspect-ratio: 9 / 16; border-radius: 16px; background: #000; }
+  .player video.wide { width: min(100%, 1080px, calc((100vh - 140px) * 1.2)); aspect-ratio: 6 / 5; }
   .player-close { position: fixed; top: calc(12px + env(safe-area-inset-top)); right: 12px; width: 44px; height: 44px; border: 0;
     border-radius: 50%; background: rgba(255, 255, 255, .18); color: #fff; font: 400 28px/44px var(--body); cursor: pointer; }
   .player-close:focus-visible { outline: 3px solid var(--marker); outline-offset: 2px; }
@@ -299,7 +300,9 @@
   .les li::marker { color: var(--accent); }
   .les:last-child { border-bottom: 0; padding-bottom: 0; }
   .les-v { grid-column: 1 / -1; margin-bottom: 20px; }
-  .les-v video, .bon-v video { width: 100%; aspect-ratio: 832 / 694; object-fit: cover; border-radius: 16px; background: var(--dark); box-shadow: 0 0 0 1px var(--line), 0 12px 28px rgba(20, 20, 19, .12); }
+  
+  .reel.prev { aspect-ratio: 6 / 5; border-radius: 16px; background: var(--cream-2); }
+  .prev .play { box-shadow: 0 0 0 1px rgba(255, 253, 249, .28); }
 
   
   .bonus { background: var(--accent); color: #fff; overflow: hidden; }
@@ -688,7 +691,10 @@
       <div><b>22</b><span>фразы для ИИ, копируешь и отправляешь</span></div>
     </div>
     <div class="lessons">
-      <div class="les"><div class="les-v"><video class="loop" muted loop playsinline preload="none" poster="video/urok1_loop.jpg" aria-label="Урок 1: ИИ вычёркивает неудачные попытки и собирает склейку"><source src="video/urok1_loop.mp4" type="video/mp4"></video></div><span class="n" aria-hidden="true">1</span><div>
+      <div class="les"><div class="les-v"><button class="reel prev" type="button" data-wide data-full="video/urok1_prev.mp4" data-name="prev1" aria-label="Превью урока 1: сырой дубль, одна фраза для ИИ и готовая чистая склейка. Смотреть со звуком">
+          <video class="loop" muted loop playsinline preload="none" poster="video/urok1_prev.jpg" width="1080" height="900" aria-hidden="true"><source src="video/urok1_prev.mp4" type="video/mp4"></video>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком, 28 сек</span>
+        </button></div><span class="n" aria-hidden="true">1</span><div>
         <p class="card-k">Урок 1 · 16 минут</p>
         <h3>Из сырого дубля в склейку</h3>
         <ul>
@@ -697,7 +703,10 @@
           <li>Паузы и оговорки уходят без единой ручной склейки</li>
         </ul>
       </div></div>
-      <div class="les"><div class="les-v"><video class="loop" muted loop playsinline preload="none" poster="video/urok2_loop.jpg" aria-label="Урок 2: раскадровка и готовый рилс с субтитрами"><source src="video/urok2_loop.mp4" type="video/mp4"></video></div><span class="n" aria-hidden="true">2</span><div>
+      <div class="les"><div class="les-v"><button class="reel prev" type="button" data-wide data-full="video/urok2_prev.mp4" data-name="prev2" aria-label="Превью урока 2: из дубля получается рилс с графикой и субтитрами. Смотреть со звуком">
+          <video class="loop" muted loop playsinline preload="none" poster="video/urok2_prev.jpg" width="1080" height="900" aria-hidden="true"><source src="video/urok2_prev.mp4" type="video/mp4"></video>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком, 29 сек</span>
+        </button></div><span class="n" aria-hidden="true">2</span><div>
         <p class="card-k">Урок 2 · 20 минут</p>
         <h3>Субтитры, сплит и референсы</h3>
         <ul>
@@ -707,7 +716,10 @@
           <li>Файл вкуса: ИИ записывает твои правки и больше так не делает</li>
         </ul>
       </div></div>
-      <div class="les"><div class="les-v"><video class="loop" muted loop playsinline preload="none" poster="video/urok3_loop.jpg" aria-label="Урок 3: рилс с музыкой и проверка вторым ИИ"><source src="video/urok3_loop.mp4" type="video/mp4"></video></div><span class="n" aria-hidden="true">3</span><div>
+      <div class="les"><div class="les-v"><button class="reel prev" type="button" data-wide data-full="video/urok3_prev.mp4" data-name="prev3" aria-label="Превью урока 3: музыка, проверка брака вторым ИИ и галочка качества в Instagram. Смотреть со звуком">
+          <video class="loop" muted loop playsinline preload="none" poster="video/urok3_prev.jpg" width="1080" height="900" aria-hidden="true"><source src="video/urok3_prev.mp4" type="video/mp4"></video>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком, 31 сек</span>
+        </button></div><span class="n" aria-hidden="true">3</span><div>
         <p class="card-k">Урок 3 · 8 минут</p>
         <h3>Звук, проверка и выпуск</h3>
         <ul>
@@ -738,7 +750,10 @@
       </ul>
       <p>Все пять сделал ИИ, я написал ему две фразы</p>
     </div>
-    <div class="bon-v"><video class="loop" muted loop playsinline preload="none" poster="video/bonus_loop.jpg" aria-label="Бонус: ИИ сам открывает ChatGPT, рисует обложку и показывает пять вариантов"><source src="video/bonus_loop.mp4" type="video/mp4"></video></div>
+    <div class="bon-v"><button class="reel prev" type="button" data-wide data-full="video/bonus_prev.mp4" data-name="prev4" aria-label="Превью бонуса: ИИ сам открывает ChatGPT и рисует пять обложек. Смотреть со звуком">
+        <video class="loop" muted loop playsinline preload="none" poster="video/bonus_prev.jpg" width="1080" height="900" aria-hidden="true"><source src="video/bonus_prev.mp4" type="video/mp4"></video>
+        <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Со звуком, 29 сек</span>
+      </button></div>
     <ul class="bon-l">
       <li>Пишешь одну фразу, и ИИ сам открывает ChatGPT, рисует обложку и скачивает её в папку</li>
       <li>Показываешь обложку, которая тебе нравится, и получаешь свои в том же стиле</li>
@@ -898,7 +913,7 @@
   </div>
 </footer>
 
-<dialog class="player" id="player" aria-label="Рилс со звуком">
+<dialog class="player" id="player" aria-label="Видео со звуком">
   <div class="player-box"><video id="player-video" controls playsinline preload="none"></video></div>
   <button class="player-close" type="button" aria-label="Закрыть">×</button>
 </dialog>
@@ -1008,7 +1023,7 @@
     document.querySelectorAll("button.reel").forEach(function (b) {
       b.addEventListener("click", function () {
         if (typeof dlg.showModal !== "function") { window.location.href = b.dataset.full; return; }
-        pv.poster = b.querySelector("video").poster; pv.src = b.dataset.full; pv.muted = false;
+        pv.classList.toggle("wide", b.hasAttribute("data-wide")); pv.poster = b.dataset.poster || b.querySelector("video").poster; pv.src = b.dataset.full; pv.muted = false;
         dlg.showModal();
         var p = pv.play(); if (p && p.catch) p.catch(function () {});
       });
