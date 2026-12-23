@@ -743,3 +743,13 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   -webkit-mask-image: -webkit-radial-gradient(white, black); box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 12px 30px -16px rgba(0, 0, 0, .3); }
 .clip video, .clip img { display: block; width: 100%; height: auto; }
 @media (prefers-color-scheme: dark) { .clip { box-shadow: 0 0 0 1px rgba(255, 255, 255, .08), 0 12px 30px -16px rgba(0, 0, 0, .6); } }
+
+/* the intensive card, one per guide («да во все», 23.12): the same text everywhere, after the first finished step.
+   The clip is <video data-clip preload="none">: guide.js loads and plays it only while it is on screen */
+.sam { display: grid; grid-template-columns: 112px 1fr; gap: 16px; align-items: center; margin-top: 12px; padding: 16px; border-radius: var(--r-card); background: var(--card); color: var(--text); text-decoration: none; }
+.sam:hover { text-decoration: none; }
+.sam:active { background: var(--code-bg); }
+.sam video { display: block; width: 112px; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; background: #000; }
+.sam h2 { margin: 0; font-size: 1.1765rem; line-height: 1.25; }
+.sam p { margin: 8px 0 12px; color: var(--text-2); font-size: .9412rem; line-height: 1.4; }
+.sam span { color: var(--link); font-size: .9412rem; font-weight: 600; }
