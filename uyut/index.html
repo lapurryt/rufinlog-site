@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>112 команд ChatGPT для дома | rufinlog</title>
+<meta name="description" content="Пять команд из ролика и ещё 107: стиль, цвет, комнаты, планировка, ремонт, покупки, дом и участок. Копируются одной кнопкой">
+<meta property="og:title" content="112 команд ChatGPT для дома">
+<meta property="og:description" content="Пять команд из ролика и ещё 107: стиль, цвет, комнаты, планировка, ремонт, покупки, дом и участок. Копируются одной кнопкой">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/zashchita/podarok/stranica.py (23.12), don't edit by hand. Shared style.css untouched */
+.start { background: var(--card); border-radius: var(--r-card); padding: 20px 18px 18px; }
+.start h2 { margin: 0 0 6px; }
+.start-sub { margin: 0 0 4px; color: var(--text-2); font-size: .9412rem; }
+.start .button { display: flex; width: 100%; border: 0; cursor: pointer; }
+.start .copy.button.done { color: #fff; background: var(--ok); }
+.start .copy.button:hover { text-decoration: none; }
+.start .button.second { background: var(--pill); color: var(--text); margin-top: 8px; }
+.start-note { margin: 14px 0 0; color: var(--text-2); font-size: .8824rem; text-align: center; }
+.three { list-style: none; counter-reset: s; margin: 16px 0 4px; padding: 0; }
+.three li { counter-increment: s; position: relative; padding: 5px 0 5px 36px; min-height: 34px; }
+.three li::before { content: counter(s); position: absolute; left: 0; top: 5px; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--text); color: var(--bg); font: 600 .8235rem/24px var(--font); text-align: center; }
+.whole { position: relative; max-height: 132px; overflow: hidden; margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--code-bg); }
+.whole .say { display: block; white-space: pre-line; font-size: .8235rem; line-height: 1.5; color: var(--text-2); overflow-wrap: anywhere; }
+.whole::after { content: ""; position: absolute; inset: auto 0 0; height: 56px; background: linear-gradient(transparent, var(--code-bg)); }
+.whole.open { max-height: 60vh; overflow: auto; -webkit-overflow-scrolling: touch; }
+.whole.open::after { display: none; }
+.whole-more { display: block; margin: 4px auto 0; min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--link); font: 400 .8824rem/1 var(--font); cursor: pointer; }
+.parts { padding: 0 18px 12px; }
+.part { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--sep); position: relative; }
+.part-name { font-size: .9412rem; padding: 8px 0; }
+.kcard { background: var(--card); border-radius: var(--r-card); overflow: hidden; }
+.kcard + .kcard { margin-top: 14px; }
+.kcard figure { margin: 0; padding: 18px 18px 0; background: #E9E9EB; }
+.kcard img { display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 0; }
+.kcard-in { padding: 16px 18px 18px; }
+.kcard .step { margin: 0; }
+.kcard .row.cmd { padding: 0; min-height: 48px; }
+.kcard .row.cmd .kod-text code { font-size: 1.1765rem; }
+.kcard p { margin: 0; }
+.kcard .khow { margin-top: 6px; color: var(--text-2); font-size: .9412rem; }
+.khow code, .three code, .fix p code { white-space: nowrap; }
+.kcard-note { color: var(--text-2); font-size: .8824rem; margin: 12px 4px 0; }
+.row.cmd.kod { align-items: center; }
+.kod-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 8px 0; position: relative; }
+.row.cmd .kod-text code { flex: none; padding: 0; white-space: normal; font-size: .9412rem; font-weight: 600; }
+.kod-text small { color: var(--text-2); font-size: .8824rem; line-height: 1.4; }
+.find { display: block; width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 16px; border: 1px solid var(--sep); border-radius: 14px;
+  background: var(--card); color: var(--text); font: 400 1rem/1.2 var(--font); -webkit-appearance: none; appearance: none; }
+.find::placeholder { color: var(--text-2); opacity: 1; }
+.find:focus { outline: 2px solid var(--link); outline-offset: 1px; }
+.found { margin: 8px 4px 0; min-height: 1.4em; color: var(--text-2); font-size: .8824rem; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+.jump a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px;
+  background: var(--pill); color: var(--text); font-size: .8824rem; text-decoration: none; }
+.jump a span { color: var(--text-2); }
+.jump a:hover { text-decoration: underline; }
+.razdel { padding-top: 28px; }
+section[id] { scroll-margin-top: 16px; }
+[hidden] { display: none !important; }
+.no-js .find, .no-js .whole-more { display: none; }
+.kcard.pair figure { position: relative; padding: 0; }
+.kcard.pair img { width: 100%; border-radius: 0; }
+.ba { position: absolute; top: 10px; left: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(0, 0, 0, .62); color: #fff; font: 600 .7647rem/1.3 var(--font); }
+.ba.b { left: calc(50% + 10px); }
+@media (min-width: 620px) {
+  .kcard:not(.pair) { display: grid; grid-template-columns: 260px 1fr; }
+  .kcard:not(.pair) figure { display: flex; align-items: center; padding: 18px; }
+  .kcard-in { align-self: center; padding: 20px 22px; }
+}
+@media (prefers-color-scheme: dark) { .kcard figure { background: #2C2C2E; } }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>112 команд ChatGPT для дома</h1>
+    <p class="sub">Вставь одно сообщение, потом присылай фото и короткую команду: новый стиль, ремонт, мебель по размеру, участок</p>
+    <p class="meta">Пять из ролика и ещё 107</p>
+  </header>
+
+  <section class="start row" id="vstav">
+    <h2>Вставь это в ChatGPT</h2>
+    <p class="start-sub">Без этого сообщения ChatGPT команды не знает</p>
+    <div class="copy-all">
+      <button type="button" class="copy button">Скопировать все команды</button>
+      <div class="whole" id="whole"><span class="say">Я буду присылать фото своего дома или комнаты и писать команду. Запомни, что делает каждая. На всех картинках сохраняй стены, окна, двери и ракурс как на моём фото. Комнату, дом и участок показывай картинкой, а не словами. Цены и товары ищи в интернете, давай ссылки, ничего не выдумывай. Если страны рядом нет, бери Россию и рубли. Не хватает фото или размера, спроси
+
+ИЗ РОЛИКА
+/редизайн: перерисуй мой дом или комнату в другом стиле и покажи картинкой. Стиль я напишу рядом, а если не напишу, выбери сам и назови его
+/мебель: обставь пустую комнату мебелью в реальном масштабе и покажи картинкой
+/фасад: покажи картинкой, как дом будет выглядеть после обновления снаружи, и дай список изменений от самых дешёвых к дорогим
+/вечер: преврати дневное фото в вечерний кадр, тёплый свет в окнах и небо после заката
+/новый год: укрась дом или комнату к Новому году и покажи картинкой. Если есть оба фото, сделай две: снаружи и внутри
+
+СТИЛЬ
+/дорого: найди самые дешёвые изменения, с которыми комната будет выглядеть заметно дороже, и покажи результат картинкой
+/пинтерест: сделай из комнаты картинку уровня Pinterest и перечисли цвета, мебель, свет и текстиль
+/сканди: покажи комнату в скандинавском стиле: белые стены, светлое дерево, тёплый текстиль
+/лофт: покажи комнату в стиле лофт: кирпич, чёрный металл, тёмное дерево, лампы на виду
+/джапанди: покажи комнату в стиле джапанди: низкая мебель, дуб, лён, спокойный беж
+/классика: покажи комнату в классическом стиле: лепнина, симметрия, спокойные цвета
+/минимализм: покажи комнату, где осталось только нужное: два цвета и спрятанное хранение
+/шале: покажи комнату как в доме в горах: дерево, камень, шерсть, тёплый свет
+/ретро: покажи комнату в духе шестидесятых: мебель на тонких ножках, горчичный, тёплое дерево
+/три_стиля: покажи мою комнату в трёх стилях одной картинкой и подпиши каждый
+/мой_стиль: рядом три картинки, которые мне нравятся. Назови общий стиль, цвета и материалы
+
+ЦВЕТ И СВЕТ
+/свет: подбери цвета стен, температуру ламп, светильники и шторы под эту комнату
+/стены: рядом цвет. Покажи мою комнату с такими стенами днём и вечером
+/палитра: подбери пять цветов: стены, мебель, текстиль, дерево, акцент, и покажи
+/обои: рядом рисунок обоев. Покажи их на стене и скажи, на какую клеить
+/акцент: выдели одну стену цветом или деревом, покажи и объясни, почему именно её
+/краска: рядом цвет. Найди три похожих оттенка в продаже и скажи, как проверить их дома
+/шторы: покажи три варианта штор одной картинкой и скажи, какой длины их брать
+/ковры: подбери ковёр: размер, цвет, форма. Покажи, как он ляжет под мебель
+/текстиль: добавь плед, подушки и покрывало под цвета комнаты и дай список
+/лампы: покажи, куда поставить лампы, чтобы вечером было уютно и без люстры
+/темно: комната тёмная. Сделай её светлее без ремонта и объясни, за счёт чего
+/картины: скажи, что повесить на стены, какого размера и на какой высоте
+/пол: рядом материал или цвет. Покажи комнату с таким полом и скажи, подойдёт ли он к мебели
+
+КОМНАТЫ
+/кухня: обнови кухню, не двигая плиту, мойку и трубы, и дай список изменений по цене
+/спальня: покажи спальню спокойнее: свет, текстиль, ничего лишнего перед глазами
+/гостиная: покажи гостиную, где удобно смотреть кино и сидеть с гостями
+/детская: рядом возраст ребёнка. Покажи детскую с местом для сна, игр, уроков и вещей
+/двое_детей: рядом возраст детей. Раздели детскую на двоих, чтобы у каждого был свой угол
+/подростковая: рядом возраст и увлечения. Покажи комнату, которая понравится подростку
+/ванная: обнови ванную без замены плитки и труб и дай список покупок
+/прихожая: покажи прихожую, где помещаются куртки, обувь и зеркало
+/балкон: рядом, для чего он мне. Покажи балкон с мебелью и светом
+/студия: раздели студию на сон, еду и работу. Покажи комнату и план сверху
+/кабинет: найди место для работы, покажи стол и свет и скажи, что спрятать из кадра звонка
+/гардероб: найди место под гардероб и распиши полки, штанги и ящики
+/аренда: обнови съёмную квартиру без ремонта и дырок в стенах, вещами, которые заберу с собой
+/питомец: рядом, кто живёт со мной. Покажи удобную ему комнату и скажи, что для него опасно
+
+ПЛАНИРОВКА И ПОРЯДОК
+/план: скажи, что в комнате убрать, передвинуть, перекрасить и заменить, по порядку важности. Сначала спроси мой бюджет и стиль
+/перестановка: предложи новую расстановку из мебели, которая у меня уже есть, объясни, куда поставить каждый крупный предмет, и покажи картинкой
+/аудит: разбери все фото комнат, которые я пришлю, вместе. Найди, что не сочетается, и скажи, что менять первым
+/размеры: рядом размеры комнаты. Скажи, какая мебель встанет и сколько оставить на проходы
+/влезет: рядом размеры вещи и место для неё. Скажи, встанет ли она и пройдёт ли в дверь
+/примерь: рядом фото вещи и фото комнаты. Поставь её в комнату в настоящем размере
+/сверху: рядом размеры комнаты. Нарисуй её план сверху с мебелью
+/хранение: найди, где спрятать вещи, и покажи комнату с закрытым хранением
+/простор: комната кажется тесной. Скажи, из-за чего, и покажи её просторнее
+/зоны: рядом два занятия. Раздели комнату на две зоны без стены и покажи
+/лишнее: скажи, что портит комнату, и покажи её без этого
+/порядок: покажи комнату убранной и дай план уборки по шагам
+/хлам: рядом фото шкафа. Скажи, что оставить, отдать и выбросить и как разложить остальное
+/телевизор: рядом диагональ и расстояние до дивана. Скажи, не велик ли он и на какой высоте вешать
+/розетки: скажи, где нужны розетки и выключатели, если мебель встанет как на фото
+
+РЕМОНТ
+/бюджет: переделай комнату в сумму, которую я напишу рядом, и покажи картинкой. Раздели покупки на обязательные, самые заметные и необязательные
+/смета: рядом город, размеры и что меняем. Составь смету: материалы, работа, запас. Цены со ссылками
+/этапы: рядом, что будем делать. Распиши работы по порядку и сколько чему сохнуть
+/материалы: рядом размеры. Посчитай с запасом краску, обои или плитку и покажи расчёт
+/руками: рядом задача. Скажи, что сделать своими руками, а на что звать мастера
+/мастер: рядом работа. Дай десять вопросов мастеру и скажи, что записать в договор
+/брак: рядом фото готовой работы. Скажи, что похоже на брак и что переделать
+/трещина: рядом фото трещины или плесени. Скажи, от чего это бывает, опасно ли и кого звать
+/плитка: рядом цвет и размер плитки. Покажи с ней ванную или кухню и скажи, как её класть
+/двери: подбери межкомнатные двери под мой пол и стены и покажи
+/выходные: обнови комнату за два дня: краска, свет, текстиль. Дай план по часам
+/дешевле: рядом смета. Скажи, на чём сэкономить без вреда, а на чём нельзя
+/согласовать: рядом, что хочу снести или перенести. Найди, нужно ли разрешение, и дай ссылку
+/шум: рядом, что и откуда слышно. Скажи, как сделать тише, от дешёвого к дорогому
+/тепло: дома холодно или дует. Скажи, где искать щели и что утеплить первым
+
+ПОКУПКИ ДЛЯ ДОМА
+/список: составь список покупок по последней картинке: что, размер, цена, ссылка. Итог внизу
+/похожее: рядом фото вещи. Найди похожие дешевле и дай ссылки
+/поиск: рядом фото вещи. Напиши, какими словами искать такую на маркетплейсах
+/мелочи: назови пять недорогих вещей, которые сильнее всего изменят комнату, и покажи
+/диван: рядом размеры. Подбери три дивана со ссылками и скажи, чем они отличаются
+/стол: рядом, сколько нас. Подбери обеденный стол по размеру комнаты и покажи его
+/растения: рядом, куда выходят окна и есть ли кошка. Подбери растения, которые выживут
+/техника: рядом, что нужно и бюджет. Подбери три варианта под мою кухню, со ссылками
+/ткань: рядом обивка. Скажи, выдержит ли она детей, кошку и пролитый кофе
+/сравни: рядом два или три товара. Сравни и посоветуй один
+/отзывы: рядом ссылка на мебель. Найди, на что жалуются покупатели
+/с_рук: рядом объявление о мебели. Скажи, что спросить у продавца и что проверить
+/очередь: рядом, сколько трачу в месяц. Скажи, что купить сейчас, а что подождёт
+/новоселье: рядом фото комнаты друзей и сумма. Подбери подарок
+
+ДОМ И УЧАСТОК
+/участок: рядом фото или размеры участка. Раздели его на зоны и покажи план сверху
+/дача: обнови старую дачу за небольшие деньги и сохрани её характер
+/цвет_дома: рядом цвет. Покажи дом с такими стенами и подбери цвет крыши и двери
+/крыша: рядом цвет или материал. Покажи дом с такой крышей
+/вход: покажи новое крыльцо, дверь и свет и скажи, с чего начать
+/забор: покажи дом с тремя разными заборами одной картинкой и скажи, какой дешевле
+/терраса: пристрой к дому террасу с мебелью, покажи и скажи, из чего её делают
+/беседка: выбери место для беседки и объясни, почему там
+/дорожки: проложи дорожки по участку и скажи, из чего их сделать недорого
+/подсветка: покажи дом и участок вечером с подсветкой и отметь, где какая лампа
+/клумба: рядом регион. Подбери клумбу, которая цветёт с весны до осени, и покажи
+/грядки: рядом регион и размер. Составь план грядок: что рядом с чем и когда сажать
+/деревья: рядом регион. Подбери деревья и кусты и скажи, как далеко сажать от дома
+/мангал: покажи место для мангала со столом. Найди правила, как далеко от дома, и дай ссылку
+/площадка: рядом возраст детей. Покажи детскую площадку на участке
+/сезоны: покажи участок весной, летом, осенью и зимой одной картинкой
+
+УГОЛКИ И ГОСТИ
+/уголок: найди место для кресла, лампы и книг и покажи
+/кино: сделай из комнаты домашний кинозал и скажи, какой нужен экран и как убрать свет
+/спорт: найди место для тренировок и скажи, куда убирать коврик и гантели
+/гости: гости через час. Скажи по фото, что убрать первым
+/праздник: рядом повод и сумма. Укрась комнату, покажи и дай список покупок
+/сервировка: рядом повод и сколько гостей. Покажи накрытый стол и дай список
+/сезон: рядом время года. Переодень комнату под него: текстиль, цвета, мелочи, и покажи
+/съемка: скажи, как снять эту комнату на телефон: откуда и при каком свете
+/продать: готовлю квартиру к продаже или сдаче. Скажи, что убрать, починить и добавить
+
+Сейчас ответь одним словом: готово</span></div>
+      <code class="vh" aria-hidden="true">все команды</code>
+    </div>
+    <button type="button" class="whole-more" aria-expanded="false" aria-controls="whole">Показать весь текст</button>
+    <ol class="three">
+      <li>Нажми «Скопировать все команды»</li>
+      <li>Вставь текст в новый чат ChatGPT и отправь</li>
+      <li>Пришли фото и напиши команду, например <code>/стены тёмно-зелёный</code></li>
+    </ol>
+    <a class="button second" href="https://chatgpt.com/" target="_blank" rel="noopener">Открыть ChatGPT</a>
+    <p class="start-note">Снимай днём, из угла и с выключенной вспышкой, чтобы в кадр вошла вся комната</p>
+  </section>
+
+  <a class="sam" href="../montazh/?src=gaid_uyut">
+    <video data-clip src="../montazh/video/repo_loop.mp4" poster="../montazh/video/repo_poster.jpg" width="480" height="854" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div>
+      <h2>Мои рилсы монтирует Claude</h2>
+      <p>Я снимаю дубль на телефон, а паузы, титры и анимации он делает сам</p>
+      <span>Показать, как он это делает</span>
+    </div>
+  </a>
+
+  <section class="section">
+    <h2>Не сработало?</h2>
+    <div class="group">
+      <details class="row fix"><summary>Он отвечает словами, а не картинкой</summary>
+        <p>Допиши: «Покажи картинкой». Если он просит подождать, картинки на бесплатном тарифе пока закончились. Команды без картинок работают и дальше, например <code>/мастер</code> или <code>/размеры</code></p></details>
+      <details class="row fix"><summary>Поменялись стены или окна</summary>
+        <p>Напиши: «Верни стены, окна, двери и ракурс как на моём фото, остальное оставь»</p></details>
+      <details class="row fix"><summary>Он не ответил «готово»</summary>
+        <p>Просто пришли фото с командой. Если ChatGPT её не понял, проверь, что текст вставился целиком: в самом конце должно быть слово «готово»</p></details>
+      <details class="row fix"><summary>Он забыл команды</summary>
+        <p>Чат стал слишком длинным. Открой новый и вставь текст ещё раз. Или скопируй из списка одну команду: она копируется вместе с пояснением и работает сама по себе</p></details>
+      <details class="row fix"><summary>Нет цен и ссылок</summary>
+        <p>Допиши: «Поищи в интернете и дай ссылки». Цену проверяй на сайте магазина, она могла поменяться</p></details>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Начни с этих пяти</h2>
+    <p class="lead-in">Те самые, из ролика. Пришли фото, рядом команду и отправь</p>
+      <article class="kcard pair">
+        <figure><img src="../assets/img/uyut-redizayn.webp" width="960" height="562" alt="Один и тот же дом: слева светлый сайдинг, справа кирпич, тёмная крыша и новый газон"><span class="ba">Было</span><span class="ba b">Стало</span></figure>
+        <div class="kcard-in">
+          <p class="step">Команда 1 из 5</p>
+          <div class="row cmd kod"><span class="kod-text say"><code>/редизайн</code><span class="vh">: перерисуй мой дом или комнату в другом стиле и покажи картинкой. Стиль я напишу рядом, а если не напишу, выбери сам и назови его</span></span><button type="button" class="copy" aria-label="Скопировать /редизайн">Скопировать</button></div>
+          <p class="kwhat">Покажет твой дом или комнату в другом стиле</p>
+          <p class="khow">Фото и стиль рядом, например <code>/редизайн лофт</code>. Не напишешь стиль, он выберет сам</p>
+        </div>
+      </article>
+      <article class="kcard pair">
+        <figure><img src="../assets/img/uyut-mebel.webp" width="960" height="562" alt="Одна и та же комната: слева пустая, справа с диваном, столиком, креслом и ковром" loading="lazy"><span class="ba">Было</span><span class="ba b">Стало</span></figure>
+        <div class="kcard-in">
+          <p class="step">Команда 2 из 5</p>
+          <div class="row cmd kod"><span class="kod-text say"><code>/мебель</code><span class="vh">: обставь пустую комнату мебелью в реальном масштабе и покажи картинкой</span></span><button type="button" class="copy" aria-label="Скопировать /мебель">Скопировать</button></div>
+          <p class="kwhat">Обставит пустую комнату ещё до покупки</p>
+          <p class="khow">Нужно фото пустой комнаты. С размерами рядом получится точнее</p>
+        </div>
+      </article>
+      <article class="kcard pair">
+        <figure><img src="../assets/img/uyut-fasad.webp" width="960" height="562" alt="Один и тот же дом: слева до обновления, справа светлые стены, дерево у входа и новая дорожка" loading="lazy"><span class="ba">Было</span><span class="ba b">Стало</span></figure>
+        <div class="kcard-in">
+          <p class="step">Команда 3 из 5</p>
+          <div class="row cmd kod"><span class="kod-text say"><code>/фасад</code><span class="vh">: покажи картинкой, как дом будет выглядеть после обновления снаружи, и дай список изменений от самых дешёвых к дорогим</span></span><button type="button" class="copy" aria-label="Скопировать /фасад">Скопировать</button></div>
+          <p class="kwhat">Покажет дом после обновления снаружи и даст список, с чего начать подешевле</p>
+          <p class="khow">Нужно фото дома с улицы</p>
+        </div>
+      </article>
+      <article class="kcard pair">
+        <figure><img src="../assets/img/uyut-vecher.webp" width="960" height="562" alt="Один и тот же дом: слева днём, справа вечером с тёплым светом в окнах" loading="lazy"><span class="ba">Было</span><span class="ba b">Стало</span></figure>
+        <div class="kcard-in">
+          <p class="step">Команда 4 из 5</p>
+          <div class="row cmd kod"><span class="kod-text say"><code>/вечер</code><span class="vh">: преврати дневное фото в вечерний кадр, тёплый свет в окнах и небо после заката</span></span><button type="button" class="copy" aria-label="Скопировать /вечер">Скопировать</button></div>
+          <p class="kwhat">Превратит дневное фото в вечерний кадр</p>
+          <p class="khow">Подойдёт для объявления о продаже. Подпиши там, что кадр обработан</p>
+        </div>
+      </article>
+      <article class="kcard pair">
+        <figure><img src="../assets/img/uyut-novyi-god.webp" width="960" height="562" alt="Одна и та же гостиная: слева обычная, справа с ёлкой, гирляндой на окне и пледом" loading="lazy"><span class="ba">Было</span><span class="ba b">Стало</span></figure>
+        <div class="kcard-in">
+          <p class="step">Команда 5 из 5</p>
+          <div class="row cmd kod"><span class="kod-text say"><code>/новый год</code><span class="vh">: укрась дом или комнату к Новому году и покажи картинкой. Если есть оба фото, сделай две: снаружи и внутри</span></span><button type="button" class="copy" aria-label="Скопировать /новый год">Скопировать</button></div>
+          <p class="kwhat">Украсит дом или комнату к Новому году</p>
+          <p class="khow">Пришли фото снаружи и внутри, и он сделает две картинки</p>
+        </div>
+      </article>
+    <p class="kcard-note">Все картинки сделал ChatGPT, фото «было» тоже ненастоящие</p>
+  </section>
+
+  <section class="section">
+    <h2>Важно</h2>
+    <ul class="group">
+      <li>Картинка не знает точных размеров. Перед покупкой возьми рулетку</li>
+      <li>Стены, газ, воду и электрику сначала обсуди со специалистом</li>
+      <li>Цены и ссылки бывают старыми, открой страницу магазина и проверь</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Все 112 команд</h2>
+    <p class="lead-in">Команда копируется вместе с пояснением, поэтому работает и в новом чате</p>
+    <input class="find" type="search" id="find" placeholder="Поиск: кухня, шторы, забор" aria-label="Поиск по командам" autocomplete="off" enterkeyhint="search">
+    <p class="found" id="found" role="status"></p>
+    <nav class="jump" aria-label="Разделы">
+      <a href="#r0">Команды из ролика <span>5</span></a>
+      <a href="#r1">Стиль <span>11</span></a>
+      <a href="#r2">Цвет и свет <span>13</span></a>
+      <a href="#r3">Комнаты <span>14</span></a>
+      <a href="#r4">Планировка и порядок <span>15</span></a>
+      <a href="#r5">Ремонт <span>15</span></a>
+      <a href="#r6">Покупки для дома <span>14</span></a>
+      <a href="#r7">Дом и участок <span>16</span></a>
+      <a href="#r8">Уголки и гости <span>9</span></a>
+    </nav>
+  </section>
+
+  <section class="section razdel" id="r0">
+    <h2>Команды из ролика</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/редизайн</code><span class="vh">: </span><small>перерисуй мой дом или комнату в другом стиле и покажи картинкой. Стиль я напишу рядом, а если не напишу, выбери сам и назови его</small></span><button type="button" class="copy" aria-label="Скопировать /редизайн">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/мебель</code><span class="vh">: </span><small>обставь пустую комнату мебелью в реальном масштабе и покажи картинкой</small></span><button type="button" class="copy" aria-label="Скопировать /мебель">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/фасад</code><span class="vh">: </span><small>покажи картинкой, как дом будет выглядеть после обновления снаружи, и дай список изменений от самых дешёвых к дорогим</small></span><button type="button" class="copy" aria-label="Скопировать /фасад">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/вечер</code><span class="vh">: </span><small>преврати дневное фото в вечерний кадр, тёплый свет в окнах и небо после заката</small></span><button type="button" class="copy" aria-label="Скопировать /вечер">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/новый год</code><span class="vh">: </span><small>укрась дом или комнату к Новому году и покажи картинкой. Если есть оба фото, сделай две: снаружи и внутри</small></span><button type="button" class="copy" aria-label="Скопировать /новый год">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r1">
+    <h2>Стиль</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/дорого</code><span class="vh">: </span><small>найди самые дешёвые изменения, с которыми комната будет выглядеть заметно дороже, и покажи результат картинкой</small></span><button type="button" class="copy" aria-label="Скопировать /дорого">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/пинтерест</code><span class="vh">: </span><small>сделай из комнаты картинку уровня Pinterest и перечисли цвета, мебель, свет и текстиль</small></span><button type="button" class="copy" aria-label="Скопировать /пинтерест">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/сканди</code><span class="vh">: </span><small>покажи комнату в скандинавском стиле: белые стены, светлое дерево, тёплый текстиль</small></span><button type="button" class="copy" aria-label="Скопировать /сканди">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/лофт</code><span class="vh">: </span><small>покажи комнату в стиле лофт: кирпич, чёрный металл, тёмное дерево, лампы на виду</small></span><button type="button" class="copy" aria-label="Скопировать /лофт">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/джапанди</code><span class="vh">: </span><small>покажи комнату в стиле джапанди: низкая мебель, дуб, лён, спокойный беж</small></span><button type="button" class="copy" aria-label="Скопировать /джапанди">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/классика</code><span class="vh">: </span><small>покажи комнату в классическом стиле: лепнина, симметрия, спокойные цвета</small></span><button type="button" class="copy" aria-label="Скопировать /классика">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/минимализм</code><span class="vh">: </span><small>покажи комнату, где осталось только нужное: два цвета и спрятанное хранение</small></span><button type="button" class="copy" aria-label="Скопировать /минимализм">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/шале</code><span class="vh">: </span><small>покажи комнату как в доме в горах: дерево, камень, шерсть, тёплый свет</small></span><button type="button" class="copy" aria-label="Скопировать /шале">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/ретро</code><span class="vh">: </span><small>покажи комнату в духе шестидесятых: мебель на тонких ножках, горчичный, тёплое дерево</small></span><button type="button" class="copy" aria-label="Скопировать /ретро">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/три_стиля</code><span class="vh">: </span><small>покажи мою комнату в трёх стилях одной картинкой и подпиши каждый</small></span><button type="button" class="copy" aria-label="Скопировать /три_стиля">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/мой_стиль</code><span class="vh">: </span><small>рядом три картинки, которые мне нравятся. Назови общий стиль, цвета и материалы</small></span><button type="button" class="copy" aria-label="Скопировать /мой_стиль">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r2">
+    <h2>Цвет и свет</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/свет</code><span class="vh">: </span><small>подбери цвета стен, температуру ламп, светильники и шторы под эту комнату</small></span><button type="button" class="copy" aria-label="Скопировать /свет">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/стены</code><span class="vh">: </span><small>рядом цвет. Покажи мою комнату с такими стенами днём и вечером</small></span><button type="button" class="copy" aria-label="Скопировать /стены">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/палитра</code><span class="vh">: </span><small>подбери пять цветов: стены, мебель, текстиль, дерево, акцент, и покажи</small></span><button type="button" class="copy" aria-label="Скопировать /палитра">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/обои</code><span class="vh">: </span><small>рядом рисунок обоев. Покажи их на стене и скажи, на какую клеить</small></span><button type="button" class="copy" aria-label="Скопировать /обои">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/акцент</code><span class="vh">: </span><small>выдели одну стену цветом или деревом, покажи и объясни, почему именно её</small></span><button type="button" class="copy" aria-label="Скопировать /акцент">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/краска</code><span class="vh">: </span><small>рядом цвет. Найди три похожих оттенка в продаже и скажи, как проверить их дома</small></span><button type="button" class="copy" aria-label="Скопировать /краска">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/шторы</code><span class="vh">: </span><small>покажи три варианта штор одной картинкой и скажи, какой длины их брать</small></span><button type="button" class="copy" aria-label="Скопировать /шторы">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/ковры</code><span class="vh">: </span><small>подбери ковёр: размер, цвет, форма. Покажи, как он ляжет под мебель</small></span><button type="button" class="copy" aria-label="Скопировать /ковры">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/текстиль</code><span class="vh">: </span><small>добавь плед, подушки и покрывало под цвета комнаты и дай список</small></span><button type="button" class="copy" aria-label="Скопировать /текстиль">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/лампы</code><span class="vh">: </span><small>покажи, куда поставить лампы, чтобы вечером было уютно и без люстры</small></span><button type="button" class="copy" aria-label="Скопировать /лампы">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/темно</code><span class="vh">: </span><small>комната тёмная. Сделай её светлее без ремонта и объясни, за счёт чего</small></span><button type="button" class="copy" aria-label="Скопировать /темно">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/картины</code><span class="vh">: </span><small>скажи, что повесить на стены, какого размера и на какой высоте</small></span><button type="button" class="copy" aria-label="Скопировать /картины">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/пол</code><span class="vh">: </span><small>рядом материал или цвет. Покажи комнату с таким полом и скажи, подойдёт ли он к мебели</small></span><button type="button" class="copy" aria-label="Скопировать /пол">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r3">
+    <h2>Комнаты</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/кухня</code><span class="vh">: </span><small>обнови кухню, не двигая плиту, мойку и трубы, и дай список изменений по цене</small></span><button type="button" class="copy" aria-label="Скопировать /кухня">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/спальня</code><span class="vh">: </span><small>покажи спальню спокойнее: свет, текстиль, ничего лишнего перед глазами</small></span><button type="button" class="copy" aria-label="Скопировать /спальня">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/гостиная</code><span class="vh">: </span><small>покажи гостиную, где удобно смотреть кино и сидеть с гостями</small></span><button type="button" class="copy" aria-label="Скопировать /гостиная">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/детская</code><span class="vh">: </span><small>рядом возраст ребёнка. Покажи детскую с местом для сна, игр, уроков и вещей</small></span><button type="button" class="copy" aria-label="Скопировать /детская">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/двое_детей</code><span class="vh">: </span><small>рядом возраст детей. Раздели детскую на двоих, чтобы у каждого был свой угол</small></span><button type="button" class="copy" aria-label="Скопировать /двое_детей">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/подростковая</code><span class="vh">: </span><small>рядом возраст и увлечения. Покажи комнату, которая понравится подростку</small></span><button type="button" class="copy" aria-label="Скопировать /подростковая">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/ванная</code><span class="vh">: </span><small>обнови ванную без замены плитки и труб и дай список покупок</small></span><button type="button" class="copy" aria-label="Скопировать /ванная">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/прихожая</code><span class="vh">: </span><small>покажи прихожую, где помещаются куртки, обувь и зеркало</small></span><button type="button" class="copy" aria-label="Скопировать /прихожая">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/балкон</code><span class="vh">: </span><small>рядом, для чего он мне. Покажи балкон с мебелью и светом</small></span><button type="button" class="copy" aria-label="Скопировать /балкон">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/студия</code><span class="vh">: </span><small>раздели студию на сон, еду и работу. Покажи комнату и план сверху</small></span><button type="button" class="copy" aria-label="Скопировать /студия">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/кабинет</code><span class="vh">: </span><small>найди место для работы, покажи стол и свет и скажи, что спрятать из кадра звонка</small></span><button type="button" class="copy" aria-label="Скопировать /кабинет">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/гардероб</code><span class="vh">: </span><small>найди место под гардероб и распиши полки, штанги и ящики</small></span><button type="button" class="copy" aria-label="Скопировать /гардероб">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/аренда</code><span class="vh">: </span><small>обнови съёмную квартиру без ремонта и дырок в стенах, вещами, которые заберу с собой</small></span><button type="button" class="copy" aria-label="Скопировать /аренда">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/питомец</code><span class="vh">: </span><small>рядом, кто живёт со мной. Покажи удобную ему комнату и скажи, что для него опасно</small></span><button type="button" class="copy" aria-label="Скопировать /питомец">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r4">
+    <h2>Планировка и порядок</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/план</code><span class="vh">: </span><small>скажи, что в комнате убрать, передвинуть, перекрасить и заменить, по порядку важности. Сначала спроси мой бюджет и стиль</small></span><button type="button" class="copy" aria-label="Скопировать /план">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/перестановка</code><span class="vh">: </span><small>предложи новую расстановку из мебели, которая у меня уже есть, объясни, куда поставить каждый крупный предмет, и покажи картинкой</small></span><button type="button" class="copy" aria-label="Скопировать /перестановка">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/аудит</code><span class="vh">: </span><small>разбери все фото комнат, которые я пришлю, вместе. Найди, что не сочетается, и скажи, что менять первым</small></span><button type="button" class="copy" aria-label="Скопировать /аудит">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/размеры</code><span class="vh">: </span><small>рядом размеры комнаты. Скажи, какая мебель встанет и сколько оставить на проходы</small></span><button type="button" class="copy" aria-label="Скопировать /размеры">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/влезет</code><span class="vh">: </span><small>рядом размеры вещи и место для неё. Скажи, встанет ли она и пройдёт ли в дверь</small></span><button type="button" class="copy" aria-label="Скопировать /влезет">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/примерь</code><span class="vh">: </span><small>рядом фото вещи и фото комнаты. Поставь её в комнату в настоящем размере</small></span><button type="button" class="copy" aria-label="Скопировать /примерь">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/сверху</code><span class="vh">: </span><small>рядом размеры комнаты. Нарисуй её план сверху с мебелью</small></span><button type="button" class="copy" aria-label="Скопировать /сверху">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/хранение</code><span class="vh">: </span><small>найди, где спрятать вещи, и покажи комнату с закрытым хранением</small></span><button type="button" class="copy" aria-label="Скопировать /хранение">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/простор</code><span class="vh">: </span><small>комната кажется тесной. Скажи, из-за чего, и покажи её просторнее</small></span><button type="button" class="copy" aria-label="Скопировать /простор">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/зоны</code><span class="vh">: </span><small>рядом два занятия. Раздели комнату на две зоны без стены и покажи</small></span><button type="button" class="copy" aria-label="Скопировать /зоны">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/лишнее</code><span class="vh">: </span><small>скажи, что портит комнату, и покажи её без этого</small></span><button type="button" class="copy" aria-label="Скопировать /лишнее">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/порядок</code><span class="vh">: </span><small>покажи комнату убранной и дай план уборки по шагам</small></span><button type="button" class="copy" aria-label="Скопировать /порядок">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/хлам</code><span class="vh">: </span><small>рядом фото шкафа. Скажи, что оставить, отдать и выбросить и как разложить остальное</small></span><button type="button" class="copy" aria-label="Скопировать /хлам">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/телевизор</code><span class="vh">: </span><small>рядом диагональ и расстояние до дивана. Скажи, не велик ли он и на какой высоте вешать</small></span><button type="button" class="copy" aria-label="Скопировать /телевизор">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/розетки</code><span class="vh">: </span><small>скажи, где нужны розетки и выключатели, если мебель встанет как на фото</small></span><button type="button" class="copy" aria-label="Скопировать /розетки">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r5">
+    <h2>Ремонт</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/бюджет</code><span class="vh">: </span><small>переделай комнату в сумму, которую я напишу рядом, и покажи картинкой. Раздели покупки на обязательные, самые заметные и необязательные</small></span><button type="button" class="copy" aria-label="Скопировать /бюджет">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/смета</code><span class="vh">: </span><small>рядом город, размеры и что меняем. Составь смету: материалы, работа, запас. Цены со ссылками</small></span><button type="button" class="copy" aria-label="Скопировать /смета">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/этапы</code><span class="vh">: </span><small>рядом, что будем делать. Распиши работы по порядку и сколько чему сохнуть</small></span><button type="button" class="copy" aria-label="Скопировать /этапы">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/материалы</code><span class="vh">: </span><small>рядом размеры. Посчитай с запасом краску, обои или плитку и покажи расчёт</small></span><button type="button" class="copy" aria-label="Скопировать /материалы">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/руками</code><span class="vh">: </span><small>рядом задача. Скажи, что сделать своими руками, а на что звать мастера</small></span><button type="button" class="copy" aria-label="Скопировать /руками">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/мастер</code><span class="vh">: </span><small>рядом работа. Дай десять вопросов мастеру и скажи, что записать в договор</small></span><button type="button" class="copy" aria-label="Скопировать /мастер">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/брак</code><span class="vh">: </span><small>рядом фото готовой работы. Скажи, что похоже на брак и что переделать</small></span><button type="button" class="copy" aria-label="Скопировать /брак">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/трещина</code><span class="vh">: </span><small>рядом фото трещины или плесени. Скажи, от чего это бывает, опасно ли и кого звать</small></span><button type="button" class="copy" aria-label="Скопировать /трещина">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/плитка</code><span class="vh">: </span><small>рядом цвет и размер плитки. Покажи с ней ванную или кухню и скажи, как её класть</small></span><button type="button" class="copy" aria-label="Скопировать /плитка">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/двери</code><span class="vh">: </span><small>подбери межкомнатные двери под мой пол и стены и покажи</small></span><button type="button" class="copy" aria-label="Скопировать /двери">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/выходные</code><span class="vh">: </span><small>обнови комнату за два дня: краска, свет, текстиль. Дай план по часам</small></span><button type="button" class="copy" aria-label="Скопировать /выходные">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/дешевле</code><span class="vh">: </span><small>рядом смета. Скажи, на чём сэкономить без вреда, а на чём нельзя</small></span><button type="button" class="copy" aria-label="Скопировать /дешевле">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/согласовать</code><span class="vh">: </span><small>рядом, что хочу снести или перенести. Найди, нужно ли разрешение, и дай ссылку</small></span><button type="button" class="copy" aria-label="Скопировать /согласовать">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/шум</code><span class="vh">: </span><small>рядом, что и откуда слышно. Скажи, как сделать тише, от дешёвого к дорогому</small></span><button type="button" class="copy" aria-label="Скопировать /шум">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/тепло</code><span class="vh">: </span><small>дома холодно или дует. Скажи, где искать щели и что утеплить первым</small></span><button type="button" class="copy" aria-label="Скопировать /тепло">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r6">
+    <h2>Покупки для дома</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/список</code><span class="vh">: </span><small>составь список покупок по последней картинке: что, размер, цена, ссылка. Итог внизу</small></span><button type="button" class="copy" aria-label="Скопировать /список">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/похожее</code><span class="vh">: </span><small>рядом фото вещи. Найди похожие дешевле и дай ссылки</small></span><button type="button" class="copy" aria-label="Скопировать /похожее">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/поиск</code><span class="vh">: </span><small>рядом фото вещи. Напиши, какими словами искать такую на маркетплейсах</small></span><button type="button" class="copy" aria-label="Скопировать /поиск">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/мелочи</code><span class="vh">: </span><small>назови пять недорогих вещей, которые сильнее всего изменят комнату, и покажи</small></span><button type="button" class="copy" aria-label="Скопировать /мелочи">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/диван</code><span class="vh">: </span><small>рядом размеры. Подбери три дивана со ссылками и скажи, чем они отличаются</small></span><button type="button" class="copy" aria-label="Скопировать /диван">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/стол</code><span class="vh">: </span><small>рядом, сколько нас. Подбери обеденный стол по размеру комнаты и покажи его</small></span><button type="button" class="copy" aria-label="Скопировать /стол">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/растения</code><span class="vh">: </span><small>рядом, куда выходят окна и есть ли кошка. Подбери растения, которые выживут</small></span><button type="button" class="copy" aria-label="Скопировать /растения">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/техника</code><span class="vh">: </span><small>рядом, что нужно и бюджет. Подбери три варианта под мою кухню, со ссылками</small></span><button type="button" class="copy" aria-label="Скопировать /техника">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/ткань</code><span class="vh">: </span><small>рядом обивка. Скажи, выдержит ли она детей, кошку и пролитый кофе</small></span><button type="button" class="copy" aria-label="Скопировать /ткань">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/сравни</code><span class="vh">: </span><small>рядом два или три товара. Сравни и посоветуй один</small></span><button type="button" class="copy" aria-label="Скопировать /сравни">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/отзывы</code><span class="vh">: </span><small>рядом ссылка на мебель. Найди, на что жалуются покупатели</small></span><button type="button" class="copy" aria-label="Скопировать /отзывы">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/с_рук</code><span class="vh">: </span><small>рядом объявление о мебели. Скажи, что спросить у продавца и что проверить</small></span><button type="button" class="copy" aria-label="Скопировать /с_рук">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/очередь</code><span class="vh">: </span><small>рядом, сколько трачу в месяц. Скажи, что купить сейчас, а что подождёт</small></span><button type="button" class="copy" aria-label="Скопировать /очередь">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/новоселье</code><span class="vh">: </span><small>рядом фото комнаты друзей и сумма. Подбери подарок</small></span><button type="button" class="copy" aria-label="Скопировать /новоселье">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r7">
+    <h2>Дом и участок</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/участок</code><span class="vh">: </span><small>рядом фото или размеры участка. Раздели его на зоны и покажи план сверху</small></span><button type="button" class="copy" aria-label="Скопировать /участок">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/дача</code><span class="vh">: </span><small>обнови старую дачу за небольшие деньги и сохрани её характер</small></span><button type="button" class="copy" aria-label="Скопировать /дача">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/цвет_дома</code><span class="vh">: </span><small>рядом цвет. Покажи дом с такими стенами и подбери цвет крыши и двери</small></span><button type="button" class="copy" aria-label="Скопировать /цвет_дома">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/крыша</code><span class="vh">: </span><small>рядом цвет или материал. Покажи дом с такой крышей</small></span><button type="button" class="copy" aria-label="Скопировать /крыша">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/вход</code><span class="vh">: </span><small>покажи новое крыльцо, дверь и свет и скажи, с чего начать</small></span><button type="button" class="copy" aria-label="Скопировать /вход">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/забор</code><span class="vh">: </span><small>покажи дом с тремя разными заборами одной картинкой и скажи, какой дешевле</small></span><button type="button" class="copy" aria-label="Скопировать /забор">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/терраса</code><span class="vh">: </span><small>пристрой к дому террасу с мебелью, покажи и скажи, из чего её делают</small></span><button type="button" class="copy" aria-label="Скопировать /терраса">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/беседка</code><span class="vh">: </span><small>выбери место для беседки и объясни, почему там</small></span><button type="button" class="copy" aria-label="Скопировать /беседка">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/дорожки</code><span class="vh">: </span><small>проложи дорожки по участку и скажи, из чего их сделать недорого</small></span><button type="button" class="copy" aria-label="Скопировать /дорожки">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/подсветка</code><span class="vh">: </span><small>покажи дом и участок вечером с подсветкой и отметь, где какая лампа</small></span><button type="button" class="copy" aria-label="Скопировать /подсветка">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/клумба</code><span class="vh">: </span><small>рядом регион. Подбери клумбу, которая цветёт с весны до осени, и покажи</small></span><button type="button" class="copy" aria-label="Скопировать /клумба">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/грядки</code><span class="vh">: </span><small>рядом регион и размер. Составь план грядок: что рядом с чем и когда сажать</small></span><button type="button" class="copy" aria-label="Скопировать /грядки">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/деревья</code><span class="vh">: </span><small>рядом регион. Подбери деревья и кусты и скажи, как далеко сажать от дома</small></span><button type="button" class="copy" aria-label="Скопировать /деревья">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/мангал</code><span class="vh">: </span><small>покажи место для мангала со столом. Найди правила, как далеко от дома, и дай ссылку</small></span><button type="button" class="copy" aria-label="Скопировать /мангал">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/площадка</code><span class="vh">: </span><small>рядом возраст детей. Покажи детскую площадку на участке</small></span><button type="button" class="copy" aria-label="Скопировать /площадка">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/сезоны</code><span class="vh">: </span><small>покажи участок весной, летом, осенью и зимой одной картинкой</small></span><button type="button" class="copy" aria-label="Скопировать /сезоны">Скопировать</button></div>
+    </div>
+  </section>
+  <section class="section razdel" id="r8">
+    <h2>Уголки и гости</h2>
+    <div class="group">
+      <div class="row cmd kod"><span class="kod-text say"><code>/уголок</code><span class="vh">: </span><small>найди место для кресла, лампы и книг и покажи</small></span><button type="button" class="copy" aria-label="Скопировать /уголок">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/кино</code><span class="vh">: </span><small>сделай из комнаты домашний кинозал и скажи, какой нужен экран и как убрать свет</small></span><button type="button" class="copy" aria-label="Скопировать /кино">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/спорт</code><span class="vh">: </span><small>найди место для тренировок и скажи, куда убирать коврик и гантели</small></span><button type="button" class="copy" aria-label="Скопировать /спорт">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/гости</code><span class="vh">: </span><small>гости через час. Скажи по фото, что убрать первым</small></span><button type="button" class="copy" aria-label="Скопировать /гости">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/праздник</code><span class="vh">: </span><small>рядом повод и сумма. Укрась комнату, покажи и дай список покупок</small></span><button type="button" class="copy" aria-label="Скопировать /праздник">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/сервировка</code><span class="vh">: </span><small>рядом повод и сколько гостей. Покажи накрытый стол и дай список</small></span><button type="button" class="copy" aria-label="Скопировать /сервировка">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/сезон</code><span class="vh">: </span><small>рядом время года. Переодень комнату под него: текстиль, цвета, мелочи, и покажи</small></span><button type="button" class="copy" aria-label="Скопировать /сезон">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/съемка</code><span class="vh">: </span><small>скажи, как снять эту комнату на телефон: откуда и при каком свете</small></span><button type="button" class="copy" aria-label="Скопировать /съемка">Скопировать</button></div>
+      <div class="row cmd kod"><span class="kod-text say"><code>/продать</code><span class="vh">: </span><small>готовлю квартиру к продаже или сдаче. Скажи, что убрать, починить и добавить</small></span><button type="button" class="copy" aria-label="Скопировать /продать">Скопировать</button></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="done">Сохрани страницу в закладки, пригодится перед ремонтом</p>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_uyut" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Двенадцать команд проверены в ChatGPT 22 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+<script>
+(() => {
+  "use strict";
+  const box = document.getElementById("whole"), more = document.querySelector(".whole-more");
+  more.addEventListener("click", () => {
+    const open = box.classList.toggle("open");
+    more.setAttribute("aria-expanded", String(open));
+    more.textContent = open ? "Свернуть" : "Показать весь текст";
+    if (!open) box.scrollTop = 0;
+  });
+
+  // Search: every word of the query must start or sit inside a word of the code or its text; endings are cut, ё = е
+  const norm = (s) => s.toLowerCase().replace(/ё/g, "е").replace(/_/g, " ");
+  const stem = (w) => (w.length > 5 ? w.slice(0, -2) : w.length > 3 ? w.slice(0, -1) : w);
+  const parts = [...document.querySelectorAll(".razdel")].map((el) => ({
+    el, title: norm(el.querySelector("h2").textContent), rows: [...el.querySelectorAll(".row")].map((r) => ({ r, t: norm(r.querySelector(".say").textContent) })),
+  }));
+  const find = document.getElementById("find"), found = document.getElementById("found"), jump = document.querySelector(".jump");
+  const plural = (n) => (n % 10 === 1 && n % 100 !== 11 ? "команда" : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? "команды" : "команд");
+  find.addEventListener("input", () => {
+    const words = norm(find.value).split(/[^a-zа-я0-9]+/).filter(Boolean).map(stem);
+    let n = 0;
+    parts.forEach(({ el, title, rows }) => {
+      let k = 0;
+      rows.forEach(({ r, t }) => {
+        const ok = words.every((w) => t.includes(w) || title.includes(w));
+        r.hidden = !ok;
+        if (ok) k += 1;
+      });
+      el.hidden = k === 0;
+      n += k;
+    });
+    jump.hidden = words.length > 0;
+    found.textContent = !words.length ? "" : n ? `Нашлось: ${n} ${plural(n)}` : "Ничего не нашлось. Попробуй другое слово";
+  });
+})();
+</script>
+</body>
+</html>
