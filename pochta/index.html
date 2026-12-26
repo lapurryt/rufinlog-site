@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Чек-лист приватности для ИИ | rufinlog</title>
+<meta name="description" content="Как закрыть почту от ИИ Google на компьютере и телефоне, убрать чужие приложения и настроить ChatGPT, Gemini и Claude">
+<meta property="og:title" content="Чек-лист приватности для ИИ">
+<meta property="og:description" content="Как закрыть почту от ИИ Google на компьютере и телефоне, убрать чужие приложения и настроить ChatGPT, Gemini и Claude">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/pochta/podarok/stranica.py (26.12), don't edit by hand. Shared style.css untouched */
+.clip { display: block; width: 100%; max-width: 430px; height: auto; border-radius: var(--r-card); background: #E9EDF5; margin: 0 auto 8px; }
+.tick { display: grid; grid-template-columns: 26px 1fr; gap: 14px; align-items: start; padding: 14px 18px; cursor: pointer; position: relative; }
+.tick input { position: absolute; opacity: 0; width: 100%; height: 100%; inset: 0; margin: 0; cursor: pointer; }
+.tick i { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--text-2); }
+.tick input:checked + i { border-color: var(--ok); background: var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/22px no-repeat; }
+.tick input:focus-visible + i { outline: 3px solid var(--link); outline-offset: 2px; }
+.tick b { display: block; font-weight: 600; }
+.tick small { display: block; margin-top: 2px; color: var(--text-2); font-size: .8824rem; line-height: 1.42; overflow-wrap: anywhere; }
+.tick input:checked ~ span b { color: var(--text-2); }
+.count { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 4px 10px; color: var(--text-2); font-size: .9412rem; }
+.count output { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.take { padding: 14px 18px 16px; }
+.take .copy.button { display: flex; width: 100%; }
+.take .copy.button.done { color: #fff; background: var(--ok); }
+.lost b { display: block; font-weight: 600; font-size: .9412rem; }
+.lost span { display: block; margin-top: 3px; font-size: .9412rem; line-height: 1.42; color: var(--text-2); }
+.devs { display: flex; margin: 0 0 18px; }
+.devs button { flex: 1; padding: 0 8px; }
+.js .dev { display: none; }
+.js .dev.on { display: block; }
+.serv { display: block; box-sizing: border-box; color: var(--text); text-decoration: none; min-height: 44px; position: relative; padding: 12px 40px 12px 18px; }
+.serv + .serv { border-top: 1px solid var(--sep); }
+.serv span { display: flex; flex-direction: column; gap: 2px; }
+.serv b { font-weight: 600; color: var(--link); }
+.serv small { color: var(--text-2); font-size: .8824rem; line-height: 1.4; }
+.serv::after { content: ""; position: absolute; right: 18px; top: 50%; width: 8px; height: 8px; margin-top: -4px;
+  border-top: 2px solid var(--text-2); border-right: 2px solid var(--text-2); transform: rotate(45deg); }
+.serv:hover b { text-decoration: underline; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.lh { margin: 26px 4px 10px; font-size: 1.0588rem; }
+.ui { font-weight: 600; }
+.src a { display: inline-block; padding: 5px 0; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Чек-лист приватности для ИИ</h1>
+    <p class="sub">Пять настроек, чтобы ИИ не читал твою почту и не учился на твоих чатах</p>
+    <p class="meta">Можно пройти с телефона</p>
+  </header>
+
+  <video class="clip" data-clip src="../assets/video/pochta-gif.mp4" poster="../assets/img/pochta-poster.webp" width="900" height="1206" muted loop playsinline preload="none" aria-hidden="true"></video>
+
+  <section class="section" id="list">
+    <h2>Весь чек-лист</h2>
+    <p class="count"><span>Отмечай готовое, страница запомнит</span><output id="n">0 из 5</output></p>
+    <div class="group">
+      <label class="row tick"><input type="checkbox" data-tick="gmail"><i aria-hidden="true"></i><span><b>Почта</b><small>Gmail, «Все настройки», «Общие». Снять галочку в «Умных функциях» и выключить два переключателя ниже</small></span></label>
+      <label class="row tick"><input type="checkbox" data-tick="apps"><i aria-hidden="true"></i><span><b>Чужие приложения</b><small>Страница myaccount.google.com/linkedapps. Закрыть доступ к почте всем лишним</small></span></label>
+      <label class="row tick"><input type="checkbox" data-tick="chatgpt"><i aria-hidden="true"></i><span><b>ChatGPT</b><small>«Настройки», «Элементы управления данными». Выключить «Улучшать модель для всех»</small></span></label>
+      <label class="row tick"><input type="checkbox" data-tick="gemini"><i aria-hidden="true"></i><span><b>Gemini</b><small>«История Gemini», «Включено», «Отключить»</small></span></label>
+      <label class="row tick"><input type="checkbox" data-tick="claude"><i aria-hidden="true"></i><span><b>Claude</b><small>Settings, Privacy. Выключить Help improve our AI models</small></span></label>
+      <div class="row take"><span class="say" hidden>Чек-лист приватности для ИИ
+
+1. Почта
+Gmail, «Все настройки», «Общие». Снять галочку в «Умных функциях» и выключить два переключателя ниже
+
+2. Чужие приложения
+Страница myaccount.google.com/linkedapps. Закрыть доступ к почте всем лишним
+
+3. ChatGPT
+«Настройки», «Элементы управления данными». Выключить «Улучшать модель для всех»
+
+4. Gemini
+«История Gemini», «Включено», «Отключить»
+
+5. Claude
+Settings, Privacy. Выключить Help improve our AI models
+
+По шагам: rufinlog.ru/pochta</span><button type="button" class="copy button">Скопировать чек-лист</button></div>
+    </div>
+    <p class="after">По шагам каждый пункт разобран ниже</p>
+  </section>
+
+  <a class="sam" href="../montazh/?src=gaid_pochta">
+    <video data-clip src="../montazh/video/repo_loop.mp4" poster="../montazh/video/repo_poster.jpg" width="480" height="854" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div>
+      <h2>Мои рилсы монтирует Claude</h2>
+      <p>Я снимаю дубль на телефон, а паузы, титры и анимации он делает сам</p>
+      <span>Показать, как он это делает</span>
+    </div>
+  </a>
+
+  <section class="section" id="gmail">
+    <h2>1. Почта</h2>
+    <div class="segmented devs" role="group" aria-label="Где открываешь Gmail"><button type="button" data-dev="pc" aria-pressed="true">Компьютер</button><button type="button" data-dev="ios" aria-pressed="false">iPhone</button><button type="button" data-dev="and" aria-pressed="false">Android</button></div>
+    <ol class="how dev" data-for="pc">
+      <li>Открой <a href="https://mail.google.com/" target="_blank" rel="noopener">Gmail</a>, нажми шестерёнку справа вверху и выбери <span class="ui">«Все настройки»</span></li>
+      <li>На вкладке <span class="ui">«Общие»</span> найди пункт <span class="ui">«Умные функции»</span> и сними галочку <span class="ui">«Включить умные функции в Gmail, Chat и Meet»</span></li>
+      <li>Gmail спросит, точно ли отключить, и перезагрузится. Соглашайся и снова открой <span class="ui">«Все настройки»</span></li>
+      <li>Ниже на той же вкладке найди <span class="ui">«Умные функции Google Workspace»</span> и нажми <span class="ui">«Изменить настройки умных функций Workspace»</span></li>
+      <li>Выключи оба переключателя: <span class="ui">«Умные функции в Google Workspace»</span> и <span class="ui">«Умные функции в других продуктах Google»</span></li>
+      <li>Нажми <span class="ui">«Сохранить»</span> справа внизу</li>
+    </ol>
+    <ol class="how dev" data-for="ios">
+      <li>Открой приложение Gmail, нажми на меню слева вверху и выбери <span class="ui">«Настройки»</span></li>
+      <li>В разделе <span class="ui">«Общие»</span> открой <span class="ui">«Конфиденциальность данных»</span></li>
+      <li>Выключи <span class="ui">«Умные функции»</span></li>
+      <li>Там же открой <span class="ui">«Умные функции Google Workspace»</span> и выключи обе настройки</li>
+      <li>Нажми <span class="ui">«Готово»</span> справа вверху</li>
+    </ol>
+    <ol class="how dev" data-for="and">
+      <li>Открой приложение Gmail, нажми на меню слева вверху и выбери <span class="ui">«Настройки»</span></li>
+      <li>Выбери свой аккаунт и найди раздел <span class="ui">«Общие»</span></li>
+      <li>Выключи <span class="ui">«Умные функции»</span></li>
+      <li>Там же открой <span class="ui">«Умные функции Google Workspace»</span> и сними обе галочки</li>
+    </ol>
+    <p class="after">Проверь себя: открой те же настройки ещё раз, всё должно быть выключено</p>
+    <h3 class="lh">Что перестанет работать</h3>
+    <div class="group">
+      <div class="row lost"><b>Галочка в «Умных функциях»</b><span>Письма перестанут раскладываться по вкладкам «Соцсети» и «Промоакции». Пропадут подсказки, когда пишешь письмо, готовые короткие ответы и карточки о поездках и посылках</span></div>
+      <div class="row lost"><b>«Умные функции в Google Workspace»</b><span>Рейсы и приглашения из писем не появятся в Календаре. Не будет «Спросить Gemini»</span></div>
+      <div class="row lost"><b>«Умные функции в других продуктах Google»</b><span>Билеты и карты из писем не попадут в Кошелёк. В Картах не выйдет забронировать столик</span></div>
+    </div>
+    <p class="after">Жалко вкладки и подсказки? Верни одну галочку, а переключатели не трогай. Google разрешает менять их по отдельности, но Gmail тогда снова будет брать письма для своих подсказок</p>
+  </section>
+
+  <section class="section" id="apps">
+    <h2>2. Чужие приложения</h2>
+    <p class="lead-in">Почту могут видеть и сервисы, которые когда-то попросили доступ и получили его. Настройки из первого пункта на них не действуют</p>
+    <ol class="how">
+      <li>Открой <a href="https://myaccount.google.com/linkedapps" target="_blank" rel="noopener">связанные приложения</a> в аккаунте Google</li>
+      <li>Нажми <span class="ui">«С доступом»</span> и выбери Gmail</li>
+      <li>Открой приложение и нажми <span class="ui">«Подробнее»</span>: там видно, что ему разрешено</li>
+      <li>Если приложение лишнее, нажми <span class="ui">«Закрыть доступ»</span>, потом <span class="ui">«Подтвердить»</span></li>
+    </ol>
+    <p class="after">Приложение больше не получит данные из твоего аккаунта Google. Что-то в нём может перестать работать</p>
+  </section>
+
+  <section class="section" id="chatgpt">
+    <h2>3. ChatGPT</h2>
+    <ol class="how">
+      <li>Открой меню профиля и <span class="ui">«Настройки»</span>. На телефоне: боковая панель, потом значок профиля</li>
+      <li>Выбери <span class="ui">«Элементы управления данными»</span></li>
+      <li>Выключи <span class="ui">«Улучшать модель для всех»</span></li>
+    </ol>
+    <p class="after">Чаты останутся на месте. На Free, Plus и Pro эта настройка включена сразу</p>
+    <p class="after">И не ставь под ответами лайки и дизлайки: после оценки весь этот чат могут взять для обучения, даже если настройка выключена</p>
+  </section>
+
+  <section class="section" id="gemini">
+    <h2>4. Gemini</h2>
+    <ol class="how">
+      <li>Открой <a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com</a> и нажми <span class="ui">«История Gemini»</span></li>
+      <li>Вверху нажми <span class="ui">«Включено»</span>, потом <span class="ui">«Отключить»</span> или <span class="ui">«Отключить и удалить историю»</span></li>
+    </ol>
+    <p class="after">Новые чаты не пойдут на обучение, если не отправлять отзывы. Ещё около двух месяцев Google хранит их, чтобы сервис работал</p>
+    <h3 class="lh">Хочешь оставить историю</h3>
+    <ol class="how">
+      <li>Открой <span class="ui">«Настройки»</span>, потом <span class="ui">«История Gemini»</span></li>
+      <li>Сними галочку <span class="ui">«Контент чата, включая текст и загруженные файлы»</span></li>
+      <li>Нажми <span class="ui">«Отключить»</span></li>
+    </ol>
+    <p class="after">Так удобнее, если Gemini работает у тебя с Диском или Календарём: без истории он к ним не подключается</p>
+  </section>
+
+  <section class="section" id="claude">
+    <h2>5. Claude</h2>
+    <p class="lead-in">Русского интерфейса у него нет, поэтому названия на английском</p>
+    <ol class="how">
+      <li>Нажми на своё имя и выбери <span class="ui">Settings</span></li>
+      <li>Открой <span class="ui">Privacy</span></li>
+      <li>Выключи <span class="ui">Help improve our AI models</span></li>
+    </ol>
+    <p class="after">С компьютера можно сразу по ссылке: <a href="https://claude.ai/settings/data-privacy-controls" target="_blank" rel="noopener">настройки приватности Claude</a></p>
+  </section>
+
+  <section class="section" id="temp">
+    <h2>Для личных вопросов</h2>
+    <p class="lead-in">Есть временный чат. Он не попадает в историю, и на нём не учат модель</p>
+    <div class="group">
+      <a class="row serv" href="https://help.openai.com/ru-ru/articles/8914046" target="_blank" rel="noopener"><span><b>ChatGPT</b><small>Новый чат, потом «Временный». Копию хранят до 30 дней</small></span></a>
+      <a class="row serv" href="https://support.google.com/gemini/answer/13275745?hl=ru" target="_blank" rel="noopener"><span><b>Gemini</b><small>«Временный чат» рядом с кнопкой «Новый чат». Хранят около двух месяцев</small></span></a>
+      <a class="row serv" href="https://support.claude.com/en/articles/12260368" target="_blank" rel="noopener"><span><b>Claude</b><small>Новый чат, потом значок привидения справа вверху. Хранят 30 дней</small></span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Частые вопросы</h2>
+    <div class="group">
+      <details class="row fix"><summary>Google учит ИИ на моих письмах?</summary>
+        <p>В справке написано, что нет. Письма нужны, чтобы умные функции работали и становились лучше. Но если подключить почту к приложению Gemini или к Поиску, эти данные уже могут взять для обучения</p></details>
+      <details class="row fix"><summary>Галочки уже нет, хотя её никто не снимал</summary>
+        <p>Так бывает, если аккаунт из Европейской экономической зоны, Великобритании, Швейцарии или Японии. Там умные функции выключены сразу. Два переключателя ниже всё равно проверь</p></details>
+      <details class="row fix"><summary>Нужны ли те же шаги на телефоне?</summary>
+        <p>Нет, настройка общая для всего аккаунта. Если почт две, пройди шаги в каждой</p></details>
+      <details class="row fix"><summary>На телефоне нет такого пункта</summary>
+        <p>Обнови приложение Gmail. Если не поможет, сделай то же самое на компьютере</p></details>
+      <details class="row fix"><summary>Приложение уже скачало мои письма?</summary>
+        <p>Могло. После «Закрыть доступ» новых оно не получит, а про старые иногда нужно отдельно написать в само приложение и попросить их удалить</p></details>
+      <details class="row fix"><summary>После отключения Claude совсем не хранит чаты?</summary>
+        <p>Хранит, но новые не берёт для обучения. Исключение это чаты, которые отметила проверка безопасности. То, на чём модель уже обучили, назад не забрать</p></details>
+      <details class="row fix"><summary>Где это написано</summary>
+        <p class="src"><a href="https://support.google.com/mail/answer/15604322?hl=ru" target="_blank" rel="noopener">Умные функции в Gmail</a><br><a href="https://support.google.com/mail/answer/14615114?hl=ru" target="_blank" rel="noopener">Как Gemini использует письма</a><br><a href="https://support.google.com/accounts/answer/13533235?hl=ru" target="_blank" rel="noopener">Связанные приложения Google</a><br><a href="https://help.openai.com/ru-ru/articles/7730893" target="_blank" rel="noopener">Данные в ChatGPT</a><br><a href="https://support.google.com/gemini/answer/13278892?hl=ru" target="_blank" rel="noopener">История Gemini</a><br><a href="https://privacy.claude.com/en/articles/12109829" target="_blank" rel="noopener">Обучение Claude, на английском</a></p></details>
+    </div>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_pochta" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Названия кнопок проверены по справке Google, OpenAI и Anthropic 26 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+<script>
+(() => {
+  "use strict";
+  const KEY = "rufinlog-pochta", box = [...document.querySelectorAll("[data-tick]")], n = document.getElementById("n");
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { /* private mode */ }
+  const show = () => { n.textContent = box.filter((b) => b.checked).length + " из " + box.length; };
+  box.forEach((b) => {
+    b.checked = saved.includes(b.dataset.tick);
+    b.addEventListener("change", () => {
+      show();
+      try { localStorage.setItem(KEY, JSON.stringify(box.filter((x) => x.checked).map((x) => x.dataset.tick))); } catch (e) { /* private mode */ }
+    });
+  });
+  show();
+  const pick = (d) => {
+    document.querySelectorAll("[data-dev]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.dev === d)));
+    document.querySelectorAll(".dev").forEach((l) => l.classList.toggle("on", l.dataset.for === d));
+  };
+  document.querySelectorAll("[data-dev]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.dev)));
+  const ua = navigator.userAgent || "";
+  pick(/iPhone|iPad/i.test(ua) ? "ios" : /Android/i.test(ua) ? "and" : "pc");
+})();
+</script>
+</body>
+</html>
