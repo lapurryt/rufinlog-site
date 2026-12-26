@@ -50,7 +50,7 @@ h1 { margin-top: 16px; } .teg { display: flex; flex-wrap: wrap; gap: 8px; margin
 details { border-top: 1px solid var(--line); } details:last-of-type { border-bottom: 1px solid var(--line); } summary { position: relative; padding: 18px 36px 18px 0; font-weight: 600; cursor: pointer; list-style: none; } summary::-webkit-details-marker { display: none; } summary::after { content: ""; position: absolute; right: 6px; top: 24px; width: 9px; height: 9px; border: solid var(--blue); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); } details[open] summary::after { top: 29px; transform: rotate(225deg); } details p { padding: 0 20px 18px 0; color: var(--gray); }
 .zak { margin-top: 56px; padding: 32px 20px 24px; border-radius: 32px 32px 0 0; background: #fff; border-top: 1px solid var(--line); } .zak dl { margin-top: 18px; } .zak dl div { padding: 14px 0; border-top: 1px solid var(--line); } .zak dt { font-size: 14px; color: var(--gray); } .zak dd { margin: 2px 0 0; font-weight: 600; } .itog { display: flex; justify-content: space-between; padding: 18px; border-radius: 14px; background: var(--pale); font-weight: 700; font-size: 18px; } .note { margin-top: 14px; font-size: 14px; line-height: 1.45; color: var(--gray); } .note b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .buy { display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 24px; border-radius: 14px; background: var(--blue); color: #fff; font: 600 17px/1.2 var(--t); text-decoration: none; transition: background-color .15s; } .buy:hover { background: #0055d6; } .zak .buy { display: none; margin-top: 18px; min-height: 56px; }
-.bar { position: fixed; z-index: 8; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--line); } .bar div { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 480px; margin: 0 auto; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); } .bar p { font: 700 20px/1.1 var(--t); white-space: nowrap; } .bar s { font: 500 15px/1 var(--t); }
+.bar { position: fixed; z-index: 8; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--line); } .bar div { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 480px; margin: 0 auto; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); } .bar p { font: 700 20px/1.1 var(--t); white-space: nowrap; } .bar s { font: 500 15px/1 var(--t); } .bar .val { display: block; margin-top: 4px; font: 500 13px/1 var(--t); color: var(--gray); } [hidden] { display: none !important; }
 footer { padding: 28px 20px; font-size: 14px; color: var(--gray); } footer p + p { margin-top: 6px; }
 dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 0; border: 0; background: rgba(8, 10, 16, .94); } dialog video { position: absolute; inset: 0; margin: auto; max-height: 86dvh; width: 100%; object-fit: contain; } dialog button { position: absolute; z-index: 1; right: 14px; top: 14px; width: 48px; height: 48px; border: 0; border-radius: 50%; background: #fff; color: #000; font: 400 26px/1 var(--t); } dialog p { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; }
 /* компьютер: слева рассказ, справа карточка с ценой, она едет вместе со страницей */
@@ -113,22 +113,34 @@ dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; paddin
 <aside class="zak" id="order"><h2>Собери свой первый рилс</h2>
   <dl><div><dt>Как оплатить</dt><dd>Картой или по СБП</dd></div><div><dt>Куда придёт доступ</dt><dd>В Telegram, сразу после оплаты</dd></div><div><dt>Если не подойдёт</dt><dd>Верну деньги, на это 7 дней</dd></div></dl>
   <p class="itog"><span>Итого</span><span class="nw"><s class="early">4 990 ₽</s> <span data-p>3 490 ₽</span></span></p>
+  <p class="note" data-v hidden>Это примерно <b class="nw" data-vs></b></p>
   <a class="buy" id="pay" href="https://web.tribute.tg/p/NO6" rel="noopener" data-where="order">Забрать интенсив</a>
   <p class="note early">Цена вырастет до 4 990 ₽ через <b class="nw" data-left>6 дн</b></p>
   <p class="note">Один платёж через Tribute, без подписки</p>
 </aside>
 </div>
 <footer><p>Илья Руфин, <a href="https://t.me/rufinlog">t.me/rufinlog</a></p><p>Оплату принимает Tribute по своим <a href="https://tribute.tg/terms/">условиям</a></p></footer>
-<div class="bar"><div><p><span data-p>3 490 ₽</span> <s class="early">4 990 ₽</s></p><a class="buy" href="https://web.tribute.tg/p/NO6" rel="noopener" data-where="sticky">Забрать</a></div></div>
+<div class="bar"><div><p><span data-p>3 490 ₽</span> <s class="early">4 990 ₽</s><span class="val" data-v hidden>≈ <span data-vs></span></span></p><a class="buy" href="https://web.tribute.tg/p/NO6" rel="noopener" data-where="sticky">Забрать</a></div></div>
 <dialog id="dlg" aria-label="Видео со звуком"><button type="button" aria-label="Закрыть">×</button><p>Загружаю</p><video controls playsinline></video></dialog>
 <script>
 {
   const $ = (s, o = document) => [...o.querySelectorAll(s)];
   // цена до полуночи 31 декабря по Москве, потом 4 990
   const END = Date.parse('2027-01-01T00:00:00+03:00'), dva = (n) => String(n).padStart(2, '0');
+  // подсказка в своей валюте: смотрим часовой пояс телефона, а не адрес в сети, поэтому VPN не мешает. Рублей за единицу, ЦБ на 26.12.2026
+  const EUR = ['€', 87.69], KZ = ['₸', .17835], UZ = ['сум', .006721], USD = ['$', 81.92];
+  const VAL = { Almaty: KZ, Qyzylorda: KZ, Aqtobe: KZ, Aqtau: KZ, Atyrau: KZ, Oral: KZ, Qostanay: KZ, Tashkent: UZ, Samarkand: UZ, Bishkek: ['сом', .93658], Dushanbe: ['сомони', 8.8489], Minsk: ['бел. руб.', 27.244], Yerevan: ['֏', .22934], Tbilisi: ['₾', 31.698], Baku: ['₼', 48.204], Chisinau: ['лей', 4.362], Istanbul: ['₺', 1.5916], Dubai: ['дирхамов', 22.3], Warsaw: ['zł', 19.718], Prague: ['Kč', 3.5743], London: ['£', 104.18], New_York: USD, Chicago: USD, Denver: USD, Los_Angeles: USD };
+  for (const g of 'Berlin Madrid Paris Rome Vienna Amsterdam Brussels Lisbon Dublin Helsinki Athens Riga Vilnius Tallinn Bratislava Ljubljana Zagreb Luxembourg Nicosia Sofia'.split(' ')) VAL[g] = EUR;
+  const moya = VAL[(Intl.DateTimeFormat().resolvedOptions().timeZone || '').split('/').pop()];
+  const valyuta = (rub) => {
+    if (!moya) return;
+    const v = rub / moya[1], k = v < 100 ? 1 : 10 ** (Math.floor(Math.log10(v)) - 2);
+    $('[data-vs]').forEach((e) => { e.textContent = `${(Math.round(v / k) * k).toLocaleString('ru-RU')}\u00a0${moya[0]}`; }); $('[data-v]').forEach((e) => { e.hidden = false; });
+  };
+  valyuta(3490);
   const tik = () => {
     const s = Math.floor((END - Date.now()) / 1000);
-    if (s <= 0) { clearInterval(chasy); document.documentElement.classList.add('late'); $('[data-p]').forEach((e) => { e.textContent = '4\u00a0990\u00a0₽'; }); return; }
+    if (s <= 0) { clearInterval(chasy); document.documentElement.classList.add('late'); $('[data-p]').forEach((e) => { e.textContent = '4\u00a0990\u00a0₽'; }); valyuta(4990); return; }
     const d = Math.floor(s / 86400);
     $('[data-left]').forEach((e) => { e.textContent = `${d ? `${d}\u00a0дн ` : ''}${dva(Math.floor(s % 86400 / 3600))}:${dva(Math.floor(s % 3600 / 60))}:${dva(s % 60)}`; });
   };
