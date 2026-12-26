@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Найди свои фото в интернете | rufinlog</title>
+<meta name="description" content="Три промпта для ChatGPT, пять сервисов поиска по фото и пять готовых писем, чтобы лишние снимки удалили">
+<meta property="og:title" content="Найди свои фото в интернете">
+<meta property="og:description" content="Три промпта для ChatGPT, пять сервисов поиска по фото и пять готовых писем, чтобы лишние снимки удалили">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/foto_v_seti/podarok/stranica.py (26.12), don't edit by hand. Shared style.css untouched */
+.clip { display: block; width: 100%; height: auto; border-radius: var(--r-card); background: #3A0B24; margin: 0 0 8px; }
+.ph { background: var(--pill); border-radius: 5px; padding: 0 2px; font-weight: 600; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.serv { display: block; box-sizing: border-box; color: var(--text); text-decoration: none; min-height: 44px; position: relative; padding: 12px 40px 12px 18px; }
+.serv + .serv { border-top: 1px solid var(--sep); }
+.serv span { display: flex; flex-direction: column; gap: 2px; }
+.serv b { font-weight: 600; color: var(--link); }
+.serv small { color: var(--text-2); font-size: .8824rem; line-height: 1.4; }
+.serv::after { content: ""; position: absolute; right: 18px; top: 50%; width: 8px; height: 8px; margin-top: -4px;
+  border-top: 2px solid var(--text-2); border-right: 2px solid var(--text-2); transform: rotate(45deg); }
+.serv:hover b { text-decoration: underline; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.lh { margin: 26px 4px 2px; font-size: 1.0588rem; }
+.lsub { margin: 0 4px 10px; color: var(--text-2); font-size: .9412rem; }
+section[id] { scroll-margin-top: 72px; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Найди свои фото в интернете</h1>
+    <p class="sub">Три промпта из ролика, сервисы, которые ищут по фото, и готовые письма, чтобы лишнее удалили</p>
+    <p class="meta">Хватит бесплатного ChatGPT</p>
+  </header>
+
+  <video class="clip" data-clip src="../assets/video/snimok-gif.mp4" poster="../assets/img/snimok-poster.webp" width="1080" height="870" muted loop playsinline preload="none" aria-hidden="true"></video>
+
+  <section class="section">
+    <div class="group">
+      <div class="row note">Сам ChatGPT по лицу не ищет. Он описывает тебя словами, собирает ссылки и пишет письма, а фото ищут сервисы из шага 2. Проверяй только свои фото</div>
+    </div>
+  </section>
+
+  <section class="section" id="p1">
+    <h2>Шаг 1. Портрет словами</h2>
+    <ol class="how">
+      <li>Открой в ChatGPT новый чат и прикрепи своё селфи через «+»</li>
+      <li>Скопируй промпт, впиши своё вместо многоточий и отправь</li>
+    </ol>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Это моё фото, на нём я. Разбери его и перечисли всё, по чему меня можно узнать: причёска, очки, одежда, тату, фон, вывески, надписи, предметы. Отдельно отметь, что из этого выдаёт место, работу или учёбу.
+
+Потом собери из этого 10 запросов для поиска: 5 по-русски и 5 по-английски. Добавь варианты с моим именем, ником и городом:
+Имя и фамилия: …
+Ники: …
+Город: …
+Где бывал на мероприятиях: …</span><button type="button" class="copy button" aria-label="Скопировать промпт 1, портрет словами">Скопировать промпт</button></div>
+    </div>
+    <p class="after">Не хочешь писать имя, оставь только ники. Документы сюда не загружай</p>
+  </section>
+
+  <a class="sam" href="../montazh/?src=gaid_snimok">
+    <video data-clip src="../montazh/video/repo_loop.mp4" poster="../montazh/video/repo_poster.jpg" width="480" height="854" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div>
+      <h2>Мои рилсы монтирует Claude</h2>
+      <p>Я снимаю дубль на телефон, а паузы, титры и анимации он делает сам</p>
+      <span>Показать, как он это делает</span>
+    </div>
+  </a>
+
+  <section class="section" id="p2">
+    <h2>Шаг 2. Поиск</h2>
+    <ol class="how">
+      <li>В том же чате нажми «+» и выбери «Поиск в сети»</li>
+      <li>Отправь второй промпт</li>
+      <li>Пока он ищет, проверь то же селфи в пяти сервисах ниже</li>
+      <li>Ссылки, которые нашёл, скопируй в чат: он добавит их в таблицу</li>
+    </ol>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Помоги найти мои фото в интернете. Бери всё, что знаешь обо мне из этого чата.
+
+1. Прогони в поиске все 10 запросов, которые ты составил. По каждому дай до трёх страниц, где может быть моё фото: альбомы мероприятий, сайты работы и учёбы, старые профили, новости, форумы. Я это или однофамилец, решу сам, ты просто покажи страницы. Ничего не нашлось, напиши «пусто»
+2. Напиши по шагам, как мне самому проверить это же селфи в Google Объективе, Яндекс Картинках, search4faces и PimEyes. Тебе искать по лицу не нужно
+3. Собери найденное в одну таблицу: ссылка, что на фото, сайт, кто выложил, как там просят удалить. Ссылки из шага 2 я пришлю сюда, добавь их туда же
+
+Давай только ссылки, которые ты открыл</span><button type="button" class="copy button" aria-label="Скопировать промпт 2, поиск">Скопировать промпт</button></div>
+    </div>
+    <p class="after">В ролике промпт короче. С этим таблица получается сразу</p>
+    <h3 class="lh">Где искать по фото</h3>
+    <p class="lsub">Лучше взять два снимка: лицо прямо при хорошем свете и старое фото, которое ты когда-то выкладывал</p>
+    <div class="group">
+      <a class="row serv" href="https://images.google.com" target="_blank" rel="noopener"><span><b>Google Картинки</b><small>Копии снимка и похожие картинки. Значок камеры в строке поиска</small></span></a>
+      <a class="row serv" href="https://yandex.ru/images/search?rpt=imageview" target="_blank" rel="noopener"><span><b>Яндекс Картинки</b><small>Копии снимка и похожие картинки</small></span></a>
+      <a class="row serv" href="https://search4faces.com" target="_blank" rel="noopener"><span><b>search4faces</b><small>Похожие лица на аватарках VK, OK, TikTok и Clubhouse</small></span></a>
+      <a class="row serv" href="https://pimeyes.com/en" target="_blank" rel="noopener"><span><b>PimEyes</b><small>Лицо на открытых сайтах. 10 поисков в день бесплатно, ссылки на сами страницы платные</small></span></a>
+      <a class="row serv" href="https://facecheck.id" target="_blank" rel="noopener"><span><b>FaceCheck.ID</b><small>Лицо в открытых источниках. Условия смотри на сайте</small></span></a>
+    </div>
+  </section>
+
+  <section class="section" id="p3">
+    <h2>Шаг 3. Письма</h2>
+    <p class="lead-in">Вставь ссылки на лишние фото вместо скобок, и ChatGPT напишет письмо каждому сайту</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Вот страницы с моими фотографиями: <span class="ph">[вставь ссылки]</span>
+
+Составь для каждого из этих сайтов отдельное письмо с просьбой удалить мои фотографии. В каждом письме: точная ссылка, что на снимке я, что согласия на публикацию я не давал или отзываю его, просьба удалить фото и ответить мне. Тон спокойный, до 120 слов.
+
+Для каждого письма напиши, куда его отправить: форма на сайте, почта из раздела «Контакты» или из политики конфиденциальности. Адрес, который не нашёл на самом сайте, не придумывай, поставь «найти».
+
+Паспорт и другие документы в письма не добавляй</span><button type="button" class="copy button" aria-label="Скопировать промпт 3, письма">Скопировать промпт</button></div>
+    </div>
+    <p class="after">Перед отправкой прочитай письмо и проверь адрес на самом сайте</p>
+  </section>
+
+  <section class="section" id="pisma">
+    <h2>Готовые письма</h2>
+    <p class="lead-in">Если хочешь написать сам. Замени то, что в <span class="ph">[скобках]</span></p>
+    <h3 class="lh">1. Человеку, который выложил фото</h3>
+    <p class="lsub">Начни с него: часто хватает одного сообщения</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Привет! У тебя в профиле есть фото, где я: <span class="ph">[ссылка]</span>
+Убери его, пожалуйста, или обрежь так, чтобы меня не было. Не хочу, чтобы оно лежало в открытом доступе
+Спасибо!</span><button type="button" class="copy button" aria-label="Скопировать письмо 1">Скопировать письмо</button></div>
+    </div>
+    <h3 class="lh">2. Компании, школе, клубу или фотографу</h3>
+    <p class="lsub">Адрес ищи в разделе «Контакты»</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Тема: удаление моей фотографии
+
+Здравствуйте!
+
+На странице <span class="ph">[ссылка]</span> опубликована моя фотография. На снимке я: <span class="ph">[коротко, где именно на фото]</span>.
+
+Моего согласия на публикацию нет. По статье 152.1 Гражданского кодекса РФ обнародовать и использовать изображение гражданина можно только с его согласия. Прошу удалить снимок со страницы и из альбома.
+
+Ответьте, пожалуйста, на это письмо, когда удалите.
+
+<span class="ph">[Имя]</span></span><button type="button" class="copy button" aria-label="Скопировать письмо 2">Скопировать письмо</button></div>
+    </div>
+    <h3 class="lh">3. Сайту, которому ты сам дал согласие</h3>
+    <p class="lsub">Подходит для старой работы, учёбы и сервисов с анкетой</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Тема: отзыв согласия на обработку персональных данных
+
+Здравствуйте!
+
+Я, <span class="ph">[имя и фамилия]</span>, отзываю согласие на обработку моих персональных данных, в том числе фотографии на странице <span class="ph">[ссылка]</span>.
+
+По части 5 статьи 21 Федерального закона № 152-ФЗ прошу прекратить обработку и уничтожить мои данные в срок не больше 30 дней с даты получения этого письма.
+
+О результате сообщите, пожалуйста, на этот адрес: <span class="ph">[почта]</span>.
+
+<span class="ph">[Имя]</span>, <span class="ph">[дата]</span></span><button type="button" class="copy button" aria-label="Скопировать письмо 3">Скопировать письмо</button></div>
+    </div>
+    <h3 class="lh">4. Форуму или сайту без контактов</h3>
+    <p class="lsub">Напиши администратору или модератору темы</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Тема: просьба удалить фотографию
+
+Здравствуйте! В теме <span class="ph">[ссылка]</span> лежит моё фото, разрешения публиковать его здесь не было. Удалите, пожалуйста, снимок и его копии из темы.
+Если вы не администратор, подскажите, кому написать.</span><button type="button" class="copy button" aria-label="Скопировать письмо 4">Скопировать письмо</button></div>
+    </div>
+    <h3 class="lh">5. Если за неделю не ответили</h3>
+    <p class="lsub">Отправь ответом на своё прошлое письмо</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Здравствуйте! <span class="ph">[Дата]</span> вам ушло моё письмо про фото на странице <span class="ph">[ссылка]</span>, ответа пока нет, снимок на месте.
+Прошу удалить его до <span class="ph">[дата]</span>. Прошлое письмо ниже.</span><button type="button" class="copy button" aria-label="Скопировать письмо 5">Скопировать письмо</button></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Как убрать себя из поисковиков</h2>
+    <div class="group">
+      <a class="row serv" href="https://pimeyes.com/en/opt-out-request-form" target="_blank" rel="noopener"><span><b>Форма PimEyes</b><small>Бесплатно. Просят фото лица, скан документа и почту. В документе закрой всё, кроме фото: сервис сам об этом просит</small></span></a>
+      <a class="row serv" href="https://facecheck.id/Face-Search/RemoveMyPhotos" target="_blank" rel="noopener"><span><b>Форма FaceCheck.ID</b><small>Бесплатно. С селфи обычно удаляют сразу, с документом проверка идёт до пяти рабочих дней</small></span></a>
+      <a class="row serv" href="https://support.google.com/websearch/answer/12719076" target="_blank" rel="noopener"><span><b>«Результаты с информацией о вас» в Google</b><small>Если на странице твой адрес, телефон или почта</small></span></a>
+      <a class="row serv" href="https://support.google.com/websearch/troubleshooter/9685456" target="_blank" rel="noopener"><span><b>Другие случаи в Google</b><small>Мастер удаления подскажет, какая форма нужна</small></span></a>
+    </div>
+    <p class="after">Эти формы убирают тебя из поиска. На самом сайте фото останется, пока его не удалит владелец, поэтому письмо тоже нужно</p>
+  </section>
+
+  <section class="section">
+    <h2>Что говорит закон</h2>
+    <div class="group">
+      <details class="row fix"><summary>Когда согласие не нужно</summary>
+        <p>По статье 152.1 ГК РФ таких случаев три: государственные и общественные интересы, съёмка в открытых местах и на мероприятиях, если ты там не главный в кадре, и позирование за деньги</p></details>
+      <details class="row fix"><summary>Фото выложил друг</summary>
+        <p>Закон о персональных данных не касается личных и семейных снимков. Проси просто по-человечески, письмом 1</p></details>
+      <details class="row fix"><summary>Сайт за границей молчит</summary>
+        <p>Он может и не ответить. Тогда попробуй убрать страницу из поиска через форму Google</p></details>
+      <details class="row fix"><summary>Фото взяли для шантажа или рекламы</summary>
+        <p>Сохрани скриншоты с датой и иди к юристу или в полицию. Письма тут не хватит</p></details>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Чтобы новых не появилось</h2>
+    <ul class="group">
+      <li>Закрой старые альбомы и отметки в соцсетях</li>
+      <li>Ставь на аватарки разные снимки: по одному фото легко найти твои профили</li>
+      <li>Повтори проверку через полгода, промпты уже лежат в чате</li>
+    </ul>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_snimok" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Сервисы, формы и закон проверены 26 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+</body>
+</html>
