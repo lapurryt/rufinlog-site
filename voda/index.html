@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сколько воды тратит ChatGPT | rufinlog</title>
+<meta name="description" content="Все числа со ссылками на источники, расчёт под твой душ и откуда взялась бутылка воды на вопрос">
+<meta property="og:title" content="Сколько воды тратит ChatGPT">
+<meta property="og:description" content="Все числа со ссылками на источники, расчёт под твой душ и откуда взялась бутылка воды на вопрос">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/voda/podarok/stranica.py (26.12), don't edit by hand. Shared style.css untouched */
+.clip { display: block; width: 100%; height: auto; border-radius: var(--r-card); background: #06080B; margin: 0 0 8px; }
+.num { display: grid; grid-template-columns: 7.2em 1fr; gap: 12px; align-items: baseline; box-sizing: border-box; padding: 13px 18px; color: var(--text); text-decoration: none; }
+.num + .num { border-top: 1px solid var(--sep); }
+.num b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.num span { font-size: .9412rem; line-height: 1.4; }
+.num small { display: block; margin-top: 2px; color: var(--link); font-size: .8235rem; line-height: 1.4; }
+.src:hover small { text-decoration: underline; }
+.calc { background: var(--card); border-radius: var(--r-card); padding: 18px; }
+.calc label { display: flex; justify-content: space-between; gap: 12px; font-size: .9412rem; }
+.calc output { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.calc input { display: block; width: 100%; height: 44px; margin: 0 0 6px; accent-color: var(--link); }
+.calc .res { margin: 8px 0 0; padding-top: 14px; border-top: 1px solid var(--sep); text-align: center; }
+.calc .res b { display: block; font: 700 2.1176rem/1.15 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.calc .res span { color: var(--text-2); font-size: .9412rem; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Сколько воды тратит ChatGPT</h1>
+    <p class="sub">Все числа из ролика со ссылками, расчёт под твой душ и откуда взялась бутылка воды</p>
+    <p class="meta">Источники проверены 26 декабря 2026</p>
+  </header>
+
+  <video class="clip" data-clip src="../assets/video/voda-gif.mp4" poster="../assets/img/voda-poster.webp" width="1080" height="980" muted loop playsinline preload="none" aria-hidden="true"></video>
+
+  <section class="section">
+    <h2>Коротко</h2>
+    <div class="group">
+      <div class="row num"><b>0,002 мл</b><span>воды в дата-центре на обычный вопрос. Это объём кунжутного зёрнышка</span></div>
+      <div class="row num"><b>0,91 мл</b><span>на электростанциях, которые дают ему ток. Это пятая часть чайной ложки</span></div>
+      <div class="row num"><b>64 литра</b><span>уходит на душ в восемь минут. Столько же берут 70 000 таких вопросов</span></div>
+      <div class="row num"><b>519 мл</b><span>та самая бутылка: оценка 2024 года, старая модель GPT-4 и письмо на сто слов</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="dush">
+    <h2>Посчитай свой душ</h2>
+    <div class="calc">
+      <label for="mi">Сколько моешься <output id="mo" for="mi">8 минут</output></label>
+      <input type="range" id="mi" min="1" max="30" value="8">
+      <label for="li">Литров в минуту <output id="lo" for="li">8</output></label>
+      <input type="range" id="li" min="4" max="16" value="8">
+      <p class="res" aria-live="polite"><b id="q">70 000</b><span id="w">обычных вопросов к ChatGPT, 64 литра</span></p>
+    </div>
+    <p class="after">Свой расход узнать просто: набери ведро на 10 литров и засеки время. 75 секунд это 8 литров в минуту</p>
+  </section>
+
+  <a class="sam" href="../montazh/?src=gaid_voda">
+    <video data-clip src="../montazh/video/repo_loop.mp4" poster="../montazh/video/repo_poster.jpg" width="480" height="854" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div>
+      <h2>Мои рилсы монтирует Claude</h2>
+      <p>Я снимаю дубль на телефон, а паузы, титры и анимации он делает сам</p>
+      <span>Показать, как он это делает</span>
+    </div>
+  </a>
+
+  <section class="section">
+    <h2>Откуда взялась бутылка</h2>
+    <p class="lead-in">В сентябре 2024 Washington Post и учёные из Риверсайда посчитали одно письмо на сто слов в GPT-4. Вышло 519 мл, чуть больше полулитровой бутылки</p>
+    <p class="lead-in">Потом это число стали повторять про любой вопрос. В 2026 году автор расчёта Шаолэй Жэнь <a href="https://sentientmedia.org/chatgpts-water-use-what-uses-more/" target="_blank" rel="noopener">сам попросил так не делать</a>. Обычный вопрос сейчас тратит в 570 раз меньше</p>
+  </section>
+
+  <section class="section">
+    <h2>Что ответить, когда скажут про бутылку</h2>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Это оценка 2024 года для старой модели и письма на сто слов. Сейчас обычный вопрос это меньше миллилитра вместе с электростанцией. Один душ это 70 000 таких вопросов</span><button type="button" class="copy button" aria-label="Скопировать ответ">Скопировать ответ</button></div>
+    </div>
+  </section>
+
+  <section class="section" id="istochniki">
+    <h2>Все числа и источники</h2>
+    <p class="lead-in">Нажми на строку, откроется источник</p>
+    <div class="group">
+      <a class="row num src" href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf" target="_blank" rel="noopener"><b>0,002 мл</b><span>вода в дата-центре на обычный вопрос<small>OpenAI, отчёт от 9 декабря 2026, замер за июль</small></span></a>
+      <a class="row num src" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank" rel="noopener"><b>0,91 мл</b><span>вода на электростанциях на обычный вопрос, посчитана для США<small>OpenAI, тот же отчёт, раздел 4.1</small></span></a>
+      <a class="row num src" href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf" target="_blank" rel="noopener"><b>0,33 Вт·ч</b><span>ток на обычный вопрос<small>OpenAI, тот же отчёт</small></span></a>
+      <a class="row num src" href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf" target="_blank" rel="noopener"><b>На 49 % меньше</b><span>воды в дата-центре на средний запрос: было 1,91 мл в марте, стало 0,97 мл в июле<small>OpenAI, тот же отчёт</small></span></a>
+      <a class="row num src" href="https://www.washingtonpost.com/technology/2024/09/18/energy-ai-use-electricity-water-data-centers/" target="_blank" rel="noopener"><b>519 мл</b><span>одно письмо на сто слов в GPT-4<small>Washington Post и Калифорнийский университет в Риверсайде, 18 сентября 2024</small></span></a>
+      <a class="row num src" href="https://arxiv.org/abs/2508.15734" target="_blank" rel="noopener"><b>0,26 мл</b><span>обычный вопрос к Gemini, только вода дата-центра<small>Google, 21 августа 2025, замер за май</small></span></a>
+      <a class="row num src" href="https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference" target="_blank" rel="noopener"><b>В 33 раза</b><span>меньше тока стал тратить обычный вопрос к Gemini за год<small>Google, 21 августа 2025</small></span></a>
+      <a class="row num src" href="https://googleblog.blogspot.com/2009/01/powering-google-search.html" target="_blank" rel="noopener"><b>0,3 Вт·ч</b><span>один поиск в Google в 2009 году, почти как вопрос к ChatGPT сейчас<small>Google, 11 января 2009</small></span></a>
+      <a class="row num src" href="https://home-water-works.org/indoor-use/showers" target="_blank" rel="noopener"><b>7,8 минуты</b><span>длится обычный душ в домах США, 7,9 литра в минуту<small>Residential End Uses of Water, 2016</small></span></a>
+      <a class="row num src" href="https://meganorm.ru/mega_doc/norm/pravila/0/sp_30_13330_2020_svod_pravil_vnutrenniy_vodoprovod_i.html" target="_blank" rel="noopener"><b>7,2 л в минуту</b><span>расход душа по российским нормам<small>СП 30.13330.2020, таблица А.1</small></span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Как получились 70 000</h2>
+    <ol class="how">
+      <li>8 минут по 8 литров это 64 литра, или 64 000 мл</li>
+      <li>На один обычный вопрос электростанции тратят 0,91 мл</li>
+      <li>64 000 делим на 0,91, выходит 70 330. Я округлил до 70 000</li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>Если захочется поспорить</h2>
+    <div class="group">
+      <details class="row fix"><summary>Кто это считал</summary>
+        <p>Сама OpenAI. Данные о воде и токе ей дали облака, где стоят серверы: Google Cloud, Azure и CoreWeave</p></details>
+      <details class="row fix"><summary>Что значит «обычный вопрос»</summary>
+        <p>Половина запросов тратит меньше, половина больше. Среднее выше, его тянут вверх длинные задачи: 0,97 мл в дата-центре и 11 мл на электростанциях. По среднему душ равен примерно 5 300 запросов</p></details>
+      <details class="row fix"><summary>Почему 0,002 и 0,91 не сложены</summary>
+        <p>Это две отдельные середины, складывать их строго нельзя. На итог это не влияет: первая в 450 раз меньше</p></details>
+      <details class="row fix"><summary>Можно ли сравнить с Gemini</summary>
+        <p>Напрямую нет. Google считал только воду своих дата-центров, электростанций в его 0,26 мл нет</p></details>
+      <details class="row fix"><summary>Чего в этих числах нет</summary>
+        <p>Производства серверов и стройки дата-центров. Обучение моделей OpenAI считает отдельно</p></details>
+      <details class="row fix"><summary>Значит, воды уходит мало?</summary>
+        <p>На один вопрос мало. Но вопросов очень много, и вся эта вода берётся там, где стоят дата-центры</p></details>
+    </div>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_voda" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+<script>
+(() => {
+  "use strict";
+  const $ = (id) => document.getElementById(id), mi = $("mi"), li = $("li");
+  const sp = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, "\u00A0");
+  const word = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 > 1 && n % 10 < 5 && (n % 100 < 10 || n % 100 > 20) ? b : c);
+  const show = () => {
+    const m = +mi.value, l = +li.value, all = m * l, q = all * 1000 / 0.91;
+    $("mo").textContent = m + " " + word(m, "минута", "минуты", "минут");
+    $("lo").textContent = l;
+    $("q").textContent = sp(q >= 10000 ? Math.round(q / 1000) * 1000 : Math.round(q / 100) * 100);
+    $("w").textContent = "обычных вопросов к ChatGPT, " + all + " " + word(all, "литр", "литра", "литров");
+  };
+  mi.addEventListener("input", show);
+  li.addEventListener("input", show);
+  show();
+})();
+</script>
+</body>
+</html>
