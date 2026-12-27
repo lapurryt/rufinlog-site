@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChatGPT ищет тебе работу | rufinlog</title>
+<meta name="description" content="Четыре промпта под hh.ru: должности под твоё резюме, резюме под вакансию, таблица вакансий со ссылками и отклики. И ночное задание, чтобы утром тебя ждали новые вакансии">
+<meta property="og:title" content="ChatGPT ищет тебе работу">
+<meta property="og:description" content="Четыре промпта под hh.ru: должности под твоё резюме, резюме под вакансию, таблица вакансий со ссылками и отклики. И ночное задание, чтобы утром тебя ждали новые вакансии">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/rabota/podarok/stranica.py (27.12), don't edit by hand. Shared style.css untouched */
+.clip { display: block; width: 100%; height: auto; border-radius: var(--r-card); background: #D9976C; margin: 0 0 8px; }
+.ui { font-weight: 600; }
+.ph { background: var(--pill); border-radius: 5px; padding: 1px 5px; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.hvost { padding: 14px 18px 6px; }
+.hvost .say { display: block; font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: .8824rem; overflow-wrap: anywhere; }
+.hvost .copy { margin-left: -4px; }
+.group + .how, .how + .group { margin-top: 18px; }
+.pair { display: block; padding: 14px 18px; }
+.pair b { display: block; margin-bottom: 2px; color: var(--text-2); font-weight: 500; font-size: .8824rem; }
+.src a { display: inline-block; padding: 5px 0; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>ChatGPT ищет тебе работу</h1>
+    <p class="sub">Четыре промпта под hh.ru и одно ночное задание</p>
+    <p class="meta">Отправляй по порядку, в одном чате</p>
+  </header>
+
+  <video class="clip" data-clip src="../assets/video/rabota-gif.mp4" poster="../assets/img/rabota-poster.webp" width="1080" height="984" muted loop playsinline preload="none" aria-hidden="true"></video>
+
+  <section class="section" id="rekruter">
+    <h2>1. Рекрутер</h2>
+    <p class="lead-in">Открой новый чат в ChatGPT, приложи резюме в PDF или Word и отправь</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Ты опытный рекрутер, 15 лет подбираешь людей в России. В файле моё резюме.
+
+1. Назови 20 должностей, на которые я подхожу лучше всего прямо сейчас. Называй так, как их пишут в вакансиях на hh.ru. Сначала самые подходящие
+2. Для каждой дай от 5 до 7 точных ключевых слов и навыков, по которым работодатель ищет такие резюме и которые проверяют фильтры
+3. Отметь, каких из этих слов в моём резюме нет, хотя опыт на них похож. Ничего не добавляй за меня, спроси, если не уверен
+
+Ответ таблицей: должность, почему подхожу, ключевые слова, чего не хватает</span><button type="button" class="copy button" aria-label="Скопировать промпт 1">Скопировать промпт</button></div>
+    </div>
+    <p class="after">Работодатели на hh.ru ищут резюме по словам, поэтому нужные слова должны быть у тебя в тексте</p>
+  </section>
+
+  <a class="sam" href="../montazh/?src=gaid_rabota">
+    <video data-clip src="../montazh/video/repo_loop.mp4" poster="../montazh/video/repo_poster.jpg" width="480" height="854" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div>
+      <h2>Мои рилсы монтирует Claude</h2>
+      <p>Я снимаю дубль на телефон, а паузы, титры и анимации он делает сам</p>
+      <span>Показать, как он это делает</span>
+    </div>
+  </a>
+
+  <section class="section" id="rezume">
+    <h2>2. Главное резюме</h2>
+    <p class="lead-in">Он соберёт один шаблон, который ты быстро подгонишь под любую вакансию</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Перепиши моё резюме в один главный шаблон, который я быстро подгоню под любую вакансию.
+
+- Каждый пункт опыта по формуле XYZ: «Добился X, это видно по Y, для этого сделал Z»
+- Если для Y нет числа, не придумывай. Спроси меня или поставь [число] и подскажи, где его взять
+- Убери всё, из-за чего рекрутер закроет резюме за десять секунд: общие слова, хобби, обязанности без результата, длинные абзацы
+- Места, которые меняются под вакансию, возьми в [скобки]: название должности, 5 ключевых слов, первые два пункта опыта
+- Структура как на hh.ru: должность, о себе в 3 строки, опыт, навыки, образование
+
+В конце список: что убрал и почему</span><button type="button" class="copy button" aria-label="Скопировать промпт 2">Скопировать промпт</button></div>
+    </div>
+    <div class="group" style="margin-top:14px">
+      <div class="row pair"><b>Было</b>Делал отчёты по продажам</div>
+      <div class="row pair"><b>Стало</b>Сократил подготовку отчёта с [число] до [число] минут: настроил автоматическое обновление в Power BI</div>
+    </div>
+  </section>
+
+  <section class="section" id="vakansii">
+    <h2>Сохрани вакансии</h2>
+    <p class="lead-in">Сам он на hh.ru не зайдёт, сайт закрыл вакансии от его ботов. Поэтому страницы сохраняешь ты, с компьютера</p>
+    <ol class="how">
+      <li>Открой поиск на hh.ru, поставь город и должность</li>
+      <li>Допиши это в конец адреса страницы и нажми Enter</li>
+    </ol>
+    <div class="group">
+      <div class="row hvost"><span class="say">&amp;items_on_page=100&amp;search_period=7</span><button type="button" class="copy" aria-label="Скопировать хвост адреса">Скопировать</button></div>
+    </div>
+    <ol class="how" start="3">
+      <li>На странице станет до ста вакансий за последние семь дней</li>
+      <li>Нажми Ctrl + P, на маке Cmd + P, и выбери <span class="ui">«Сохранить как PDF»</span></li>
+      <li>Внизу открой вторую страницу и сохрани её тоже. Получится до двухсот вакансий</li>
+    </ol>
+    <p class="after">Страницу SuperJob можно сохранить так же, через печать</p>
+  </section>
+
+  <section class="section" id="agent">
+    <h2>3. Агент</h2>
+    <p class="lead-in">Приложи файлы с вакансиями в тот же чат и отправь</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">В файлах страницы поиска вакансий, которые я сохранил с hh.ru и SuperJob. Все вакансии свежие, за последние семь дней.
+
+Отбери все, которые подходят под мои 20 должностей, и собери таблицу файлом Excel:
+- ссылка на вакансию: достань её из самого PDF, она спрятана под названием. В таблице оставь короткую, до номера вакансии, без хвоста после знака вопроса
+- должность, компания, зарплата
+- процент совпадения с моим резюме и одно слово, чего не хватает
+- версия резюме: какое название должности поставить и какие 5 ключевых слов вписать
+
+Сначала самые подходящие. Прочитай файлы до конца и напиши, сколько вакансий увидел и сколько отобрал. Чего в файле нет, не придумывай</span><button type="button" class="copy button" aria-label="Скопировать промпт 3">Скопировать промпт</button></div>
+    </div>
+    <p class="after">Я проверил на странице из ста вакансий: он прочитал все, достал все ссылки и отобрал 48. Процент он считает по карточке из поиска, это подсказка, с чего начать</p>
+  </section>
+
+  <section class="section" id="otkliki">
+    <h2>4. Отклики</h2>
+    <p class="lead-in">В том же чате, когда таблица готова</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Возьми из таблицы самые подходящие вакансии и подготовь отклик на каждую.
+
+Начни с первых десяти. Для каждой:
+- сопроводительное письмо до 600 знаков: что нужно на такой должности, чем я это уже делал, одно число из моего резюме, что предлагаю дальше
+- какое название резюме и какие ключевые слова поставить перед откликом
+- один вопрос, который мне зададут на собеседовании
+
+Письма разные, без «Меня заинтересовала ваша вакансия». Ничего не выдумывай про мой опыт. Я буду открывать вакансии и присылать текст описания: получил описание, перепиши письмо под него. Закончил десять, спроси, делать ли следующие десять</span><button type="button" class="copy button" aria-label="Скопировать промпт 4">Скопировать промпт</button></div>
+    </div>
+    <p class="after">Потом открой вакансию по ссылке, скопируй описание и отправь ему. Он перепишет письмо под неё, а отклик отправишь ты</p>
+  </section>
+
+  <section class="section" id="noch">
+    <h2>Ночное задание</h2>
+    <p class="lead-in">Чтобы утром тебя уже ждали новые вакансии. Впиши свой город</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Каждый день в 6 утра ищи в интернете новые вакансии под мои 20 должностей: сайты компаний, Хабр Карьера, открытые телеграм-каналы. Город: <span class="ph">[город]</span> или удалённо, не старше суток.
+
+Пришли не больше десяти: ссылка, компания, процент совпадения, короткое письмо для отклика. Только те страницы, которые ты сам открыл. Не нашёл новых, так и напиши</span><button type="button" class="copy button" aria-label="Скопировать ночное задание">Скопировать задание</button></div>
+    </div>
+    <p class="after">Оно появится в разделе <span class="ui">«Запланировано»</span>, там же его можно остановить. На бесплатном тарифе таких заданий до трёх, каждое не чаще раза в день</p>
+  </section>
+
+  <section class="section">
+    <h2>Если что-то не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>Он не принимает файл</summary>
+        <p>На бесплатном тарифе можно загрузить три файла в день. Это как раз резюме и две страницы вакансий. Если сегодня уже что-то загружал, вторую страницу добавь завтра</p></details>
+      <details class="row fix"><summary>В таблице нет ссылок</summary>
+        <p>Сохрани страницу ещё раз через Chrome, в окне печати выбери «Сохранить как PDF». С таким файлом он достал все сто ссылок из ста</p></details>
+      <details class="row fix"><summary>Он прочитал не всё</summary>
+        <p>Напиши: «Продолжай с того места, где остановился, до последней страницы»</p></details>
+      <details class="row fix"><summary>Письма похожи друг на друга</summary>
+        <p>Пришли ему описание вакансии. Без описания он видит только карточку из поиска</p></details>
+      <details class="row fix"><summary>Промпты написаны от мужчины</summary>
+        <p>Менять не нужно, он берёт это из резюме</p></details>
+      <details class="row fix"><summary>Что убрать из резюме перед загрузкой</summary>
+        <p>Телефон, адрес и почту. Для промптов они не нужны</p></details>
+      <details class="row fix"><summary>Сколько откликов можно</summary>
+        <p>На hh.ru до 200 за 24 часа. Откликаться на всё подряд правила запрещают, поэтому бери только подходящие</p></details>
+      <details class="row fix"><summary>Где это написано</summary>
+        <p class="src"><a href="https://hh.ru/oferta" target="_blank" rel="noopener">Правила hh.ru</a><br><a href="https://hh.ru/robots.txt" target="_blank" rel="noopener">Какие страницы hh.ru закрыл от ботов</a><br><a href="https://hh.ru/article/1175" target="_blank" rel="noopener">Поиск по словам на hh.ru</a><br><a href="https://help.openai.com/ru-ru/articles/8555545-uploading-files-audio-and-videos-to-chatgpt" target="_blank" rel="noopener">Файлы в ChatGPT</a><br><a href="https://help.openai.com/ru-ru/articles/10291617-scheduled-tasks-in-chatgpt" target="_blank" rel="noopener">Задачи по расписанию в ChatGPT</a><br><a href="https://www.linkedin.com/pulse/20140929001534-24454816-my-personal-formula-for-a-better-resume" target="_blank" rel="noopener">Формула XYZ, статья Ласло Бока</a></p></details>
+    </div>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_rabota" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Правила hh.ru и лимиты ChatGPT проверены 27 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+</body>
+</html>
