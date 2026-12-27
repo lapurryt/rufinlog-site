@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Как отключить спам-звонки | rufinlog</title>
-<meta name="description" content="Заявление оператору, два промпта для ChatGPT и настройки айфона и Android. ChatGPT ищет, где виден твой номер, и пишет сайтам, чтобы его убрали">
+<meta name="description" content="Два промпта для ChatGPT и фильтр на айфоне. Первый находит сайты, где виден твой номер, второй отправляет им запросы на удаление">
 <meta property="og:title" content="Как отключить спам-звонки">
-<meta property="og:description" content="Заявление оператору, два промпта для ChatGPT и настройки айфона и Android. ChatGPT ищет, где виден твой номер, и пишет сайтам, чтобы его убрали">
+<meta property="og:description" content="Два промпта для ChatGPT и фильтр на айфоне. Первый находит сайты, где виден твой номер, второй отправляет им запросы на удаление">
 <meta property="og:type" content="article">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
@@ -32,6 +32,8 @@
 .opr p { margin: 0; }
 .opr a { display: inline-block; padding: 8px 0 0; }
 .src a { display: inline-block; padding: 5px 0; }
+.zapas { margin-top: 72px; }
+.after + .group { margin-top: 14px; }
 </style>
 </head>
 <body data-os="win" data-ai="codex" data-ai-lock="codex">
@@ -46,38 +48,51 @@
 
   <header class="hero">
     <h1>Как отключить спам-звонки</h1>
-    <p class="sub">Заявление оператору, два промпта и настройки телефона</p>
-    <p class="meta">Отправляешь всё сам, ChatGPT только пишет</p>
+    <p class="sub">Два промпта из ролика и фильтр на айфоне</p>
+    <p class="meta">Внизу запасной путь, если что-то не сработало</p>
   </header>
 
-  <video class="clip" data-clip src="../assets/video/spam-gif.mp4" poster="../assets/img/spam-poster.webp" width="1080" height="1080" muted loop playsinline preload="none" aria-hidden="true"></video>
-
-  <section class="section" id="operator">
-    <h2>1. Откажись от обзвонов</h2>
-    <p class="lead-in">Начни отсюда. По закону оператор обязан прекратить массовые вызовы со следующего дня после твоего заявления</p>
-    <h3 class="lh">Если у тебя МТС</h3>
-    <div class="group">
-      <div class="row kod"><b>Набери бесплатную команду</b><span class="say">*649#</span><button type="button" class="copy" aria-label="Скопировать команду МТС">Скопировать</button></div>
-    </div>
-    <p class="after">Или открой Мой МТС: <span class="ui">«Каталог»</span>, <span class="ui">«Услуги»</span>, <span class="ui">«Безопасность»</span>, <span class="ui">«Запрет массовых автоматизированных вызовов»</span>. Выключить можно командой *518#</p>
-    <h3 class="lh">Если другой оператор</h3>
-    <div class="group">
-      <div class="row prompt-row"><span class="say prompt">Прошу прекратить массовые и автоматические телефонные вызовы на мой номер <span class="ph">[номер]</span>.
-
-Это отказ по пункту 2 статьи 44.1-1 закона 126-ФЗ «О связи» и пункту 222 Правил оказания услуг телефонной связи (постановление № 1994 от 30.12.2024). По пункту 224 этих Правил вызовы должны прекратиться на следующий день после подачи заявления.
-
-Подтверждение прошу прислать на почту <span class="ph">[почта]</span>
-
-<span class="ph">[фамилия, имя, отчество]</span>
-<span class="ph">[дата]</span></span><button type="button" class="copy" aria-label="Скопировать заявление оператору">Скопировать заявление</button></div>
-    </div>
-    <p class="after">Отправь в чат приложения или отнеси в салон, правила разрешают оба способа</p>
-    <p class="after">Сначала вспомни, чьих звонков ты ждёшь: после запрета не дозвонятся банки и сервисы бронирования. Госорганы дозвонятся</p>
-  </section>
+  <video class="clip" data-clip src="../assets/video/spam-gif-2.mp4" poster="../assets/img/spam-poster-2.webp" width="1080" height="1350" muted loop playsinline preload="none" aria-hidden="true"></video>
 
   <section class="section" id="poisk">
-    <h2>2. Найди, где виден твой номер</h2>
-    <p class="lead-in">Открой новый чат в ChatGPT, нажми <span class="ui">«+»</span> и включи <span class="ui">«Поиск в сети»</span>. Иногда пункт называется <span class="ui">«Поиск в интернете»</span>. Замени данные на свои и отправь</p>
+    <h2>1. Найди, где виден твой номер</h2>
+    <ol class="how">
+      <li>Открой новый чат в ChatGPT</li>
+      <li>Справа в поле ввода нажми на название модели и поставь <span class="ui">«Высокий»</span></li>
+      <li>Впиши свой номер и отправь</li>
+    </ol>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Вот мой номер: <span class="ph">[твой номер]</span>. Найди все сайты, где видно мой номер, имя или адрес, и скажи, кто скорее всего продаёт его спамерам.</span><button type="button" class="copy button" aria-label="Скопировать промпт 1, найти номер">Скопировать промпт</button></div>
+    </div>
+    <p class="after">Придёт список сайтов. Открой пару ссылок и проверь, что номер там правда твой, ChatGPT ошибается</p>
+  </section>
+
+  <section class="section" id="udalenie">
+    <h2>2. Попроси сайты его убрать</h2>
+    <p class="lead-in">Пиши в тот же чат, чтобы он помнил список</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Теперь зайди на каждый из этих сайтов и отправь за меня запрос на удаление.</span><button type="button" class="copy button" aria-label="Скопировать промпт 2, запросы на удаление">Скопировать промпт</button></div>
+    </div>
+    <p class="after">Формы он заполняет в своём браузере. Это есть на платных тарифах, в бесплатном и в Go такого нет</p>
+    <p class="after">Перед отправкой он может спросить подтверждение. Проверь сайт и данные, потом подтверди</p>
+  </section>
+
+  <section class="section" id="ayfon">
+    <h2>3. Включи фильтр на айфоне</h2>
+    <ol class="how">
+      <li>Открой <span class="ui">«Настройки»</span>, <span class="ui">«Приложения»</span>, <span class="ui">«Телефон»</span></li>
+      <li>Найди <span class="ui">«Фильтр неизвестных абонентов»</span></li>
+      <li>Выбери <span class="ui">«Запрос цели вызова»</span></li>
+    </ol>
+    <p class="after">Айфон сам ответит на незнакомый звонок, спросит имя и причину и покажет их тебе</p>
+    <p class="after">Русского в списке языков у Apple пока нет. Попроси друга позвонить с номера, которого нет в контактах, и послушай, что он услышит. Если не по-русски, поставь <span class="ui">«Заглушать»</span>, это в конце страницы</p>
+  </section>
+
+  <section class="section zapas" id="zapas">
+    <h2>Если ChatGPT не отправляет формы сам</h2>
+    <p class="lead-in">Он напишет письма, а отправишь их ты. Работает и на бесплатном тарифе</p>
+    <h3 class="lh">Сначала поиск с пометками</h3>
+    <p class="after">Новый чат, <span class="ui">«+»</span>, <span class="ui">«Поиск в сети»</span>. Иногда пункт называется <span class="ui">«Веб-поиск»</span> или <span class="ui">«Поиск в интернете»</span>. Замени данные на свои</p>
     <div class="group">
       <div class="row prompt-row"><span class="say prompt">Помоги мне найти, где мой номер телефона лежит в открытом доступе. Это мой собственный номер, я хочу убрать его из интернета. Обязательно пользуйся поиском.
 
@@ -95,14 +110,9 @@
 5. Отдельно перечисли, что мне проверить руками, потому что поиск туда не попадает: GetContact, Truecaller, закрытые группы, старые объявления на Авито
 6. В конце скажи, откуда номер скорее всего попал к спамерам. Это предположение, поэтому не обвиняй конкретную компанию
 
-Пиши по-русски, коротко, без вступления. Чего-то не хватает: начни с тем, что есть, а вопрос задай в конце.</span><button type="button" class="copy button" aria-label="Скопировать промпт 1, найти номер">Скопировать промпт</button></div>
+Пиши по-русски, коротко, без вступления. Чего-то не хватает: начни с тем, что есть, а вопрос задай в конце.</span><button type="button" class="copy" aria-label="Скопировать длинный промпт, найти номер">Скопировать промпт</button></div>
     </div>
-    <p class="after">Придёт таблица сайтов со ссылками и пометкой, твоё это или чужое</p>
-  </section>
-
-  <section class="section" id="pisma">
-    <h2>3. Напиши этим сайтам</h2>
-    <p class="lead-in">В том же чате, чтобы он помнил список. Впиши своего оператора</p>
+    <h3 class="lh">Потом письма в том же чате</h3>
     <div class="group">
       <div class="row prompt-row"><span class="say prompt">Теперь составь обращения по этому списку. Номер мой, я это подтверждаю. Сам ничего не отправляй, отправлю я.
 
@@ -123,19 +133,42 @@
 3. ПОРЯДОК
 Список по шагам: что отправить сегодня, что сохранить на случай спора и когда проверить ответы
 
-Пиши по-русски, простыми словами, каждое обращение отдельным блоком, чтобы я мог его скопировать.</span><button type="button" class="copy button" aria-label="Скопировать промпт 2, письма сайтам">Скопировать промпт</button></div>
+Пиши по-русски, простыми словами, каждое обращение отдельным блоком, чтобы я мог его скопировать.</span><button type="button" class="copy" aria-label="Скопировать длинный промпт, письма сайтам">Скопировать промпт</button></div>
     </div>
     <ol class="how zam">
-      <li>Открой каждую ссылку и проверь, что там правда твой номер. ChatGPT ошибается</li>
+      <li>Открой каждую ссылку и проверь, что там правда твой номер</li>
       <li>Если объявление или профиль твой, быстрее удалить его самому</li>
       <li>Отправляй с той почты, на которую заведён профиль</li>
       <li>По закону сайт должен убрать номер за три рабочих дня после требования</li>
     </ol>
   </section>
 
+  <section class="section" id="operator">
+    <h2>Отключи обзвоны у оператора</h2>
+    <p class="lead-in">По закону он обязан прекратить массовые вызовы со следующего дня после твоего заявления</p>
+    <h3 class="lh">Если у тебя МТС</h3>
+    <div class="group">
+      <div class="row kod"><b>Набери бесплатную команду</b><span class="say">*649#</span><button type="button" class="copy" aria-label="Скопировать команду МТС">Скопировать</button></div>
+    </div>
+    <p class="after">Или открой Мой МТС: <span class="ui">«Каталог»</span>, <span class="ui">«Услуги»</span>, <span class="ui">«Безопасность»</span>, <span class="ui">«Запрет массовых автоматизированных вызовов»</span>. Выключить можно командой *518#</p>
+    <h3 class="lh">Если другой оператор</h3>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Прошу прекратить массовые и автоматические телефонные вызовы на мой номер <span class="ph">[номер]</span>.
+
+Это отказ по пункту 2 статьи 44.1-1 закона 126-ФЗ «О связи» и пункту 222 Правил оказания услуг телефонной связи (постановление № 1994 от 30.12.2024). По пункту 224 этих Правил вызовы должны прекратиться на следующий день после подачи заявления.
+
+Подтверждение прошу прислать на почту <span class="ph">[почта]</span>
+
+<span class="ph">[фамилия, имя, отчество]</span>
+<span class="ph">[дата]</span></span><button type="button" class="copy" aria-label="Скопировать заявление оператору">Скопировать заявление</button></div>
+    </div>
+    <p class="after">Отправь в чат приложения или отнеси в салон, правила разрешают оба способа</p>
+    <p class="after">Сначала вспомни, чьих звонков ты ждёшь: после запрета не дозвонятся банки и сервисы бронирования. Госорганы дозвонятся</p>
+  </section>
+
   <section class="section" id="opredeliteli">
-    <h2>4. Закрой номер в определителях</h2>
-    <p class="lead-in">Туда ChatGPT не попадёт</p>
+    <h2>Закрой номер в определителях</h2>
+    <p class="lead-in">В поиске их не видно, поэтому проверь сам. У Truecaller в форме стоит проверка «я не робот», её проходишь ты</p>
     <div class="group">
       <div class="row opr"><p>GetContact: войди по своему номеру и скрой его из поиска</p><a href="https://getcontact.com/ru/manage" target="_blank" rel="noopener">Открыть страницу GetContact</a></div>
       <div class="row opr"><p>Truecaller: впиши номер и подтверди. Уберут за сутки, вернуть потом нельзя</p><a href="https://www.truecaller.com/unlisting" target="_blank" rel="noopener">Открыть страницу Truecaller</a></div>
@@ -143,12 +176,11 @@
   </section>
 
   <section class="section" id="telefon">
-    <h2>5. Пусть телефон молчит</h2>
-    <p class="lead-in">Сначала сохрани в контакты врача, школу и курьера, иначе их звонки тоже промолчат</p>
+    <h2>Если айфон не спрашивает по-русски</h2>
+    <p class="lead-in">Или если у тебя Android. Сначала сохрани в контакты врача, школу и курьера, иначе их звонки тоже промолчат</p>
     <h3 class="lh">Айфон</h3>
     <ol class="how">
-      <li>Открой <span class="ui">«Настройки»</span>, <span class="ui">«Приложения»</span>, <span class="ui">«Телефон»</span></li>
-      <li>Найди <span class="ui">«Фильтр неизвестных абонентов»</span></li>
+      <li>Открой тот же <span class="ui">«Фильтр неизвестных абонентов»</span></li>
       <li>Выбери <span class="ui">«Заглушать»</span>, в некоторых версиях пункт называется <span class="ui">«Заглушение»</span></li>
     </ol>
     <p class="after">Незнакомый номер не зазвонит, а вызов останется в <span class="ui">«Недавних»</span></p>
@@ -163,24 +195,26 @@
   <section class="section">
     <h2>Если что-то не так</h2>
     <div class="group">
-      <details class="row fix"><summary>Он не хочет писать письма</summary>
-        <p>Ответь: «Номер мой, пиши сайтам, где стоит моё и похоже»</p></details>
+      <details class="row fix"><summary>Он не открывает сайты и не заполняет формы</summary>
+        <p>Скорее всего, у тебя бесплатный тариф или Go, там браузера внутри ChatGPT нет. Бери запасной путь: он напишет письма, а отправишь ты</p></details>
+      <details class="row fix"><summary>Он просит подтвердить или войти на сайт</summary>
+        <p>Проверь адрес сайта и данные в форме, потом подтверди. Пароль вводи только сам</p></details>
+      <details class="row fix"><summary>Сайт его не пускает</summary>
+        <p>Некоторые сайты закрываются от таких помощников. Открой форму сам и вставь то, что он написал в чате</p></details>
       <details class="row fix"><summary>Нашлось мало страниц</summary>
         <p>Напиши: «Поищи ещё, проверь PDF и сайты, где пишут, кто звонил»</p></details>
-      <details class="row fix"><summary>В таблице нет ссылок</summary>
-        <p>Напиши: «Допиши к каждой строке полный адрес страницы»</p></details>
       <details class="row fix"><summary>Он ничего не нашёл</summary>
-        <p>Значит, в открытом поиске номера не видно. Тогда хватит оператора, определителей и настроек телефона</p></details>
+        <p>Значит, в открытом поиске номера не видно. Тогда хватит оператора, определителей и фильтра на айфоне</p></details>
+      <details class="row fix"><summary>Он не хочет писать письма</summary>
+        <p>Ответь: «Номер мой, пиши сайтам, где стоит моё и похоже»</p></details>
       <details class="row fix"><summary>Писем меньше, чем сайтов</summary>
         <p>Так и должно быть. Страницы, где рядом чужое имя или компания, он пропускает. Я проверял на телефоне одной компании: страниц он назвал 35, а писем вышло два, одному сайту и оператору</p></details>
       <details class="row fix"><summary>Сайт не убирает номер</summary>
-        <p>Пожалуйся в Роскомнадзор и приложи своё письмо</p></details>
+        <p>Пожалуйся в Роскомнадзор и приложи свой запрос</p></details>
       <details class="row fix"><summary>Не хочу оставлять номер в истории</summary>
-        <p>Включи временный чат. В истории он не появится, но OpenAI может хранить его копию до 30 дней</p></details>
-      <details class="row fix"><summary>А если звонит живой человек</summary>
-        <p>Запрет у оператора касается массовых вызовов. От человека, который сам набирает твой номер, спасает «Заглушать»</p></details>
+        <p>Для поиска включи временный чат. В истории он не появится, но OpenAI может хранить его копию до 30 дней. Формы из временного чата он сам не откроет</p></details>
       <details class="row fix"><summary>Где это написано</summary>
-        <p class="src"><a href="https://www.consultant.ru/document/cons_doc_LAW_43224/b5a11e1f308ded9f4b94bf885bcf76ed577f9576/" target="_blank" rel="noopener">Закон «О связи», статья 44.1-1</a><br><a href="https://legalacts.ru/doc/postanovlenie-pravitelstva-rf-ot-30122024-n-1994-ob-utverzhdenii/" target="_blank" rel="noopener">Правила телефонной связи, пункты 222, 223 и 224</a><br><a href="https://www.consultant.ru/document/cons_doc_LAW_61801/591acc70f577873c1ee54765eda110b7a0271eaf/" target="_blank" rel="noopener">Закон о персональных данных, статья 10.1</a><br><a href="https://support.mts.ru/zaschita_ot_spama_i_moshennikov/zaschita-ot-spama-i-moshennichestva/chto-takoe-zapret-massovih-avtomatizirovannih-vizovov-i-kak-ego-podklyuchit" target="_blank" rel="noopener">Запрет массовых вызовов у МТС</a><br><a href="https://support.apple.com/ru-ru/guide/iphone/iphe4b3f7823/ios" target="_blank" rel="noopener">Неизвестные номера на айфоне</a><br><a href="https://support.google.com/phoneapp/answer/3459196?hl=ru" target="_blank" rel="noopener">Спам в приложении «Телефон» от Google</a><br><a href="https://help.openai.com/ru-ru/articles/9237897-chatgpt-search" target="_blank" rel="noopener">Поиск в ChatGPT</a></p></details>
+        <p class="src"><a href="https://www.consultant.ru/document/cons_doc_LAW_43224/b5a11e1f308ded9f4b94bf885bcf76ed577f9576/" target="_blank" rel="noopener">Закон «О связи», статья 44.1-1</a><br><a href="https://legalacts.ru/doc/postanovlenie-pravitelstva-rf-ot-30122024-n-1994-ob-utverzhdenii/" target="_blank" rel="noopener">Правила телефонной связи, пункты 222, 223 и 224</a><br><a href="https://www.consultant.ru/document/cons_doc_LAW_61801/591acc70f577873c1ee54765eda110b7a0271eaf/" target="_blank" rel="noopener">Закон о персональных данных, статья 10.1</a><br><a href="https://support.mts.ru/zaschita_ot_spama_i_moshennikov/zaschita-ot-spama-i-moshennichestva/chto-takoe-zapret-massovih-avtomatizirovannih-vizovov-i-kak-ego-podklyuchit" target="_blank" rel="noopener">Запрет массовых вызовов у МТС</a><br><a href="https://support.apple.com/ru-ru/guide/iphone/iphe4b3f7823/ios" target="_blank" rel="noopener">Неизвестные номера на айфоне</a><br><a href="https://support.google.com/phoneapp/answer/3459196?hl=ru" target="_blank" rel="noopener">Спам в приложении «Телефон» от Google</a><br><a href="https://www.apple.com/ios/feature-availability/" target="_blank" rel="noopener">Языки, на которых айфон спрашивает цель вызова</a><br><a href="https://help.openai.com/en/articles/20001280" target="_blank" rel="noopener">Браузер в ChatGPT, тарифы и подтверждения</a><br><a href="https://help.openai.com/ru-ru/articles/9237897-chatgpt-search" target="_blank" rel="noopener">Поиск в ChatGPT</a></p></details>
     </div>
   </section>
 
@@ -197,7 +231,7 @@
 
 <footer class="footer">
   <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
-  <p>Законы и настройки телефона проверены 27 декабря 2026</p>
+  <p>Законы, тарифы и настройки телефона проверены 27 декабря 2026</p>
 </footer>
 
 <div class="toast" role="status" aria-live="polite" hidden></div>
