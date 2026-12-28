@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лендинг, на котором дом строится сам | rufinlog</title>
+<meta name="description" content="Человек крутит страницу, и на пустом участке вырастает дом: каркас, доски, стекло, крыша. Все промпты и порядок действий">
+<meta property="og:title" content="Лендинг, на котором дом строится сам">
+<meta property="og:description" content="Человек крутит страницу, и на пустом участке вырастает дом: каркас, доски, стекло, крыша. Все промпты и порядок действий">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/landing/podarok/stranica.py (28.12), don't edit by hand. Shared style.css untouched */
+.clip { display: block; width: 100%; height: auto; border-radius: var(--r-card); background: #000; margin: 0 0 8px; }
+.ui { font-weight: 600; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.k-promtu { margin: 4px 4px 0; }
+.k-promtu a { display: inline-block; padding: 10px 0; }
+.eff { display: grid; grid-template-columns: 136px minmax(0, 1fr); column-gap: 16px; padding: 16px 18px 18px; }
+.eff > img { width: 136px; height: auto; border-radius: 10px; background: #8E939B; }
+.eff-t { min-width: 0; }
+.eff-t h3 { margin: 0 0 2px; font-size: 1.0588rem; line-height: 1.25; }
+.eff-t p { margin: 0; line-height: 1.4; }
+.eff-t .nado { margin-top: 4px; color: var(--text-2); font-size: .8824rem; }
+.eff-t code, .how code, .lead-in code, .after code { font-size: .94em; overflow-wrap: anywhere; }
+.eff-p, .eff > .copy.button { grid-column: 1 / -1; }
+.eff-p { margin-top: 6px; }
+.eff-p summary { display: block; padding: 10px 0; color: var(--link); cursor: pointer; list-style: none; }
+.eff-p summary::-webkit-details-marker { display: none; }
+.eff-p .say.prompt { display: block; white-space: pre-line; font-size: .8824rem; line-height: 1.5; color: var(--text); padding: 2px 0 8px; overflow-wrap: anywhere; }
+.eff > .copy.button { display: flex; width: 100%; margin-top: 8px; }
+.eff > .copy.button.done { color: #fff; background: var(--ok); }
+.glavnyj { grid-template-columns: minmax(0, 1fr); }
+.src a { display: inline-block; padding: 5px 0; }
+</style>
+</head>
+<body data-os="win" data-ai="claude" data-ai-lock="claude">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Лендинг, на котором дом строится сам</h1>
+    <p class="sub">14 картинок в ChatGPT и один промпт для Claude Code</p>
+    <p class="meta">Нужен компьютер и платная подписка Claude</p>
+  </header>
+
+  <video class="clip" data-clip src="../assets/video/landing-dom.mp4" poster="../assets/img/landing-poster.webp" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <p class="k-promtu"><a href="#promt">Сразу к промпту страницы</a></p>
+
+  <section class="section" id="kak">
+    <h2>Как это работает</h2>
+    <ul class="group">
+      <li>Картинки идут парами. На одной деталь уже стоит, на второй та же камера и тот же свет, но детали ещё нет</li>
+      <li>Claude Code сравнивает пару, вырезает разницу и ставит её на место, пока человек крутит страницу</li>
+      <li>Видео на странице нет. Крутишь вниз, и дом строится, крутишь обратно, и он разбирается</li>
+    </ul>
+  </section>
+
+  <section class="section" id="nado">
+    <h2>Что нужно</h2>
+    <ol class="how">
+      <li>ChatGPT для картинок. Можно и на бесплатном тарифе, но у картинок там отдельный лимит</li>
+      <li>Claude Code для страницы. Он входит в платные тарифы Claude, от 20 долларов в месяц</li>
+      <li>Папка на компьютере, а в ней папка <code>img</code> для картинок</li>
+    </ol>
+  </section>
+
+  <section class="section" id="shag1">
+    <h2>Шаг 1. Дом и он же без крыши</h2>
+    <p class="lead-in">Открой новый чат в ChatGPT и отправь по очереди. Имя, под которым сохранить картинку, стоит рядом</p>
+    <div class="group">
+      <div class="row eff">
+        <img src="../assets/img/landing-6b.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Готовый дом</h3><p><code>6b.png</code></p><p class="nado">Не понравился, проси другой сейчас: дальше всё строится на этой картинке</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Фотография современного дома на углу улицы, горизонтальная 16:9, максимальное качество. Четыре этажа, белая штукатурка, слева башня лестницы из тёмного кирпича, посередине три белых балкона со стеклом и растениями, на правом углу высокий экран из вертикальных деревянных реек, над верхней террасой плоская тёмная крыша на тонких стойках, первый этаж из тёмного кирпича. Впереди улица, небольшое дерево и трава, в левом верхнем углу ветки. Камера с дороги, объектив 20 мм, вечернее солнце слева, голубое небо с мелкими облаками. Резко по всему кадру, без людей, надписей и логотипов.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 6b.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-6a.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Он же без крыши</h3><p><code>6a.png</code></p><p class="nado">Проси в том же чате, сразу после первой</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Измени на этой картинке только одно: крыши над верхней террасой и её стоек ещё нет, на их месте небо. Терраса, цветы, балконы, стены, деревья, улица, свет и камера остаются такими же, до пикселя. Размер тот же.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 6a.png">Скопировать промпт</button>
+      </div>
+    </div>
+    <p class="after">Забирай картинки кнопкой <span class="ui">«Скачать файл»</span>. Нет такой кнопки, открой картинку и нажми <span class="ui">«Скачать»</span> сверху. Если сохранить прямо из чата, листва перерисуется, и пара не совпадёт</p>
+  </section>
+
+  <section class="section" id="shag2">
+    <h2>Шаг 2. Остальные 12 картинок</h2>
+    <p class="lead-in">Всё в том же чате и в этом порядке: правка меняет ту картинку, что была перед ней</p>
+    <div class="group">
+      <div class="row eff">
+        <img src="../assets/img/landing-krysha.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Крыша отдельно</h3><p><code>krysha.png</code></p><p class="nado">На прозрачном фоне</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Нарисуй только крышу этого дома вместе со стойками, отдельно, на прозрачном фоне: PNG с настоящей прозрачностью, без тени и белой каймы. Вид немного снизу, крыша почти во всю ширину кадра, 16:9. Больше на картинке ничего нет.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для krysha.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-1.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Пустой участок</h3><p><code>1.png</code></p><p class="nado">С него начинается страница</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">То же место до стройки, та же камера и тот же свет: участок с красной глиной, в середине свежая бетонная плита, из неё торчат несколько ржавых прутьев арматуры, за ней низкий забор из сетки, деревья и крыши соседей. Дома ещё нет. Горизонтально 16:9, без людей и надписей.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 1.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-vzryv.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Взрыв пыли</h3><p><code>vzryv.png</code></p><p class="nado">Правка участка</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Измени на этой картинке участка только одно: от бетонной плиты вверх поднимается огромная стена рыжей пыли. Она закрывает правые три четверти кадра, внизу плотная и тёмная, сверху светлая от солнца, из неё летят мелкие комья земли. Деревья слева, забор, земля впереди и камера остаются такими же, до пикселя.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для vzryv.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-2b.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Каркас с колонной</h3><p><code>2b.png</code></p><p class="nado">Деталь стоит</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Тот же дом во время стройки, камера стоит низко под огромной плитой из серого бетона. Справа от середины близко к камере большая тёмная стальная колонна, у её основания каркас из арматуры. Дальше уходят тонкие колонны, слева башня лестницы из тёмного кирпича. Небо и свет те же. Горизонтально 16:9, без людей и надписей.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 2b.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-2a.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Каркас без колонны</h3><p><code>2a.png</code></p><p class="nado">Правка прошлой картинки</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Измени на этой картинке только одно: большой колонны рядом с камерой и её арматуры ещё нет, за ней видны плита, дальние колонны и пол. Остальное такое же, до пикселя. Размер тот же.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 2a.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-3b.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Стены из досок</h3><p><code>3b.png</code></p><p class="nado">Деталь стоит</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Следующий этаж той же стройки. Камера низко над пустым бетонным полом, вдоль правого края вглубь уходит каркас стены из светлых сосновых досок, дальний край закрывает ряд досок пониже, за ним башня лестницы и деревья. Небо и свет те же. Горизонтально 16:9, без людей и надписей.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 3b.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-3a.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Пустой этаж</h3><p><code>3a.png</code></p><p class="nado">Правка прошлой картинки</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Измени на этой картинке только одно: досок и каркаса стен ещё нет, за пустым полом видны деревья и небо. Пол, башня, деревья, свет и камера остаются такими же, до пикселя. Размер тот же.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 3a.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-4b.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Балкон готов</h3><p><code>4b.png</code></p><p class="nado">Деталь стоит</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Угол этого дома на втором этаже, камера чуть наклонена: широкий балкон с белым краем, стеклянное ограждение, тёмные раздвижные двери, стол со стульями, большое растение в белом горшке. Справа от балкона каркас стены из светлых досок, над ним тёмные стальные балки, внизу тёмный кирпич. Небо и свет те же. Горизонтально 16:9, без людей и надписей.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 4b.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-4a.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Балкон пустой</h3><p><code>4a.png</code></p><p class="nado">Правка прошлой картинки</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Измени эту картинку: тот же угол несколько недель назад. Стекла, дверей, окон, стола, стульев, растения и досок ещё нет, за ними голая комната из серого бетона. Плиты, балки, кирпич, деревья, небо, свет и камера остаются такими же, до пикселя. Размер тот же.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 4a.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-5b.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Угол с рейками</h3><p><code>5b.png</code></p><p class="nado">Деталь стоит</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Очень крупно угол этого дома: сверху чистая белая полоса, под ней слева длинный тёмный кирпич, справа и под белой полосой вертикальные рейки из дерева. Горизонтально 16:9, без надписей.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 5b.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-5a.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Угол без реек</h3><p><code>5a.png</code></p><p class="nado">Правка прошлой картинки</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Измени на этой картинке только одно: реек под белой полосой ещё нет, там тёмная стена и два бруска. Белая полоса, кирпич, верхние рейки и свет остаются такими же, до пикселя. Размер тот же.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для 5a.png">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <img src="../assets/img/landing-pyl.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <div class="eff-t"><h3>Облако пыли</h3><p><code>pyl.png</code></p><p class="nado">Закрывает стык между планами</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Фотография плотного облака светлой пыли на весь кадр, горизонтально 16:9: мягкие круглые клубы от края до края, цвет светло-серый, солнце сверху слева. Нет ни земли, ни неба, ни предметов.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для pyl.png">Скопировать промпт</button>
+      </div>
+    </div>
+    <p class="after">Все 14 картинок положи в папку <code>img</code></p>
+  </section>
+
+  <section class="section" id="shag3">
+    <h2>Шаг 3. Проверь пары</h2>
+    <p>Открой <code>6b.png</code> и <code>6a.png</code> и листай туда и обратно. Меняется только крыша, значит, пара готова. Прыгает весь дом, попроси правку ещё раз. С остальными четырьмя парами так же</p>
+    <p>Это самые важные пять минут. Если камера сдвинулась, деталь на странице встанет мимо</p>
+  </section>
+
+  <section class="section" id="promt">
+    <h2>Шаг 4. Один промпт для Claude Code</h2>
+    <ol class="how">
+      <li>Открой приложение Claude, вкладку <span class="ui">«Code»</span>. Под полем ввода выбери <span class="ui">«Local»</span>, затем <span class="ui">«Open folder…»</span> и папку, в которой лежит <code>img</code></li>
+      <li>Вставь промпт целиком и отправь</li>
+      <li>Попросит запустить сервер или поставить программу для скриншотов, разреши</li>
+    </ol>
+    <div class="group">
+      <div class="row eff glavnyj">
+        <div class="eff-t"><h3>Промпт страницы</h3><p class="nado">Проверен 28 декабря 2026 на пустой папке: страница открылась с первого раза, а потом Claude сам прошёл ещё пять кругов мелких правок. Всего на ней больше 90 деталей</p></div>
+        <details class="eff-p"><summary>Показать промпт</summary><span class="say prompt">Собери лендинг, на котором дом строится сам, пока человек крутит страницу. Чистые HTML, CSS и JavaScript, без сборщиков и без библиотек из интернета. Открываю папку через локальный сервер, и всё работает.
+
+КАРТИНКИ. В папке img лежат снимки одного дома, все 16:9. Цифра в имени это номер плана. Буква b значит «деталь стоит», буква a значит «та же камера, но детали ещё нет». 1.png это пустой участок. vzryv.png это взрыв пыли над участком, pyl.png это облако пыли на весь кадр, krysha.png это крыша на прозрачном фоне. Сначала открой каждую картинку и напиши одной строкой, чем отличаются пары.
+
+ДЕТАЛИ. В каждой паре найди, чем b отличается от a: разница по пикселям, порог, закрыть дырки. Это маска. Разрежь её на детали: каждая доска, рейка и секция стекла отдельно, границы веди по просветам между ними. Тени в маску не бери, они проявятся в конце плана. В плане 4 сначала появляется комната, потом стекло, потом рейки. Крышу подгони к 6b по углам. Маску пыли возьми из vzryv.png по рыжему цвету и залей в ней дыры.
+
+ФИЛЬМ. Один canvas, WebGL, 7 секунд. За основу берётся a, детали вырезаются из b и прилетают на своё место, после последней детали кадр становится b.
+- Доски и колонна падают сверху, рейки встают снизу, стекло выезжает сбоку, крыша опускается последней и встаёт за балконами
+- Детали стартуют лесенкой, с шагом от 0,02 до 0,05 секунды, летят от 0,2 до 0,4 секунды и резко тормозят
+- Камера в каждом плане едет: наезд, отъезд или наклон. На каждый кадр усредняй от 8 до 10 положений камеры и деталей, это смаз движения
+- Первый план кончается взрывом рыжей пыли на весь кадр, из неё выходит второй. На остальных стыках светлая пыль или быстрый наезд
+- На крупном плане фасада летят сварочные искры
+Кадр считай только из времени, без накопленного состояния: тогда фильм одинаково идёт вперёд и назад.
+
+ПРОКРУТКА. Первый экран закреплён, пока человек не прокрутит 2700 пикселей. Прокрутка и есть время фильма. Кнопка «Построить» прокручивает их сама за 8 секунд, кнопка «Разобрать обратно» прокручивает к началу за 3 секунды.
+
+СТРАНИЦА. Первый экран: «Двенадцать квартир. Здесь пока ни одной», когда дом готов: «Двенадцать квартир. Все уже здесь». Ниже: «Выбери этаж» с тремя карточками, тёмный блок «Ты слышал, как он рос. Внутри не слышно ничего» с четырьмя крупными числами (72 дБ на улице, 26 дБ в спальне, стекло 42 мм, стройка 14 месяцев), «Глина / двери» с двумя снимками до и после, форма «Узнай первым»: пока без отправки, место для адреса заявок подпиши в коде.
+
+ВИД. Заголовки узким жирным капсом (Sofia Sans Extra Condensed 900), текст Onest. Цвета: почти чёрный #120a08, бумага #e9ece6, красный #c9302c только для кнопки и цифр. Шапка закреплена, слева название «Акация 9», справа кнопка «Записаться».
+
+ЗВУК. Удар на каждое событие фильма: земля, плита, доска, стекло, искры, крыша. Собери их через WebAudio, поставь кнопку, которая выключает звук.
+
+ПРОВЕРКА. Сними скриншоты фильма каждые 0,2 секунды, сложи в один лист и посмотри глазами. Исправь обрезанные доски, белые каймы, прыжки между a и b и пустые кадры. Проверь ширину 390 пикселей. В конце напиши, как открыть страницу.</span></details>
+        <button type="button" class="copy button" aria-label="Скопировать промпт страницы">Скопировать промпт</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pravki">
+    <h2>Шаг 5. Правки</h2>
+    <p class="lead-in">Прокрути страницу сам и пиши по одному замечанию. Например</p>
+    <div class="group">
+      <div class="row prompt-row"><span class="say prompt">Взрыв в начале нужен мощнее</span><button type="button" class="copy" aria-label="Скопировать правку">Скопировать</button></div>
+      <div class="row prompt-row"><span class="say prompt">Крыша садится рано, пусть сначала повисит над домом</span><button type="button" class="copy" aria-label="Скопировать правку">Скопировать</button></div>
+      <div class="row prompt-row"><span class="say prompt">Проверь на телефоне</span><button type="button" class="copy" aria-label="Скопировать правку">Скопировать</button></div>
+    </div>
+  </section>
+
+  <section class="section" id="svoe">
+    <h2>Поставь вместо дома своё</h2>
+    <p>Схема та же для любого товара, который можно собрать на глазах: кухня, велосипед, торт. На первом шаге опиши готовый товар, потом попроси убрать деталь, которая встаёт последней. В промпте страницы поменяй названия деталей, заголовки и цифры</p>
+    <p>Числа и адрес на странице выдуманы для примера. Перед тем как показать клиенту, впиши настоящие</p>
+  </section>
+
+  <section class="section">
+    <h2>Если что-то не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>ChatGPT больше не рисует</summary>
+        <p>На бесплатном тарифе у картинок отдельный лимит. Чат напишет, когда можно продолжить, а дом подождёт</p></details>
+      <details class="row fix"><summary>Деталь встаёт со сдвигом</summary>
+        <p>Напиши: «Сравни пару ещё раз и выровняй a по b, потом заново вырежи маску»</p></details>
+      <details class="row fix"><summary>Вокруг досок белая кайма</summary>
+        <p>Напиши: «Сожми маску на 2 пикселя и смягчи край»</p></details>
+      <details class="row fix"><summary>Страница открылась пустой</summary>
+        <p>Двойным щелчком по файлу она не откроется, ей нужен локальный сервер. Напиши: «Запусти сервер и дай ссылку»</p></details>
+      <details class="row fix"><summary>Нет звука</summary>
+        <p>Браузер включает звук только после первого клика по странице</p></details>
+      <details class="row fix"><summary>На телефоне дёргается</summary>
+        <p>Напиши: «На экранах уже 760 пикселей считай 4 положения камеры вместо 8»</p></details>
+      <details class="row fix"><summary>А на Mac заработает?</summary>
+        <p>Я проверял на Windows. На Mac этот промпт ещё не запускал</p></details>
+      <details class="row fix"><summary>Откуда всё берётся</summary>
+        <p class="src"><a href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener">Как поставить приложение Claude и открыть папку</a><br><a href="https://claude.com/pricing" target="_blank" rel="noopener">Тарифы Claude</a><br><a href="https://help.openai.com/ru-ru/articles/9275245" target="_blank" rel="noopener">Лимиты бесплатного ChatGPT</a></p></details>
+    </div>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_landing" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Картинки рядом с промптами стоят на странице из ролика</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+</body>
+</html>
