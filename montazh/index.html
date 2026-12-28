@@ -199,7 +199,8 @@ dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; paddin
     history.replaceState(history.state, "", location.pathname + (q ? "?" + q : "") + location.hash);
   }
 
-  function send(e, d, n) { try { navigator.sendBeacon(ENDPOINT, JSON.stringify({ v: vid, p: PAGE, s: src, e: e, d: d, n: n })); } catch (err) {} }
+  var zona; try { zona = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
+  function send(e, d, n) { try { navigator.sendBeacon(ENDPOINT, JSON.stringify({ v: vid, p: PAGE, s: src, e: e, d: d, n: n, z: e === "view" ? zona : undefined })); } catch (err) {} }
   // v2 = новая страница с 25.12.2026, по этой метке её сравнивают со старой (funnel/money/montazh/sravnenie.py)
   send("view", "v2" + (document.referrer ? " " + new URL(document.referrer).hostname : ""));
   if (meTok) send("me", meTok.slice(0, 64));
