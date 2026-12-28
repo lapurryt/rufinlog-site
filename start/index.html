@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Программа: пять дел, которые Claude сделает за тебя | rufinlog</title>
+<meta name="description" content="Два промпта для темы и сценария, советы для съёмки и монтаж, который делает Claude">
+<meta property="og:title" content="Программа: пять дел, которые Claude сделает за тебя">
+<meta property="og:description" content="Два промпта для темы и сценария, советы для съёмки и монтаж, который делает Claude">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/pyat_del/podarok/stranica.py (29.12), don't edit by hand. Shared style.css untouched */
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.ui { font-weight: 600; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.ekran { display: block; width: 100%; height: auto; border-radius: var(--r-card); border: 1px solid var(--line, rgba(128,128,128,.25)); margin: 14px 0 0; }
+.eff { display: block; padding: 16px 18px 18px; }
+.eff .say.prompt { display: block; white-space: pre-line; font-size: 1.0588rem; line-height: 1.5; color: var(--text); overflow-wrap: anywhere; }
+.eff > .copy.button { display: flex; width: 100%; margin-top: 14px; }
+.eff > .copy.button.done { color: #fff; background: var(--ok); }
+.fraza { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; row-gap: 4px; align-items: center; padding: 14px 18px; }
+.fraza-t { grid-column: 1 / -1; color: var(--text-2); font-size: .8824rem; }
+.fraza .say.prompt { display: block; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; }
+.src a { display: inline-block; padding: 5px 0; }
+.sovety { margin-top: 18px; }
+.glavnyj { padding: 26px 18px 20px; border-radius: 24px; background: var(--card, #fff); }
+.glavnyj h2 { font-size: 1.95rem; line-height: 1.12; margin: 0 0 12px; }
+.glavnyj p { margin: 0 0 14px; }
+.para { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0; }
+.kino { position: relative; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #111; }
+.kino video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.met { position: absolute; left: 8px; top: 8px; padding: 6px 9px; border-radius: 8px; background: #1D1D1F; color: #fff; font-size: .7647rem; font-weight: 600; line-height: 1; }
+.met.s { background: #0071E3; }
+.zvuk { position: absolute; right: 8px; bottom: 8px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 22px; background: #fff; color: #1D1D1F; font-family: inherit; font-size: .8235rem; font-weight: 600; cursor: pointer; }
+.umeet { list-style: none; margin: 0 0 18px; padding: 0; }
+.umeet li { position: relative; padding: 7px 0 7px 30px; }
+.umeet li::before { content: ""; position: absolute; left: 5px; top: 13px; width: 13px; height: 7px; border: solid var(--ok); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.itog { font-weight: 600; font-size: 1.1176rem; }
+.glavnyj .srok { display: inline-block; margin: -4px 0 14px; padding: 6px 12px; border-radius: 10px; background: #FFE066; color: #1D1D1F; font-weight: 600; }
+.glavnyj .srok[hidden] { display: none; }
+.tile .bolshaya { margin-top: 18px; }
+.bolshaya { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; padding: 10px 8px; font-size: 1.0588rem; font-weight: 600; text-align: center; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Программа: пять дел, которые Claude сделает за тебя</h1>
+    <p class="sub">Тему и сценарий забирай прямо здесь. Снимаешь ты, а монтирует Claude</p>
+  </header>
+
+  <section class="section" id="nuzhno">
+    <h2>Что понадобится</h2>
+    <ul class="group primer">
+      <li><b>Телефон</b><br>На него снимешь</li>
+      <li><b>Claude или ChatGPT</b><br>Для темы и сценария хватит бесплатного</li>
+      <li><b>Компьютер</b><br>Для монтажа</li>
+    </ul>
+  </section>
+
+  <section class="section" id="temy">
+    <h2>Шаг 1. Найди тему</h2>
+    <p class="lead-in">Впиши своё вместо скобок и отправь в новый чат</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Помоги выбрать, о чём мне снять рилсы на этой неделе
+
+Чем я занимаюсь: <span class="ph">[например, кондитер, делаю торты на заказ]</span>
+Мой клиент: <span class="ph">[кто он и чего боится перед покупкой]</span>
+
+Поищи в интернете, что сейчас волнует людей в моей теме
+Предложи 3 темы. Каждую я смогу снять без помощи, просто говоря в камеру
+К каждой теме дай:
+1) первую фразу до 12 слов
+2) одну строку, почему её досмотрит мой клиент
+3) ссылку, если нашёл тему в интернете
+Цифры, просмотры и истории про меня не придумывай
+В конце скажи, какую тему снять первой</span>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для темы">Скопировать промпт</button>
+      </div>
+    </div>
+    <p class="after">Есть в твоей теме рилсы, у которых много просмотров? Приложи их скриншоты, сам он Instagram не открывает</p>
+    <p class="after">На пробе он предложил кондитеру тему «Праздник через два дня, а торта нет?»</p>
+  </section>
+
+  <section class="section" id="scenarij">
+    <h2>Шаг 2. Получи сценарий</h2>
+    <p class="lead-in">Отправь в тот же чат, там он уже знает про тебя</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Беру тему, которую ты посоветовал первой. Напиши сценарий рилса до 45 секунд, это не больше 100 слов
+
+Первая фраза сразу по делу, без приветствия
+Дальше одна мысль на строку, простыми словами, как говорят вслух
+В конце одна фраза, что сделать зрителю: <span class="ph">[написать мне в директ слово «ТОРТ»]</span>
+
+Мой стиль бери отсюда: <span class="ph">[вставь свой пост или расшифровку голосового]</span>
+
+Моих историй, цифр и отзывов не придумывай. Нужна моя история, оставь место в скобках и спроси меня
+Отдай только текст, который я скажу в камеру</span>
+        <button type="button" class="copy button" aria-label="Скопировать промпт для сценария">Скопировать промпт</button>
+      </div>
+    </div>
+    <p class="after">Прочитай сценарий вслух. Язык спотыкается на фразе, попроси сказать её проще</p>
+  </section>
+
+  <section class="section" id="kamera">
+    <h2>Шаг 3. Скажи его в камеру</h2>
+    <img class="ekran" src="../assets/img/start-kamera.webp" width="940" height="720" alt="Кадр из рилса: Илья говорит в камеру телефона, идёт запись" loading="lazy">
+    <ol class="how sovety">
+      <li>Поставь телефон на уровень глаз</li>
+      <li>Сядь так, чтобы окно или лампа светили сбоку</li>
+      <li>Микрофон держи ближе ко рту. Если его нет, подвинься к телефону и выключи музыку</li>
+      <li>Начни сразу с первой фразы, без «привет»</li>
+      <li>Фраза не вышла, скажи <span class="ui">«ещё раз»</span> и повтори фразу целиком. Запись не останавливай</li>
+    </ol>
+  </section>
+
+  <section class="section" id="montazh">
+    <div class="glavnyj">
+      <h2>Шаг 4. Отдай дубль Claude</h2>
+      <p>Дубль лежит на телефоне. Руками из него рилс собирать часа четыре. <b>Мои теперь собирает Claude, примерно за 4 минуты</b></p>
+      <div class="para">
+        <div class="kino"><video muted loop playsinline preload="none" poster="../montazh/video/repo_raw_poster.jpg" data-v="repo_raw_loop" aria-label="Сырой дубль"></video><span class="met">Дубль 5:20</span></div>
+        <div class="kino"><video muted loop playsinline preload="none" poster="../montazh/video/repo_cut_poster.jpg" data-v="repo_cut_loop" aria-label="Готовый рилс"></video><span class="met s">Рилс 41 секунда</span><button type="button" class="zvuk">Со звуком</button></div>
+      </div>
+      <p>Как это повторить, показываю в интенсиве. Там Claude:</p>
+      <ul class="umeet">
+        <li>убирает паузы и оговорки</li>
+        <li>ставит титры, которые не лезут на лицо</li>
+        <li>добавляет анимации и графику</li>
+        <li>ставит музыку и звуки</li>
+        <li>собирает рилс по референсу, который тебе нравится</li>
+      </ul>
+      <p class="itog">Три урока, в конце у тебя свой рилс</p>
+      <p class="srok" hidden>До 31 декабря цена ниже</p>
+      <a class="button bolshaya" href="https://rufinlog.ru/montazh/?src=start_str">Открыть программу интенсива</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Если что-то не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>Меня не пускает из России</summary>
+        <p>В списке стран, где работает Claude, России и Беларуси нет, поэтому аккаунт может не открыться. Оба промпта отправь в ChatGPT. Монтировать тоже можно через него, там есть Codex</p></details>
+      <details class="row fix"><summary>Какой ИИ нужен для монтажа</summary>
+        <p>Claude Code в приложении Claude или Codex в приложении ChatGPT, на компьютере. Claude Code есть только в платной подписке, самая простая это Pro за 20 $ в месяц</p></details>
+      <details class="row fix"><summary>Он ничего не ищет в интернете</summary>
+        <p>В чате Claude нажми <span class="ui">«+»</span> под полем и выбери <span class="ui">«Web search»</span>. Если такой строки нет, у тебя новый Claude, он ищет сам. Помогает и простая фраза <span class="ui">«поищи в интернете»</span></p></details>
+      <details class="row fix"><summary>Он придумал историю про меня</summary>
+        <p>Напиши: <span class="ui">«Этого со мной не было, убери и спроси меня»</span>. Всё, что ты скажешь в камеру, проверяй до съёмки</p></details>
+      <details class="row fix"><summary>Откуда всё берётся</summary>
+        <p class="src"><a href="https://claude.com/pricing" target="_blank" rel="noopener">Тарифы Claude</a><br><a href="https://www.anthropic.com/supported-countries" target="_blank" rel="noopener">Страны, где работает Claude</a></p></details>
+    </div>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Дубль готов? Остался монтаж</p>
+      <p>Отдай его Claude, а вечер забери себе</p>
+      <a class="button bolshaya" href="https://rufinlog.ru/montazh/?src=start_str">Открыть программу интенсива</a>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Названия кнопок и цена Claude Pro сверены со справкой Claude 29 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+<script>
+(function () {
+  if (Date.now() < Date.parse("2027-01-01T00:00:00+03:00")) document.querySelectorAll(".srok").forEach(function (e) { e.hidden = false; });
+  var put = "../montazh/video/", vs = document.querySelectorAll("video[data-v]");
+  function igrat(v) { if (!v.src) v.src = put + v.dataset.v + ".mp4"; v.play().catch(function () {}); }
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function (z) { z.forEach(function (e) { if (e.isIntersecting) igrat(e.target); else e.target.pause(); }); }, { rootMargin: "80px" });
+    vs.forEach(function (v) { io.observe(v); });
+  }
+  document.querySelectorAll(".zvuk").forEach(function (b) {
+    b.onclick = function () {
+      var v = b.parentNode.querySelector("video");
+      v.src = put + "repo_full.mp4"; v.muted = false; v.loop = false; v.controls = true; b.hidden = true; v.play().catch(function () {});
+    };
+  });
+})();
+</script>
+</body>
+</html>
