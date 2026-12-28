@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Рилсы, которые собрал ИИ</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;color:#222;font:400 14px/1.35 Roboto,-apple-system,"Segoe UI",Arial,sans-serif;overflow:hidden}
+.ryad{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:2px}
+.ryad::-webkit-scrollbar{display:none}
+a{flex:0 0 172px;scroll-snap-align:start;color:inherit;text-decoration:none}
+.okno{display:block;position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#111}
+video{width:100%;height:100%;display:block;object-fit:cover}
+b{display:block;margin-top:9px;font-weight:500;font-size:16px;font-variant-numeric:tabular-nums}
+span.o{display:block;color:#5c5c5c;margin-top:1px}
+a:focus-visible .okno{outline:3px solid #54ad54;outline-offset:2px}
+button{position:absolute;right:8px;top:134px;width:40px;height:40px;border:0;border-radius:50%;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.28);cursor:pointer;display:grid;place-items:center;transition:opacity .2s}
+button[hidden]{display:none}
+button svg{width:20px;height:20px}
+</style>
+</head>
+<body>
+<div class="ryad">
+<a href="https://www.instagram.com/reel/DffoINTIOK_/" target="_blank" rel="noopener"><span class="okno"><video src="repo.mp4" poster="repo.webp" muted loop autoplay playsinline preload="metadata" aria-label="Рилс «Репо»: снизу Илья, сверху графика"></video></span><b>56 тыс. просмотров</b><span class="o">Режем его в уроке&nbsp;1</span></a>
+<a href="https://www.instagram.com/reel/DhaIoySBAVy/" target="_blank" rel="noopener"><span class="okno"><video src="foto.mp4" poster="foto.webp" muted loop autoplay playsinline preload="metadata" aria-label="Рилс «Фото в сети»: рисованная история про телефон"></video></span><b>139 тыс. просмотров</b><span class="o">Вся графика от Claude</span></a>
+<a href="https://www.instagram.com/reel/DgKyF2NtGAQ/" target="_blank" rel="noopener"><span class="okno"><video src="moskva.mp4" poster="moskva.webp" muted loop autoplay playsinline preload="metadata" aria-label="Рилс «Москва»: город как в игре из 2000-х"></video></span><b>204 тыс. просмотров</b><span class="o">Картинки из ChatGPT</span></a>
+<a href="https://t.me/rufinlog" target="_blank" rel="noopener" id="monitor"><span class="okno"><video src="monitor.mp4" poster="monitor.webp" muted loop autoplay playsinline preload="metadata" aria-label="Рилс «Монитор»: речь 2009 года с анимированной графикой"></video></span><b>Новый рилс</b><span class="o">Монтаж сделал Claude</span></a>
+</div>
+<button type="button" aria-label="Дальше"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+<script>
+const r=document.querySelector('.ryad'),k=document.querySelector('button');
+const vid=()=>{k.hidden=r.scrollLeft+r.clientWidth>=r.scrollWidth-8};
+k.onclick=()=>r.scrollBy({left:184*2,behavior:'smooth'});
+r.addEventListener('scroll',vid,{passive:true});addEventListener('resize',vid);vid();
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause()});
+</script>
+</body>
+</html>
