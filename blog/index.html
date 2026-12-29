@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude ведёт твой блог: промпты и скилл | rufinlog</title>
+<meta name="description" content="Разбор ниши, сценарии на 30 дней, темы под заявки и скилл, который пишет в твоём стиле. Копируешь промпт, вписываешь своё и отправляешь">
+<meta property="og:title" content="Claude ведёт твой блог: промпты и скилл">
+<meta property="og:description" content="Разбор ниши, сценарии на 30 дней, темы под заявки и скилл, который пишет в твоём стиле. Копируешь промпт, вписываешь своё и отправляешь">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/raskrutka/podarok/stranica.py (28.12), don't edit by hand. Shared style.css untouched */
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.glavnyj { padding: 26px 18px 20px; border-radius: 24px; background: var(--card, #fff); }
+.glavnyj h2 { font-size: 1.95rem; line-height: 1.12; margin: 0 0 12px; }
+.glavnyj p { margin: 0 0 14px; }
+.para { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0; }
+.kino { position: relative; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #111; }
+.kino video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.met { position: absolute; left: 8px; top: 8px; padding: 6px 9px; border-radius: 8px; background: #1D1D1F; color: #fff; font-size: .7647rem; font-weight: 600; line-height: 1; }
+.met.s { background: #0071E3; }
+.zvuk { position: absolute; right: 8px; bottom: 8px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 22px; background: #fff; color: #1D1D1F; font-family: inherit; font-size: .8235rem; font-weight: 600; cursor: pointer; }
+.umeet { list-style: none; margin: 0 0 18px; padding: 0; }
+.umeet li { position: relative; padding: 7px 0 7px 30px; }
+.umeet li::before { content: ""; position: absolute; left: 5px; top: 13px; width: 13px; height: 7px; border: solid var(--ok); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.itog { font-weight: 600; font-size: 1.1176rem; }
+.glavnyj .srok { display: inline-block; margin: -4px 0 14px; padding: 6px 12px; border-radius: 10px; background: #FFE066; color: #1D1D1F; font-weight: 600; }
+.glavnyj .srok[hidden] { display: none; }
+.tile .bolshaya { margin-top: 18px; }
+.bolshaya { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; padding: 10px 8px; font-size: 1.0588rem; font-weight: 600; text-align: center; }
+.ui { font-weight: 600; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .9412rem; }
+.ekran { display: block; width: 100%; height: auto; border-radius: var(--r-card); border: 1px solid var(--line, rgba(128,128,128,.25)); margin: 14px 0 0; }
+.eff { display: block; padding: 16px 18px 18px; }
+.eff .say.prompt { display: block; white-space: pre-line; font-size: 1.0588rem; line-height: 1.5; color: var(--text); overflow-wrap: anywhere; }
+.eff > .copy.button { display: flex; width: 100%; margin-top: 14px; }
+.eff > .copy.button.done { color: #fff; background: var(--ok); }
+.fraza { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; row-gap: 4px; align-items: center; padding: 14px 18px; }
+.fraza-t { grid-column: 1 / -1; color: var(--text-2); font-size: .8824rem; }
+.fraza .say.prompt { display: block; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; }
+.src a { display: inline-block; padding: 5px 0; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Claude ведёт твой блог</h1>
+    <p class="sub">Не знаешь, что снимать, и блог стоит? Три промпта найдут темы и напишут сценарии на 30 дней, а скилл запомнит твой стиль</p>
+    <p class="meta">Минут 20 на всё</p>
+  </header>
+
+  <section class="section" id="start">
+    <h2>Сначала включи две вещи</h2>
+    <ol class="how">
+      <li><b>Поиск.</b> В чате Claude нажми <span class="ui">«+»</span> слева под полем и выбери <span class="ui">«Web search»</span>. Если такой строки нет, у тебя новый Claude, он ищет сам</li>
+      <li><b>Файлы.</b> Открой <span class="ui">«Settings»</span>, потом <span class="ui">«Capabilities»</span> и включи <span class="ui">«Code execution and file creation»</span>. В новых настройках это <span class="ui">«Create and edit files»</span></li>
+    </ol>
+    <p class="after">Скиллы есть и на бесплатном тарифе</p>
+  </section>
+
+  <section class="section" id="strateg">
+    <h2>1. Что заходит в твоей нише</h2>
+    <p class="lead-in">Впиши своё вместо скобок и отправь</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Ты стратег по вирусному контенту
+
+Моя ниша: <span class="ph">[кто ты и с чем помогаешь]</span>
+Город: <span class="ph">[город или «онлайн»]</span>
+Мой клиент: <span class="ph">[кто он, сколько лет, что его мучает, покупал ли уже такое]</span>
+Где веду блог: <span class="ph">[Instagram, рилсы до минуты]</span>
+
+Ролики моей ниши, которые залетели:
+<span class="ph">[вставь от 5 до 10 ссылок, скринов или текстов вместе с просмотрами]</span>
+
+Изучи через поиск в интернете, что прямо сейчас заходит в моей нише
+Разбери хуки, форматы, темы и объясни, почему это залетает
+
+К каждому выводу дай ссылку и дату источника
+Просмотры пиши, только если сам видишь их на странице или в том, что есть в этом чате. Не видишь, так и скажи, цифры не придумывай
+В конце дай список: 10 хуков, 5 форматов, 10 тем, у каждой одна строка, почему она должна сработать на моего клиента</span>
+        <button type="button" class="copy button" aria-label="Скопировать промпт «Стратег»">Скопировать промпт</button>
+      </div>
+    </div>
+    <p class="after">Ролики в промпт вставляешь ты: страницы Instagram и TikTok Claude не открывает. Возьми от 3 до 5 блогов своей ниши, вкладку с рилсами, и пришли скрины тех, где просмотров в разы больше, чем у соседних</p>
+  </section>
+
+  <section class="section" id="plan">
+    <h2>2. Сценарии на 30 дней</h2>
+    <p class="lead-in">Отправь в том же чате, чтобы он помнил разбор</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Теперь напиши мне сценарии на 30 дней в моём стиле
+С цепляющим хуком и графиком под время, когда моя аудитория онлайн
+
+Мой стиль бери отсюда, это мои тексты:
+1) <span class="ph">[вставь свой текст]</span>
+2) <span class="ph">[вставь свой текст]</span>
+3) <span class="ph">[вставь свой текст]</span>
+
+Когда мои подписчики онлайн: <span class="ph">[часы из статистики]</span>
+
+Дай таблицу на 30 строк: день, время, тема, хук первой фразой
+Полный текст с репликами и тем, что в кадре, напиши для дней 1, 2 и 3
+Моих историй не придумывай. Где нужна моя история, оставь место и спроси меня</span>
+        <button type="button" class="copy button" aria-label="Скопировать промпт «30 дней»">Скопировать промпт</button>
+      </div>
+    </div>
+    <ul class="group primer">
+      <li><b>Где взять свой стиль</b><br>Возьми от 3 до 5 своих текстов, лучше длинных. Если их нет, наговори голосовое на пару минут и вставь расшифровку</li>
+      <li><b>Где взять время</b><br>В Instagram открой статистику аккаунта, раздел про подписчиков. Там видно, в какие часы они в сети</li>
+      <li><b>Как получить остальные дни</b><br>Проси пачками: <span class="ui">«Напиши полный текст для дней с 4 по 8»</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="zayavki">
+    <h2>3. Темы, которые приводят заявки</h2>
+    <p class="lead-in">Одни ролики собирают просмотры, после других тебе пишут. Этот промпт их разделит</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Раздели темы на две стопки: какие приведут ко мне заявки, а какие только просмотры
+Для каждой темы под заявки напиши, что зритель должен понять про мою работу и какой фразой позвать его написать мне
+Скажи, сколько роликов из 30 оставить под просмотры, и почему</span>
+        <button type="button" class="copy button" aria-label="Скопировать промпт «Заявки»">Скопировать промпт</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="primer">
+    <h2>Что получилось у меня на пробе</h2>
+    <p class="lead-in">Я дал ему выдуманный блог: психолог из Екатеринбурга, клиентка от 28 до 45 лет, много работает</p>
+    <ul class="group primer">
+      <li><b>Что он нашёл</b><br>Перед Новым годом в этой нише заходит выгорание, а хуки короче 12 слов</li>
+      <li><b>Какой хук предложил</b><br>31 декабря, а радости ноль. Знакомо?</li>
+      <li><b>Начало сценария на 31 декабря</b><br>Не надо брать себя в руки. Вы и так себя там держите слишком долго. Салат можно купить. Платье можно не гладить</li>
+      <li><b>Сколько тем оставил под заявки</b><br>17 из 30, остальные 13 под просмотры</li>
+    </ul>
+    <p class="after">Перед съёмкой проверь каждую историю. На пробе он написал от лица психолога «я десять лет проработала в найме», хотя ему такого никто не говорил</p>
+  </section>
+
+  <section class="section" id="skill">
+    <h2>4. Скилл, который пишет как ты</h2>
+    <ol class="how">
+      <li>Открой <a href="https://claude.ai/customize/skills/yours" target="_blank" rel="noopener">список своих скиллов</a> и включи <span class="ui">«skill-creator»</span></li>
+      <li>В том же чате напиши <span class="ui">«/»</span>, выбери <span class="ui">«skill-creator»</span> и отправь промпт</li>
+      <li>Claude соберёт скилл. Появилась карточка с кнопкой, жми её. Если он дал файл, слева открой <span class="ui">«Plugins»</span>, потом <span class="ui">«Add»</span> и <span class="ui">«Upload plugin»</span>. В старом меню это <span class="ui">«Customize»</span>, <span class="ui">«Skills»</span>, <span class="ui">«+»</span>, <span class="ui">«Upload a skill»</span></li>
+      <li>Проверь: новый чат, <span class="ui">«/»</span>, твой скилл и любая тема</li>
+    </ol>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Сделай скилл, который пишет контент в моём стиле
+
+Когда включать: я кидаю тему и прошу сценарий для рилса
+Стиль: возьми мои тексты из этого чата, положи их в скилл как образцы
+Что отдавать: 3 хука на выбор, потом сценарий до 45 секунд с репликами и тем, что в кадре, в конце одна фраза, которой позвать зрителя написать мне
+Чего не делать: не придумывать мои истории, цифры и отзывы
+Собери готовый файл, чтобы я загрузил его к себе</span>
+        <button type="button" class="copy button" aria-label="Скопировать промпт «Скилл»">Скопировать промпт</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="montazh">
+    <div class="glavnyj">
+      <h2>5. Отдай монтаж Claude</h2>
+      <p>Сценарии на 30 дней есть. А смонтировать 30 рилсов руками это часов 120, по 4 на каждый. <b>Мои собирает Claude, примерно за 4 минуты</b></p>
+      <div class="para">
+        <div class="kino"><video muted loop playsinline preload="none" poster="../montazh/video/repo_raw_poster.jpg" data-v="repo_raw_loop" aria-label="Сырой дубль"></video><span class="met">Дубль 5:20</span></div>
+        <div class="kino"><video muted loop playsinline preload="none" poster="../montazh/video/repo_cut_poster.jpg" data-v="repo_cut_loop" aria-label="Готовый рилс"></video><span class="met s">Рилс 41 секунда</span><button type="button" class="zvuk">Со звуком</button></div>
+      </div>
+      <p>Как это повторить, показываю в интенсиве. Там Claude:</p>
+      <ul class="umeet">
+        <li>убирает паузы и оговорки</li>
+        <li>ставит титры, которые не лезут на лицо</li>
+        <li>добавляет анимации и графику</li>
+        <li>ставит музыку и звуки</li>
+        <li>собирает рилс по референсу, который тебе нравится</li>
+      </ul>
+      <p class="itog">Три урока, в конце у тебя свой рилс</p>
+      <p class="srok" hidden>До 31 декабря цена ниже</p>
+      <a class="button bolshaya" href="https://rufinlog.ru/montazh/?src=blog_str">Открыть программу интенсива</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Если что-то не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>Какой ИИ нужен для монтажа</summary>
+        <p>Claude Code в приложении Claude или Codex в приложении ChatGPT, на компьютере. Claude Code есть только в платной подписке, самая простая это Pro за 20 $ в месяц</p></details>
+      <details class="row fix"><summary>Меня не пускает из России</summary>
+        <p>В списке стран, где работает Claude, России и Беларуси нет, поэтому аккаунт может не открыться. Первые три промпта подойдут и для ChatGPT, там тоже есть поиск. Скилл из четвёртого шага рассчитан на Claude</p></details>
+      <details class="row fix"><summary>Он не видит просмотры</summary>
+        <p>Так и есть: страницы Instagram и TikTok Claude не открывает. Пришли скрины роликов, где видно цифры, и он будет считать по ним</p></details>
+      <details class="row fix"><summary>Он придумал историю про меня</summary>
+        <p>Напиши: <span class="ui">«Этого со мной не было, убери и спроси меня»</span>. Всё, что сказано от твоего имени, проверяй до съёмки</p></details>
+      <details class="row fix"><summary>Не нахожу skill-creator</summary>
+        <p>Открой <span class="ui">«Settings»</span>, потом <span class="ui">«Capabilities»</span> и включи <span class="ui">«Code execution and file creation»</span>. В новых настройках это <span class="ui">«Create and edit files»</span>. После этого skill-creator появится в списке твоих скиллов</p></details>
+      <details class="row fix"><summary>Кончились сообщения</summary>
+        <p>На бесплатном тарифе лимит обновляется каждые пять часов, а поиск его тоже расходует. Продолжи позже в том же чате, разбор никуда не денется</p></details>
+      <details class="row fix"><summary>Откуда всё берётся</summary>
+        <p class="src"><a href="https://claude.com/pricing" target="_blank" rel="noopener">Тарифы Claude</a><br><a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener">Скиллы в Claude</a><br><a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener">Как сделать свой скилл</a><br><a href="https://support.claude.com/en/articles/10684626-enable-and-use-web-search" target="_blank" rel="noopener">Поиск в интернете в Claude</a><br><a href="https://www.anthropic.com/supported-countries" target="_blank" rel="noopener">Страны, где работает Claude</a></p></details>
+    </div>
+  </section>
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Сценарии есть? Остался монтаж</p>
+      <p>Отдай его Claude, а вечера оставь себе</p>
+      <a class="button bolshaya" href="https://rufinlog.ru/montazh/?src=blog_str">Открыть программу интенсива</a>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Названия кнопок сверены со справкой Claude 28 декабря 2026, цена Claude Pro 29 декабря</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+<script>
+(function () {
+  if (Date.now() < Date.parse("2027-01-01T00:00:00+03:00")) document.querySelectorAll(".srok").forEach(function (e) { e.hidden = false; });
+  var put = "../montazh/video/", vs = document.querySelectorAll("video[data-v]");
+  function igrat(v) { if (!v.src) v.src = put + v.dataset.v + ".mp4"; v.play().catch(function () {}); }
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function (z) { z.forEach(function (e) { if (e.isIntersecting) igrat(e.target); else e.target.pause(); }); }, { rootMargin: "80px" });
+    vs.forEach(function (v) { io.observe(v); });
+  }
+  document.querySelectorAll(".zvuk").forEach(function (b) {
+    b.onclick = function () {
+      var v = b.parentNode.querySelector("video");
+      v.src = put + "repo_full.mp4"; v.muted = false; v.loop = false; v.controls = true; b.hidden = true; v.play().catch(function () {});
+    };
+  });
+})();
+</script>
+</body>
+</html>
