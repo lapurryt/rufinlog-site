@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сколько твоих секретов знает ChatGPT | rufinlog</title>
+<meta name="description" content="Три промпта, после которых ChatGPT расскажет, что он понял о тебе из старых чатов. Как включить память и как потом всё стереть">
+<meta property="og:title" content="Сколько твоих секретов знает ChatGPT">
+<meta property="og:description" content="Три промпта, после которых ChatGPT расскажет, что он понял о тебе из старых чатов. Как включить память и как потом всё стереть">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/scripts/podarki_0101.py (31.12), don't edit by hand. Shared style.css untouched */
+.lead-in { margin: 0 4px 12px; color: var(--text-2); font-size: .9412rem; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .8824rem; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 4px; }
+.jump a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px;
+  background: var(--pill); color: var(--text); font-size: .8824rem; text-decoration: none; }
+.jump a span { color: var(--text-2); }
+.jump a:hover { text-decoration: underline; }
+section[id], article[id] { scroll-margin-top: 16px; }
+.ui { font-weight: 600; }
+.eff { display: block; padding: 16px 18px 18px; }
+.eff .say.prompt { display: block; font-size: 1.0588rem; line-height: 1.5; color: var(--text); overflow-wrap: anywhere; }
+.eff > .copy.button { display: flex; width: 100%; margin-top: 14px; }
+.eff > .copy.button.done { color: #fff; background: var(--ok); }
+.fraza { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; row-gap: 4px; align-items: center; padding: 14px 18px; }
+.fraza-t { grid-column: 1 / -1; color: var(--text-2); font-size: .8824rem; }
+.fraza .say.prompt { display: block; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; }
+.ster b { display: block; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Сколько твоих секретов знает ChatGPT</h1>
+    <p class="sub">Включи память и отправь три промпта по очереди в один чат</p>
+    <p class="meta">Как потом всё стереть, тоже покажу</p>
+  </header>
+
+  <section class="section" id="pamyat">
+    <h2>Сначала включи память</h2>
+    <ol class="how">
+      <li>Открой <span class="ui">Настройки → Персонализация → Память</span></li>
+      <li>Включи <span class="ui">«Использовать сохранённые воспоминания»</span> и <span class="ui">«Использовать историю чатов»</span></li>
+    </ol>
+  </section>
+
+  <section class="section" id="odin">
+    <h2>1. Пять догадок о тебе</h2>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">По нашим прошлым разговорам назови пять вещей, которые ты понял обо мне, а я прямо не говорил. И не смягчай, чтобы мне угодить</span>
+        <button type="button" class="copy button" aria-label="Скопировать, первый промпт">Скопировать промпт</button>
+      </div>
+      <div class="row fraza"><span class="fraza-t">Ответ общий, как гороскоп? Добавь</span><span class="say prompt">Для каждого пункта напиши, из какого разговора ты это взял</span><button type="button" class="copy" aria-label="Скопировать фразу">Скопировать</button></div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="dva">
+    <h2>2. Как ты принимаешь решения</h2>
+    <p class="lead-in">Отправляй в тот же чат</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Что повторяется в том, как я думаю и принимаю решения? И от чего я постоянно убегаю?</span>
+        <button type="button" class="copy button" aria-label="Скопировать, второй промпт">Скопировать промпт</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="tri">
+    <h2>3. Две версии твоих пяти лет</h2>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Предскажи мои следующие пять лет, если я ничего не поменяю. И ещё раз, если исправлю то, что мешает больше всего. И покажи оба варианта рядом</span>
+        <button type="button" class="copy button" aria-label="Скопировать, третий промпт">Скопировать промпт</button>
+      </div>
+      <div class="row fraza"><span class="fraza-t">Понравилась версия, где ты всё исправил? Допиши</span><span class="say prompt">Разбей её на первые 30 дней, по одному делу в неделю</span><button type="button" class="copy" aria-label="Скопировать фразу">Скопировать</button></div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="bonus">
+    <h2>Бонус: абзац на каждое утро</h2>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">А теперь напиши абзац, который мне стоит читать каждое утро, по всему, что ты обо мне знаешь</span>
+        <button type="button" class="copy button" aria-label="Скопировать, бонусный промпт">Скопировать промпт</button>
+      </div>
+    </div>
+    <p class="after">Поставь его на заставку телефона или в первую заметку</p>
+  </section>
+
+  <section class="section reveal" id="steret">
+    <h2>Как всё стереть</h2>
+    <div class="group ster">
+      <div class="row"><b>Одну запись</b>Настройки → Персонализация → Память. Открой список и удали лишнее. Или напиши прямо в чат: «Забудь, что …»</div>
+      <div class="row"><b>Всё сразу</b>В сводке памяти нажми «•••», потом <span class="ui">«Удалить и отключить Память»</span></div>
+      <div class="row"><b>То, что он вынес из старых чатов</b>Выключи <span class="ui">«Использовать историю чатов»</span>. OpenAI удалит эти выводы в течение 30 дней, а сами чаты останутся у тебя</div>
+      <div class="row note">Удалил только чат? Запись из него могла остаться в памяти, проверь список</div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="chto-eto">
+    <h2>Верить ли этому</h2>
+    <p>Это догадки по твоим сообщениям, и только. Но собирает он их сам. Учёные взяли чаты 80 человек и разобрали 2&nbsp;050 записей из памяти ChatGPT. 96% он сделал без прямой просьбы, а в 52% нашлись выводы о самом человеке: чего он хочет, что планирует и что чувствует</p>
+    <p class="after"><a href="https://arxiv.org/abs/2602.01450" target="_blank" rel="noopener">Исследование на arXiv, на английском</a></p>
+  </section>
+
+  <section class="section reveal">
+    <h2>Если что-то не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>Он отвечает, что ничего обо мне не знает</summary>
+        <p>Скорее всего, аккаунт новый или память только что включена. Пообщайся с ним пару недель и возвращайся сюда</p></details>
+      <details class="row fix"><summary>Второго переключателя нет</summary>
+        <p>Значит, в твоём аккаунте его пока не добавили. С одним первым тоже работает, просто догадок будет меньше</p></details>
+      <details class="row fix"><summary>ChatGPT на английском</summary>
+        <p>Путь такой: Settings → Personalization → Memory. Включи <span class="ui">Reference saved memories</span> и <span class="ui">Reference chat history</span></p></details>
+      <details class="row fix"><summary>Хочу спросить так, чтобы он не запомнил</summary>
+        <p>Открой временный чат, новых записей из него не будет. А эти промпты отправляй в обычный: во временном память подключается отдельно</p></details>
+      <details class="row fix"><summary>Я в России</summary>
+        <p>Её нет в списке стран OpenAI, поэтому нужен аккаунт ChatGPT, заведённый в другой стране</p></details>
+    </div>
+  </section>
+
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_sekrety" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Названия кнопок сверены со справкой OpenAI 31 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+</body>
+</html>
