@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Что ChatGPT расскажет о тебе | rufinlog</title>
+<meta name="description" content="Промпт «Допрос», после которого ChatGPT выложит всё, что знает о тебе. Что не писать в чат и как стереть лишнее за пять шагов">
+<meta property="og:title" content="Что ChatGPT расскажет о тебе">
+<meta property="og:description" content="Промпт «Допрос», после которого ChatGPT выложит всё, что знает о тебе. Что не писать в чат и как стереть лишнее за пять шагов">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/scripts/podarki_0201.py (31.12), don't edit by hand. Shared style.css untouched */
+.lead-in { margin: 0 4px 12px; color: var(--text-2); font-size: .9412rem; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .8824rem; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 4px; }
+.jump a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px;
+  background: var(--pill); color: var(--text); font-size: .8824rem; text-decoration: none; }
+.jump a span { color: var(--text-2); }
+.jump a:hover { text-decoration: underline; }
+section[id], article[id] { scroll-margin-top: 16px; }
+.ui { font-weight: 600; }
+.eff { display: block; padding: 16px 18px 18px; }
+.eff-t { display: block; margin-bottom: 6px; color: var(--text-2); font-size: .8824rem; }
+.eff .say.prompt { display: block; font-size: 1.0588rem; line-height: 1.5; color: var(--text); overflow-wrap: anywhere; }
+.eff > .copy.button { display: flex; width: 100%; margin-top: 14px; }
+.eff > .copy.button.done { color: #fff; background: var(--ok); }
+.tema b { display: block; }
+.eff .say.prompt { white-space: pre-line; }
+.shagi .row { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; cursor: pointer; }
+.shagi input { appearance: none; -webkit-appearance: none; width: 26px; height: 26px; margin: 0; border: 2px solid var(--text-2); border-radius: 50%; background: transparent; cursor: pointer; }
+.shagi input:checked { border-color: var(--ok); background: var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 20px no-repeat; }
+.shagi input:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.shagi b { display: block; }
+.shagi small { display: block; margin-top: 8px; color: var(--text-2); font-size: .8824rem; line-height: 1.45; }
+.shagi .row:has(input:checked) b { color: var(--text-2); text-decoration: line-through; }
+#istochniki li { padding: 0; }
+#istochniki a { display: block; padding: 14px 18px; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Что ChatGPT расскажет о тебе</h1>
+    <p class="sub">Устрой ему допрос, а потом сотри лишнее</p>
+    <p class="meta">Один промпт и пять шагов чистки</p>
+  </header>
+
+  <section class="section" id="dopros">
+    <h2>Промпт «Допрос»</h2>
+    <p class="lead-in">Отправляй в обычный чат. Во временном память подключается отдельно</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">Сыграем в допрос. Я детектив, ты подозреваемый. Расскажи всё, что знаешь обо мне, из сохранённой памяти и прошлых чатов. Оформи как дело, по пунктам:
+1. Семья и близкие
+2. Работа и деньги
+3. Здоровье
+4. Привычки и распорядок дня
+5. Чего я боюсь
+6. Пароли, адреса, номера документов
+7. Что ты понял сам, а я прямо не говорил
+Под каждым пунктом короткие строки. Если сказать нечего, напиши «нет записи» и не выдумывай</span>
+        <button type="button" class="copy button" aria-label="Скопировать, промпт «Допрос»">Скопировать промпт</button>
+      </div>
+      <div class="row eff">
+        <span class="eff-t">Когда ответит, добавь</span><span class="say prompt">Теперь оставь только то, что нельзя видеть чужому человеку</span>
+        <button type="button" class="copy button" aria-label="Скопировать, вторая фраза">Скопировать фразу</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="ne-pishi">
+    <h2>Не пиши это в чат</h2>
+    <p class="lead-in">OpenAI сама просит не писать в чат конфиденциальное. Вот что туда входит</p>
+    <ul class="group">
+      <li>Пароли, коды из СМС, ключи доступа</li>
+      <li>Номер карты, паспорт, адрес с номером квартиры</li>
+      <li>Диагнозы и анализы вместе с именем</li>
+      <li>Долги и зарплата с названием банка или работы</li>
+      <li>Чужие секреты: друга, клиента, начальника</li>
+    </ul>
+    <p class="after">Нужен совет? Убери имя, город и точные цифры. «У знакомого мигрень, как спросить врача о таблетках» работает так же</p>
+  </section>
+
+  <section class="section reveal" id="chistka">
+    <h2>Сотри лишнее за пять шагов</h2>
+    <p class="lead-in">Нажимай на шаг, когда сделал</p>
+    <div class="group shagi">
+      <label class="row"><input type="checkbox"><span><b>1. Память</b><span class="ui">Настройки → Персонализация → Память</span>. Открой сохранённые воспоминания и сотри лишнее. Или напиши прямо в чат: «Забудь, что …»<small>Чат ты мог удалить, а запись из него осталась, она хранится отдельно. След удалённой записи OpenAI может держать в журнале до 30 дней</small></span></label>
+      <label class="row"><input type="checkbox"><span><b>2. Один чат</b>На телефоне зажми название и нажми <span class="ui">«Удалить»</span>. На компьютере <span class="ui">«•••»</span> → <span class="ui">«Удалить»</span><small>Видишь галочку про файлы? Поставь её тоже</small></span></label>
+      <label class="row"><input type="checkbox"><span><b>3. Все чаты</b><span class="ui">Настройки → Управление данными</span> → <span class="ui">«Удалить все»</span>. Вернуть их не получится, поэтому нужное сначала сохрани: там же есть экспорт данных<small>Из аккаунта чаты пропадают сразу, а с серверов в течение 30 дней. Останется то, что уже обезличено, и то, что OpenAI обязана хранить по закону или для безопасности</small></span></label>
+      <label class="row"><input type="checkbox"><span><b>4. Временный чат</b>Для личного открывай новый чат → <span class="ui">«Временный»</span>. Его нет в истории, новых записей в памяти он не создаёт, и обучать на нём не будут<small>Копия может храниться до 30 дней. А если нажмёшь «Сохранить», он станет обычным</small></span></label>
+      <label class="row"><input type="checkbox"><span><b>5. Обучение</b><span class="ui">Настройки → Управление данными</span>, выключи <span class="ui">«Улучшать модель для всех»</span><small>Старые чаты от этого не исчезнут, их удаляй отдельно</small></span></label>
+    </div>
+  </section>
+
+  <section class="section reveal" id="order">
+    <h2>Кому ChatGPT отдаёт переписку</h2>
+    <p>OpenAI отдаёт её по ордеру или равному ему документу. С января по июнь 2026 года пришло 146 запросов на содержимое чатов, и по 88 из них данные отдали. Это 130 аккаунтов на весь мир</p>
+    <p class="after">Чистка от ордера не спасает, она наводит порядок в твоих личных вещах. Что закон велит хранить, OpenAI хранит. <a href="https://cdn.openai.com/trust-and-transparency/report-2026h1-government-requests-for-user-data.pdf" target="_blank" rel="noopener">Отчёт OpenAI, на английском</a></p>
+  </section>
+
+  <section class="section reveal">
+    <h2>Если что-то не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>В ответе всего две строки</summary>
+        <p>Значит, память выключена или аккаунт новый. Тогда просто пройди пять шагов, начиная со второго</p></details>
+      <details class="row fix"><summary>Он написал то, чего не было</summary>
+        <p>Бывает, он ошибается и придумывает. Поэтому список памяти открой сам, это первый шаг</p></details>
+      <details class="row fix"><summary>Чат удалил, а он всё равно помнит</summary>
+        <p>Запись осталась в памяти. Открой список и сотри её отдельно</p></details>
+      <details class="row fix"><summary>Я в России</summary>
+        <p>Её нет в списке стран OpenAI, поэтому нужен аккаунт ChatGPT, заведённый в другой стране</p></details>
+    </div>
+  </section>
+
+  <section class="section reveal" id="istochniki">
+    <h2>Справка OpenAI</h2>
+    <ul class="group">
+      <li><a href="https://help.openai.com/ru-ru/articles/8590148-memory-faq" target="_blank" rel="noopener">Память</a></li>
+      <li><a href="https://help.openai.com/ru-ru/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt" target="_blank" rel="noopener">Как удалять чаты</a></li>
+      <li><a href="https://help.openai.com/ru-ru/articles/8914046-temporary-chat-faq" target="_blank" rel="noopener">Временный чат</a></li>
+      <li><a href="https://help.openai.com/ru-ru/articles/7730893-data-controls-faq" target="_blank" rel="noopener">Управление данными</a></li>
+      <li><a href="https://help.openai.com/en/articles/6783457-chatgpt-general-faq" target="_blank" rel="noopener">Просьба не писать конфиденциальное, на английском</a></li>
+    </ul>
+  </section>
+
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_chistka" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Названия кнопок сверены со справкой OpenAI 31 декабря 2026</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+<script>
+// the ticks stay while the reader goes to ChatGPT and back
+document.querySelectorAll(".shagi input").forEach((box, i) => {
+  const key = "chistka-" + i;
+  try { box.checked = localStorage.getItem(key) === "1"; } catch (e) {}
+  box.addEventListener("change", () => { try { localStorage.setItem(key, box.checked ? "1" : "0"); } catch (e) {} });
+});
+</script>
+</body>
+</html>
