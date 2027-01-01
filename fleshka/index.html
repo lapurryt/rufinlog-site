@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Вся Википедия на одной флешке | rufinlog</title>
+<meta name="description" content="Шесть файлов и программа Kiwix, которая открывает их без интернета: Википедия, Stack Overflow, книги, гайды iFixit, карта планеты и Linux">
+<meta property="og:title" content="Вся Википедия на одной флешке">
+<meta property="og:description" content="Шесть файлов и программа Kiwix, которая открывает их без интернета: Википедия, Stack Overflow, книги, гайды iFixit, карта планеты и Linux">
+<meta property="og:type" content="article">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+/* Built by 04_work/scripts/podarok_fleshka.py (02.01), don't edit by hand. Shared style.css untouched */
+.lead-in { margin: 0 4px 12px; color: var(--text-2); font-size: .9412rem; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .8824rem; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 4px; }
+.jump a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px;
+  background: var(--pill); color: var(--text); font-size: .8824rem; text-decoration: none; }
+.jump a span { color: var(--text-2); }
+.jump a:hover { text-decoration: underline; }
+section[id], article[id] { scroll-margin-top: 16px; }
+.ui { font-weight: 600; }
+.foto { margin: 0 0 8px; }
+.foto img { display: block; width: 100%; height: auto; border-radius: var(--r-card); }
+.dalshe { display: flex; width: 100%; margin: 0 0 16px; }
+.fail { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; row-gap: 2px; align-items: center; padding: 14px 18px; }
+.fail b { display: block; }
+.fail small { display: block; color: var(--text-2); font-size: .8824rem; line-height: 1.4; }
+.fail small a { color: var(--text-2); text-decoration: underline; }
+.fail .button { grid-row: 1 / span 2; grid-column: 2; min-height: 44px; padding: 0 16px; }
+.tema b { display: block; }
+.row.cmd code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body data-os="win" data-ai="codex" data-ai-lock="codex">
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">rufinlog</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>Вся Википедия на одной флешке</h1>
+    <p class="sub">Шесть файлов и программа, которая открывает их без интернета</p>
+    <p class="meta">Всё вместе 534 ГБ, влезает на флешку 1 ТБ</p>
+  </header>
+
+  <figure class="foto">
+    <img src="../assets/img/fleshka-faily.webp" width="1200" height="832" alt="Ноутбук с флешкой на 1 ТБ, в окне шесть файлов: Википедия, Stack Overflow, карта планеты, Project Gutenberg, iFixit и Linux, свободно 397 ГБ">
+  </figure>
+
+  <section class="section" id="kiwix">
+    <h2>1. Поставь Kiwix</h2>
+    <a class="button dalshe" href="https://get.kiwix.org/en/solutions/applications/download-options/" target="_blank" rel="noopener">Скачать Kiwix</a>
+    <div class="group tema">
+      <div class="row"><b>Что это</b>Бесплатная программа без рекламы. Она открывает файлы .zim как обычный сайт, только без интернета</div>
+      <div class="row"><b>Где работает</b>Windows, Mac, Linux, Android и айфон. На Mac и айфоне он есть в App Store</div>
+    </div>
+  </section>
+
+  <section class="section" id="faily">
+    <h2>2. Скачай файлы</h2>
+    <div class="group">
+      <div class="row fail"><b>Википедия на английском</b><small>с картинками, 121 ГБ · <a href="https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim.torrent" target="_blank" rel="noopener">торрент</a></small><a class="button" href="https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim" rel="noopener" aria-label="Скачать: Википедия на английском">Скачать</a></div>
+      <div class="row fail"><b>Википедия на русском</b><small>с картинками, 35 ГБ · <a href="https://download.kiwix.org/zim/wikipedia/wikipedia_ru_all_maxi_2026-10.zim.torrent" target="_blank" rel="noopener">торрент</a></small><a class="button" href="https://download.kiwix.org/zim/wikipedia/wikipedia_ru_all_maxi_2026-10.zim" rel="noopener" aria-label="Скачать: Википедия на русском">Скачать</a></div>
+      <div class="row fail"><b>Stack Overflow</b><small>вопросы и ответы про код, 107 ГБ · <a href="https://download.kiwix.org/zim/stack_exchange/stackoverflow.com_en_all_2026-07.zim.torrent" target="_blank" rel="noopener">торрент</a></small><a class="button" href="https://download.kiwix.org/zim/stack_exchange/stackoverflow.com_en_all_2026-07.zim" rel="noopener" aria-label="Скачать: Stack Overflow">Скачать</a></div>
+      <div class="row fail"><b>Книги Project Gutenberg</b><small>тысячи книг на английском, 206 ГБ · <a href="https://download.kiwix.org/zim/gutenberg/gutenberg_en_all_2025-11.zim.torrent" target="_blank" rel="noopener">торрент</a></small><a class="button" href="https://download.kiwix.org/zim/gutenberg/gutenberg_en_all_2025-11.zim" rel="noopener" aria-label="Скачать: Книги Project Gutenberg">Скачать</a></div>
+      <div class="row fail"><b>Гайды iFixit</b><small>как починить технику, 4 ГБ · <a href="https://download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim.torrent" target="_blank" rel="noopener">торрент</a></small><a class="button" href="https://download.kiwix.org/zim/ifixit/ifixit_en_all_2026-12.zim" rel="noopener" aria-label="Скачать: Гайды iFixit">Скачать</a></div>
+    </div>
+    <p class="after">Файлы огромные. Если загрузка в браузере обрывается, качай через торрент, он докачает с того же места</p>
+  </section>
+
+  <section class="section reveal" id="otkryt">
+    <h2>3. Открой</h2>
+    <ol class="how">
+      <li>Скопируй файл на флешку</li>
+      <li>Открой Kiwix и нажми <span class="ui">«Open file»</span></li>
+      <li>Выбери файл, и Википедия откроется как сайт. Поиск работает, интернет не нужен</li>
+    </ol>
+  </section>
+
+  <section class="section reveal" id="karta">
+    <h2>Карта и Linux</h2>
+    <p class="lead-in">Эти два файла Kiwix не открывает, с ними по-другому</p>
+    <div class="group">
+      <div class="row fail"><b>Карта всей планеты</b><small>OpenStreetMap, 90 ГБ</small><a class="button" href="https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf" rel="noopener" aria-label="Скачать: Карта всей планеты">Скачать</a></div>
+    </div>
+    <p class="after">Это сырые данные карты для программ картографов. Чтобы просто смотреть карту без интернета, поставь <a href="https://organicmaps.app/ru/" target="_blank" rel="noopener">Organic Maps</a> и скачай в нём нужные страны. Там те же данные OpenStreetMap, и приложение бесплатное</p>
+    <div class="group tema" style="margin-top: 16px">
+      <div class="row"><b>История ядра Linux, 6,4 ГБ</b>Весь код с 2005 года и каждое изменение. Поставь <a href="https://git-scm.com/downloads" target="_blank" rel="noopener">Git</a>, открой терминал в папке флешки и вставь команду</div>
+      <div class="row cmd"><code>git clone https://github.com/torvalds/linux.git</code><button type="button" class="copy" aria-label="Скопировать команду git clone">Скопировать</button></div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="fleshka">
+    <h2>Какая флешка</h2>
+    <div class="group tema">
+      <div class="row"><b>На 1 ТБ</b>Все шесть занимают 534 ГБ, и ещё 397 ГБ останутся свободными</div>
+      <div class="row"><b>Сразу в exFAT</b>На FAT32 не ляжет ни один файл больше 4 ГБ, а тут почти все такие</div>
+      <div class="row"><b>Windows</b>Нажми на флешку правой кнопкой, выбери <span class="ui">«Форматировать»</span> и поставь файловую систему exFAT</div>
+      <div class="row"><b>Mac</b><span class="ui">«Дисковая утилита»</span> → <span class="ui">«Вид»</span> → <span class="ui">«Показывать все устройства»</span>. Выбери флешку, нажми <span class="ui">«Стереть»</span> и в <span class="ui">«Формат»</span> поставь ExFAT</div>
+    </div>
+    <p class="after">Форматирование стирает всё, что было на флешке. Сначала перенеси нужное</p>
+  </section>
+
+  <section class="section reveal">
+    <h2>Если что-то не так</h2>
+    <div class="group">
+      <details class="row fix"><summary>Загрузка обрывается</summary>
+        <p>Качай через торрент, ссылка есть под каждым файлом Kiwix. Торрент докачает с того же места</p></details>
+      <details class="row fix"><summary>Флешка пишет, что файл слишком большой</summary>
+        <p>Значит, она в FAT32. Отформатируй её в exFAT, как написано выше</p></details>
+      <details class="row fix"><summary>Kiwix не открывает файл</summary>
+        <p>Проверь размер: он должен совпадать с тем, что в списке. Если меньше, файл скачался не до конца</p></details>
+    </div>
+    <p class="after">Ссылки и размеры проверены 2 января 2027. Kiwix: <a href="https://get.kiwix.org/en/solutions/applications/download-options/" target="_blank" rel="noopener">get.kiwix.org</a></p>
+  </section>
+
+
+  <div class="glow reveal" id="club">
+    <aside class="tile tile-club">
+      <p class="tile-title">Хочешь, настрою ИИ за тебя?</p>
+      <p>Под твою задачу, за 90 минут по видео</p>
+      <a class="button" href="https://t.me/rufinlog_guides_bot?start=call_fleshka" target="_blank" rel="noopener">Записаться на созвон</a>
+      <p class="fine">5&nbsp;000&nbsp;₽. Не заработает, верну деньги</p>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Гайд от Ильи Руфина. Нейросети простым языком в <a href="https://www.instagram.com/ilya.rufin/" target="_blank" rel="noopener">Instagram</a> и <a href="https://t.me/rufinlog" target="_blank" rel="noopener">Telegram</a></p>
+  <p>Ссылки и размеры сверены с серверами 2 января 2027</p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script src="../assets/guide.js?v=33" defer></script>
+</body>
+</html>
