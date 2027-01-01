@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The prompt that edits my videos | @rufin_ai</title>
+<meta name="description" content="One prompt for Claude Code. It transcribes your takes, keeps the best one of each line, cuts the pauses and adds captions">
+<meta property="og:title" content="The prompt that edits my videos">
+<meta property="og:description" content="One prompt for Claude Code. It transcribes your takes, keeps the best one of each line, cuts the pauses and adds captions">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=33">
+<script>document.documentElement.className = "js";</script>
+<style>
+.lead-in { margin: 0 4px 12px; color: var(--text-2); font-size: .9412rem; }
+.after { margin: 12px 4px 0; color: var(--text-2); font-size: .8824rem; }
+.ui { font-weight: 600; }
+.hero .meta, main h2 { text-wrap: balance; }
+main .how code { padding: 0; background: none; font-size: .94em; overflow-wrap: anywhere; }
+.eff { display: block; padding: 16px 18px 18px; }
+.eff h3 { margin: 0 0 4px; font: 600 1.1765rem/1.25 var(--font-display); letter-spacing: -.02em; }
+.eff-t { display: block; margin: 0 0 8px; color: var(--text-2); font-size: .8824rem; line-height: 1.4; }
+.say.prompt { display: block; white-space: pre-line; font-size: 1rem; line-height: 1.5; color: var(--text); overflow-wrap: anywhere; }
+.eff > .copy.button { display: flex; width: 100%; margin: 14px 0 0; color: #fff; text-decoration: none; }
+.eff > .copy.button.done { color: #fff; background: #248A3D; }
+.tema b { display: block; }
+.follow { margin: 0; text-align: center; }
+.follow a { display: inline-flex; align-items: center; min-height: 44px; font: 600 1.0588rem/1.3 var(--font); }
+.send { margin: 0; text-align: center; }
+.send .button { margin: 0; border: 0; cursor: pointer; }
+</style>
+</head>
+<body data-os="win" data-ai="claude" data-ai-lock="claude">
+
+<nav class="nav">
+  <div class="nav-in">
+    <span class="brand">@rufin_ai</span>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <h1>The prompt that edits my videos</h1>
+    <p class="sub">Paste it into Claude Code, and raw takes turn into a first cut</p>
+    <p class="meta">You say each line a few times, Claude finds the best take and does the cutting</p>
+  </header>
+
+  <p class="send"><button type="button" class="button" data-send>Send this page to my computer</button></p>
+  <section class="section" id="prompt">
+    <h2>The prompt</h2>
+    <p class="lead-in">The same one you saw in the reel</p>
+    <div class="group">
+      <div class="row eff">
+        <span class="say prompt">You are my video editor. Turn my raw takes into a first cut, step by step.
+
+1. PROTECT
+Never change, move or delete my original files. Save everything you make in a new folder called "edit".
+
+2. LISTEN
+Check that ffmpeg works. Split the sound at every silence, then transcribe each piece on its own with a free local tool like faster-whisper, with a time for every word. One long pass hides repeats. If a tool is missing, ask before you install it.
+
+3. PICK
+I say each line several times. Group the repeats. For every line, keep the last take that is complete and clean. Drop half lines and comments to myself.
+
+4. CUT
+Cut only in real silence, never inside a word. Shorten long pauses. Leave about 0.2 seconds between lines.
+
+5. CAPTION
+Burn in captions: two words at a time, big, white, black outline, below my face.
+
+6. ASK ME FIRST
+Show me a table: line, file, start, end, why this take. Wait for my OK. Then export edit/first_cut.mp4, vertical 1080x1920, sound at -14 LUFS.
+
+7. CHECK
+Transcribe the finished video again. If a word is cut or a line repeats, fix it and export again.
+
+My raw videos are in this folder:</span>
+        <button type="button" class="copy button" aria-label="Copy, the whole prompt">Copy</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <h2>How to use it</h2>
+    <ol class="how">
+      <li>Put your raw videos in one folder on your computer</li>
+      <li>Open Claude Code. In the Claude desktop app it is the <span class="ui">Code</span> tab, where you pick <span class="ui">Local</span>, then <span class="ui">Open folder…</span></li>
+      <li>Paste the prompt. After the last line type where your videos are, for example <code>Desktop/takes</code>, and press Enter</li>
+      <li>Claude shows you a table with the take it picked for each line. Fix what you don't like, or just say OK</li>
+      <li>Open <code>edit/first_cut.mp4</code>. Your originals stay where they were</li>
+    </ol>
+    <p class="after">Claude Code comes with paid Claude plans, and Pro is $20 a month. <a href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener">How to install the app</a>, <a href="https://claude.com/pricing" target="_blank" rel="noopener">all plans</a></p>
+  </section>
+
+  <section class="section">
+    <h2>What to expect</h2>
+    <div class="group tema">
+      <div class="row"><b>A first cut, ready to post or polish</b>Best takes, short pauses, captions. Music and graphics are not in this prompt</div>
+      <div class="row"><b>My test</b>I gave it 82 seconds of raw takes: 11 lines, some of them said four times. I got 24 seconds back with all 11 lines in place</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>If something goes wrong</h2>
+    <div class="group">
+      <details class="row fix"><summary>It says ffmpeg is missing</summary>
+        <p>Let Claude install it. Or get it yourself from <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener">ffmpeg.org</a>, it's free</p></details>
+      <details class="row fix"><summary>My paste turned into [Pasted text #1]</summary>
+        <p>The terminal does that with long text, and Claude still gets all of it. Type your folder right after it</p></details>
+      <details class="row fix"><summary>It picked the wrong take</summary>
+        <p>Write: "Line 4, use the second take". It knows the times from the table</p></details>
+      <details class="row fix"><summary>The captions cover my face</summary>
+        <p>Write: "Move the captions lower and export again"</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="follow"><a href="https://www.instagram.com/rufin_ai/" target="_blank" rel="noopener">Follow @rufin_ai for more</a></p>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<div class="vh" id="sr-live" role="status" aria-live="polite"></div>
+<script>
+// English labels. Runs before guide.js and answers each Copy button itself, guide.js only counts visits
+(() => {
+  "use strict";
+  try {
+    const q = new URLSearchParams(location.search);
+    if (!q.has("src") && !q.has("utm_source") && !sessionStorage.getItem("rufinlog-src"))
+      sessionStorage.setItem("rufinlog-src", /instagram/i.test(document.referrer) ? "en_ig" : "en");
+  } catch (e) { /* private mode */ }
+  const toastEl = document.querySelector(".toast"), live = document.getElementById("sr-live");
+  let timer;
+  const toast = (text) => {
+    toastEl.textContent = text;
+    toastEl.hidden = false;
+    clearTimeout(timer);
+    timer = setTimeout(() => { toastEl.hidden = true; }, 2600);
+  };
+  const copyText = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* in-app browsers block it, use the old way */ }
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;opacity:0";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  };
+  document.querySelectorAll(".copy").forEach((btn) => btn.addEventListener("click", async (ev) => {
+    ev.stopImmediatePropagation();
+    const say = btn.parentElement.querySelector(".say");
+    if (await copyText(say.textContent.trim())) {
+      btn.textContent = "Copied";
+      btn.classList.add("done");
+      live.textContent = "Copied";
+      clearTimeout(btn._t);
+      btn._t = setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("done"); live.textContent = ""; }, 1800);
+    } else {
+      const box = say.closest("details");
+      if (box) box.open = true;
+      const range = document.createRange(), sel = getSelection();
+      range.selectNodeContents(say);
+      sel.removeAllRanges();
+      sel.addRange(range);
+      toast("Text selected, copy it by hand");
+    }
+  }, true));
+  const send = document.querySelector("[data-send]");
+  if (send) send.addEventListener("click", async () => {
+    const url = location.href.split(/[?#]/)[0];
+    if (navigator.share) {
+      try { await navigator.share({ title: document.title, url }); return; } catch (e) { if (e.name === "AbortError") return; }
+    }
+    toast(await copyText(url) ? "Link copied, send it to yourself" : url);
+  });
+})();
+</script>
+<script src="../../assets/guide.js?v=33" defer></script>
+</body>
+</html>
